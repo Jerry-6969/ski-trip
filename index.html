@@ -3,6 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0d1f2d">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="湯澤滑雪">
 <title>越後湯澤跨年滑雪 2026–27</title>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@300;400;600;900&family=Bebas+Neue&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
@@ -1105,6 +1111,82 @@
   .gpop b.t { font-size:15.5px; color:#1a2a3a; }
   .gpop .jp { color:#6a7a8a; font-size:12px; }
   .gpop ul { padding-left:16px; margin:4px 0 0; }
+
+  /* ===== 2026/11：今天首頁・精簡分頁列・收合 ===== */
+  .nav-tab i { font-style: normal; margin-right: 7px; }
+  .today-head { background: linear-gradient(135deg, #0d1f2d 0%, #1c3d57 100%); color: #fff; padding: 44px 60px 34px; }
+  .today-eyebrow { font-family: 'Bebas Neue', sans-serif; letter-spacing: 6px; font-size: 14px; color: #7fc4f0; margin-bottom: 8px; }
+  .today-big { font-family: 'Noto Sans TC', sans-serif; font-weight: 900; font-size: 40px; line-height: 1.25; }
+  .today-sub { font-size: 17px; color: #c9dceb; margin-top: 8px; line-height: 1.7; }
+  .today-chips { display: flex; gap: 8px; overflow-x: auto; padding: 16px 60px 4px; scrollbar-width: none; }
+  .today-chips::-webkit-scrollbar { display: none; }
+  .today-chips button { flex: 0 0 auto; border: 1.5px solid #cfe0ee; background: #fff; border-radius: 12px; padding: 8px 14px; font-size: 16px; font-weight: 700; color: #1c3d57; font-family: inherit; cursor: pointer; text-align: center; line-height: 1.3; }
+  .today-chips button small { display: block; font-size: 12.5px; font-weight: 500; color: #4a6a84; }
+  .today-chips button.on { background: #1c3d57; color: #fff; border-color: #1c3d57; }
+  .today-chips button.on small { color: #c9dceb; }
+  .today-chips button.is-today { box-shadow: 0 0 0 3px rgba(232,163,61,.6); }
+  .today-wrap { display: flex; flex-direction: column; gap: 16px; padding: 14px 60px 44px; max-width: 1000px; }
+  .tcard { background: #fff; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,.07); overflow: hidden; }
+  .tcard > h3 { font-family: 'Noto Sans TC', sans-serif; font-size: 19px; font-weight: 800; color: #12283a; padding: 14px 16px 11px; border-bottom: 1px solid #eef3f8; display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+  .tcard > h3 a { font-size: 14.5px; font-weight: 600; color: var(--accent); cursor: pointer; white-space: nowrap; }
+  .tcard .tbody { padding: 12px 16px 14px; font-size: 16px; line-height: 1.85; color: #24384a; }
+  .tcard .tsched { padding-bottom: 2px; }
+  .tcard ul { list-style: none; margin: 0; padding: 0; }
+  .ttodo li { padding: 9px 0; border-bottom: 1px dashed #e3ebf2; }
+  .ttodo li:last-child, .tdl li:last-child, .tbring li:last-child { border-bottom: none; }
+  .ttodo li b { display: block; color: #12283a; }
+  .ttodo li small { display: block; font-size: 14px; color: #5b6f80; line-height: 1.6; }
+  .tdl li { display: flex; gap: 10px; align-items: baseline; padding: 8px 0; border-bottom: 1px dashed #e3ebf2; }
+  .tdl time { flex: 0 0 54px; font-weight: 800; font-size: 17px; color: #12283a; }
+  .tdl .what { flex: 1; }
+  .tdl .left { flex: 0 0 auto; font-size: 14px; font-weight: 700; color: #2e7d4f; white-space: nowrap; }
+  .tdl li.soon .left { color: #c0392b; }
+  .tdl li.soon time { color: #c0392b; }
+  .tdl li.past { opacity: .45; }
+  .tbring li { padding: 7px 0 7px 26px; border-bottom: 1px dashed #e3ebf2; position: relative; }
+  .tbring li::before { content: '☐'; position: absolute; left: 2px; color: #7a92a6; }
+  #tdAlerts .galert { margin: 12px 0 0; font-size: 15px; }
+  #tdAlerts .gl { display: inline-block; margin-top: 8px; font-size: 14.5px; font-weight: 700; color: var(--accent); cursor: pointer; }
+  .tq { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; padding: 14px 16px 16px; }
+  .tq a { display: block; text-align: center; background: #f2f7fb; border: 1.5px solid #cfe0ee; border-radius: 10px; padding: 15px 8px; font-size: 16px; font-weight: 700; color: #1c3d57; cursor: pointer; }
+  .jp-card { border: 2px solid #12283a; border-radius: 10px; padding: 14px 16px; margin: 12px 16px; }
+  .jp-card:last-child { margin-bottom: 16px; }
+  .jp-card .jp { font-size: 25px; font-weight: 800; line-height: 1.45; color: #000; font-family: 'Noto Sans JP', 'Hiragino Sans', 'Noto Sans TC', sans-serif; }
+  .jp-card .zh { font-size: 14.5px; color: #5b6f80; margin-top: 8px; line-height: 1.7; }
+  .more-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; padding: 24px 60px 50px; max-width: 1000px; }
+  .more-grid a { display: block; background: #fff; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,.07); padding: 18px 20px; cursor: pointer; border-left: 4px solid var(--accent); }
+  .more-grid a b { display: block; font-size: 19px; color: #12283a; }
+  .more-grid a span { display: block; font-size: 14.5px; color: #5b6f80; margin-top: 4px; }
+  .jump-chips { display: flex; gap: 8px; overflow-x: auto; padding: 4px 60px 10px; scrollbar-width: none; }
+  .jump-chips::-webkit-scrollbar { display: none; }
+  .jump-chips a { flex: 0 0 auto; background: #fff; border: 1.5px solid #cfe0ee; border-radius: 999px; padding: 9px 16px; font-size: 15.5px; font-weight: 700; color: #1c3d57; cursor: pointer; }
+  #rc-rest, #rc-cafe, #rc-bar, #rc-plan, #tripinfo, .mcard { scroll-margin-top: 74px; }
+  details.info-fold { margin-top: 18px; margin-bottom: 0; }
+  details.fold > .info-dark { padding: 22px 26px !important; }
+  details.fold > .info-dark > div:first-child { margin-top: 0 !important; }
+  details.fold-multi > div { margin-bottom: 14px !important; }
+  details.fold-multi > .gear-grid { padding: 4px 16px 10px !important; }
+  details.fold-multi > .alert-card { margin: 0 16px 14px !important; }
+  @media (max-width: 768px) {
+    .hero { min-height: 0; }
+    .hero-content { padding: 30px 22px 26px; }
+    .hero .mountain { display: none; }
+    .hero-title { font-size: 54px !important; }
+    .hero-title span { display: inline; }
+    .hero-meta { display: none !important; }
+    .nav-tabs { padding: 0; overflow: visible; -webkit-mask-image: none; mask-image: none; }
+    .nav-tab { flex: 1 1 0; min-width: 0; padding: 8px 0 7px; font-size: 13.5px; letter-spacing: 0; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 1px; border-bottom-width: 3px; }
+    .nav-tab i { margin: 0; font-size: 21px; line-height: 1.15; }
+    .today-head { padding: 26px 20px 22px; }
+    .today-big { font-size: 31px; }
+    .today-sub { font-size: 16px; }
+    .today-chips { padding: 14px 20px 4px; }
+    .today-wrap { padding: 12px 20px 34px; }
+    .more-grid { padding: 16px 20px 40px; }
+    .jump-chips { padding: 14px 20px 6px; }
+    details.fold > .info-dark { padding: 18px 16px !important; }
+    .jp-card .jp { font-size: 23px; }
+  }
 </style>
 </head>
 <body>
@@ -1164,23 +1246,74 @@
 
 <!-- NAV TABS -->
 <nav class="nav-tabs">
-  <div class="nav-tab active" onclick="showSection('itinerary', this)">📅 每日行程</div>
-  <div class="nav-tab" onclick="showSection('todo', this)">📌 待辦</div>
-  <div class="nav-tab" onclick="showSection('restaurant', this)">🍜 餐廳清單</div>
-  <div class="nav-tab" onclick="showSection('resorts', this)">🚡 雪場交通</div>
-  <div class="nav-tab" onclick="showSection('maps', this)">🗺 雪場地圖</div>
-  <div class="nav-tab" onclick="showSection('gear', this)">🎿 裝備清單</div>
-  <div class="nav-tab" onclick="showSection('budget', this)">💰 預算</div>
-  <div class="nav-tab" onclick="showSection('daytrip', this)">🗳 1/3 一日遊</div>
-  <div class="nav-tab" onclick="showSection('coach', this)">🏂 教練</div>
+  <div class="nav-tab active" onclick="showSection('today', this)"><i>🏠</i>今天</div>
+  <div class="nav-tab" onclick="showSection('itinerary', this)"><i>📅</i>行程</div>
+  <div class="nav-tab" onclick="showSection('todo', this)"><i>📌</i>待辦</div>
+  <div class="nav-tab" onclick="showSection('resorts', this)"><i>🚡</i>雪場</div>
+  <div class="nav-tab" onclick="showSection('maps', this)"><i>🗺</i>地圖</div>
+  <div class="nav-tab" onclick="showSection('restaurant', this)"><i>🍜</i>餐廳</div>
+  <div class="nav-tab" onclick="showSection('more', this)"><i>☰</i>更多</div>
 </nav>
 
 <!-- ITINERARY SECTION -->
-<section class="section active" id="itinerary">
+<!-- TODAY -->
+<section class="section active" id="today">
+  <div class="today-head">
+    <div class="today-eyebrow">TODAY</div>
+    <h2 class="today-big" id="tdTitle">越後湯澤跨年滑雪</h2>
+    <p class="today-sub" id="tdSub">12/30（三）出發・7 天 6 夜</p>
+  </div>
+  <div class="today-chips" id="tdChips"></div>
+  <div class="today-wrap" id="tdWrap">
+    <div class="tcard" id="tcTodo"><h3>📌 還沒完成的事<a onclick="showSection('todo')">全部待辦 ›</a></h3><div class="tbody"><ul class="ttodo" id="tdTodo"></ul></div></div>
+    <div class="tcard" id="tcSched"><h3><span id="tdSchedH">🗓 行程</span><a onclick="showSection('itinerary')">完整行程 ›</a></h3><div class="tsched" id="tdSched"></div></div>
+    <div class="tcard" id="tcTimes"><h3>⏰ 不能錯過的時間</h3><div class="tbody"><ul class="tdl" id="tdTimes"></ul><div id="tdAlerts"></div></div></div>
+    <div class="tcard" id="tcBring"><h3>🎫 要帶・要出示</h3><div class="tbody"><ul class="tbring" id="tdBring"></ul></div></div>
+    <div class="tcard" id="tcNote"><h3>📝 當天提醒</h3><div class="tbody" id="tdNote"></div></div>
+    <div class="tcard"><h3>⚡ 常用</h3>
+      <div class="tq">
+        <a onclick="showSection('maps')">🗺 GPS 雪道地圖</a>
+        <a onclick="showSection('resorts')">🚌 接駁・雪具</a>
+        <a onclick="showSection('restaurant')">🍜 餐廳</a>
+        <a onclick="openTripInfo()">✈ 機票・住宿</a>
+        <a onclick="showSection('gear')">🎿 裝備清單</a>
+        <a onclick="showSection('budget')">💰 預算</a>
+      </div>
+    </div>
+    <div class="tcard" id="tcTaxi"><h3>🚕 給司機看（日文）</h3>
+      <div class="jp-card"><div class="jp">HATAGO井仙まで お願いします。<br>越後湯沢駅 西口の前です。</div><div class="zh">回飯店 HATAGO 井仙（越後湯澤站西口對面）<br>新潟県南魚沼郡湯沢町湯沢2455｜☎ 025-784-3361</div></div>
+      <div class="jp-card"><div class="jp">神立スノーリゾートまで お願いします。</div><div class="zh">去神立夜滑（從車站約 10 分鐘）<br>新潟県南魚沼郡湯沢町大字神立4121-1｜☎ 025-788-0111</div></div>
+      <div class="jp-card"><div class="jp">越後湯沢駅 東口まで お願いします。</div><div class="zh">到越後湯澤站東口（青達雪具、神立接駁站牌都在東口）</div></div>
+      <div class="jp-card"><div class="jp">この住所まで お願いします。<br>湯沢町湯沢 2574-1</div><div class="zh">Jing・Lisa 12/30–1/3 住的天際溫泉飯店<br>新潟県南魚沼郡湯沢町湯沢 2574-1</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- MORE -->
+<section class="section" id="more">
+  <div class="today-head">
+    <div class="today-eyebrow">MORE</div>
+    <h2 class="today-big">更多</h2>
+  </div>
+  <div class="more-grid">
+    <a onclick="showSection('gear')"><b>🎿 裝備清單</b><span>要帶什麼、雪場注意事項</span></a>
+    <a onclick="showSection('budget')"><b>💰 預算・交通攻略</b><span>每人花費、機場到湯澤怎麼搭、實用連結</span></a>
+    <a onclick="showSection('daytrip')"><b>🗳 1/3 一日遊</b><span>候選地點比較</span></a>
+    <a onclick="showSection('coach')"><b>🏂 教練</b><span>分組與上課時間</span></a>
+    <a onclick="openTripInfo()"><b>✈ 機票・成員・住宿</b><span>班機、飯店地址電話</span></a>
+  </div>
+</section>
+
+<section class="section" id="itinerary">
   <div class="itinerary-header">
     <div class="section-eyebrow">ITINERARY</div>
     <h2 class="section-title">每日行程總覽</h2>
 
+  </div>
+
+  <details class="fold info-fold" id="tripinfo">
+    <summary>✈ 機票・成員・住宿資訊</summary>
+    <div class="itinerary-header info-dark">
     <!-- Flight + Member Info -->
     <div style="margin-top:36px; display:grid; grid-template-columns:1fr 1fr; gap:20px; max-width:900px;">
       <!-- Flights -->
@@ -1222,14 +1355,14 @@
           <div style="display:flex; align-items:center; gap:12px;">
             <div style="background:#4a9fd4; color:white; font-size:12.5px; letter-spacing:1px; padding:4px 10px; white-space:nowrap;">A</div>
             <div>
-              <div style="color:white; font-size:16.5px;">Jerry &amp; Phoebe <span style="color:rgba(255,255,255,0.62); font-size:13.5px;">（陳冠文・王淳筣）</span></div>
+              <div style="color:white; font-size:16.5px;">Jerry &amp; Phoebe</div>
               <div style="color:rgba(255,255,255,0.68); font-size:13.5px; margin-top:2px;">12/30 → 1/5（6 晚）｜HATAGO 全程</div>
             </div>
           </div>
           <div style="display:flex; align-items:center; gap:12px;">
             <div style="background:#d4a843; color:#1a1a1a; font-size:12.5px; letter-spacing:1px; padding:4px 10px; white-space:nowrap;">B</div>
             <div>
-              <div style="color:white; font-size:16.5px;">Sandy &amp; Vivi <span style="color:rgba(255,255,255,0.62); font-size:13.5px;">（卜郡廷・張家薇）</span></div>
+              <div style="color:white; font-size:16.5px;">Sandy &amp; Vivi</div>
               <div style="color:rgba(255,255,255,0.68); font-size:13.5px; margin-top:2px;">12/30 → 1/4（5 晚）｜1/3 起住東京</div>
             </div>
           </div>
@@ -1243,7 +1376,7 @@
           <div style="display:flex; align-items:center; gap:12px;">
             <div style="background:#27ae60; color:white; font-size:12.5px; letter-spacing:1px; padding:4px 10px; white-space:nowrap;">D</div>
             <div>
-              <div style="color:white; font-size:16.5px;">Jing &amp; Lisa <span style="color:rgba(255,255,255,0.62); font-size:13.5px;">（Jing 陳冠憬・Lisa 不滑雪）</span></div>
+              <div style="color:white; font-size:16.5px;">Jing &amp; Lisa <span style="color:rgba(255,255,255,0.62); font-size:13.5px;">（Lisa 不滑雪）</span></div>
               <div style="color:rgba(255,255,255,0.68); font-size:13.5px; margin-top:2px;">12/30 → 1/5｜天際溫泉 12/30–1/3 → <strong style="color:white;">HATAGO 井仙 1/3–1/5</strong></div>
             </div>
           </div>
@@ -1356,7 +1489,8 @@
         </div>
       </div>
     </div>
-  </div>
+    </div>
+  </details>
 
   <!-- ░░ 行程總表：行事曆週檢視 ░░ -->
   <div class="sched-title">
@@ -2141,9 +2275,12 @@
     </div>
   </div>
 
+  <div class="jump-chips">
+    <a onclick="jumpTo('rc-rest')">🍱 餐廳</a><a onclick="jumpTo('rc-cafe')">☕ 咖啡廳</a><a onclick="jumpTo('rc-bar')">🍸 酒吧・清酒</a><a onclick="jumpTo('rc-plan')">📅 每晚建議</a>
+  </div>
   <div class="restaurant-grid">
 
-        <div class="category-header">
+        <div class="category-header" id="rc-rest">
       <h3>🍱 餐廳 RESTAURANTS</h3>
       <div class="line"></div>
       <span class="cat-count">11 家｜$ = ~¥1,000｜$$ = ¥1,000–3,000｜$$$ = ¥3,000+</span>
@@ -2447,7 +2584,7 @@
 
 
     <!-- CAFES -->
-    <div class="category-header">
+    <div class="category-header" id="rc-cafe">
       <h3>☕ 咖啡廳 CAFÉS</h3>
       <div class="line"></div>
       <span class="cat-count">4 家｜滑雪後下午茶好去處</span>
@@ -2528,7 +2665,7 @@
     </div>
 
     <!-- BARS -->
-    <div class="category-header">
+    <div class="category-header" id="rc-bar">
       <h3>🍸 酒吧 BARS & 清酒</h3>
       <div class="line"></div>
       <span class="cat-count">4 家｜跨年夜續攤好去處</span>
@@ -2611,7 +2748,7 @@
   </div>
 
   <!-- Strategy + Sources -->
-  <div style="margin: 0 60px 40px; padding: 28px 30px; background: white; border-left: 4px solid var(--accent); box-shadow: 0 2px 12px rgba(0,0,0,0.06);">
+  <div id="rc-plan" style="margin: 0 60px 40px; padding: 28px 30px; background: white; border-left: 4px solid var(--accent); box-shadow: 0 2px 12px rgba(0,0,0,0.06);">
     <h3 style="font-family:'Bebas Neue',sans-serif; letter-spacing:3px; font-size:20px; color:var(--deep); margin-bottom:14px;">📅 四晚晚餐建議搭配</h3>
     <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:16px; font-size:15.5px; line-height:1.7; color:var(--text);">
       <div>
@@ -2715,8 +2852,119 @@
   </div>
 
   <!-- 雪票購買清單 -->
+
+  <!-- 雪具租借 -->
+  <div style="margin: 0 60px 20px; background: white; box-shadow: 0 2px 12px rgba(0,0,0,0.06); padding: 26px 30px; border-left: 4px solid #27ae60;">
+    <h3 style="font-family:'Bebas Neue',sans-serif; letter-spacing:3px; font-size:20px; color:var(--deep); margin-bottom:6px;">🏂 雪具租借 — 青達雪具 東口店</h3>
+    <p style="font-size:14.5px; color:var(--muted); margin-bottom:16px;">雪板＋雪鞋優惠組合｜越後湯澤站東口左轉步行約 350m</p>
+    <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:18px; font-size:15.5px; line-height:1.9;">
+      <div style="background:#f0f9f0; padding:14px 18px; border-left:3px solid #27ae60;">
+        <strong style="color:#1a7a3d;">📅 取件</strong><br>
+        <strong>12/30（三）18:30–20:30</strong><br>
+        <span style="color:var(--muted); font-size:13.5px;">抵達當天晚上，晚餐別排太晚</span>
+      </div>
+      <div style="background:#fff3f0; padding:14px 18px; border-left:3px solid #c0392b;">
+        <strong style="color:#922b21;">📦 歸還</strong><br>
+        <strong>1/2（六）</strong>Phoebe・Sandy・Vivi・Jing・文凱<br><span style="font-size:13.5px;">🪖 安全帽：Sandy、Vivi、文凱有租（11/1 加訂）</span><br>
+        <strong>1/4（一）</strong>Jerry<br>
+        <span style="color:var(--muted); font-size:13.5px;">店裡 18:00 前，逾時 ¥2,500/hr</span><br>
+        <strong style="color:#1a7a3d;">✅ 也可以在雪場集合，青達載回店裡還</strong><br>
+        <span style="font-size:13.5px;">GALA・湯澤高原・石打丸山（石口）・神立・湯澤中里・湯澤 PARK・NASPA・岩原・神樂（三俁口）</span><br>
+        <span style="color:#c0392b; font-size:13.5px;">⚠ 集合點不是雪具店，最晚 17:30 要到（1/2 在石打）</span>
+      </div>
+      <div style="background:#f0f6fc; padding:14px 18px; border-left:3px solid #4a9fd4;">
+        <strong style="color:#185fa5;">🚐 接駁服務</strong><br>
+        每人每日 <strong>來回一次</strong>・當天跟店家約<br>
+        <strong style="color:#c0392b;">營業 7:30–17:30</strong><br>
+        <span style="color:var(--muted); font-size:13.5px;">夜滑不接送，需自行搭雪場接駁回東口</span>
+      </div>
+      <div style="background:#faf5e8; padding:14px 18px; border-left:3px solid #d4a843;">
+        <strong style="color:#854f0b;">📍 接駁範圍</strong><br>
+        岩原・湯澤中里・GALA・湯澤高原<br>神立・NASPA・石打丸山（石口）<br><strong>神樂三俁口</strong>・湯澤 PARK<br>
+        <span style="color:var(--muted); font-size:13.5px;">⚠ 苗場・上越國際等非湯澤區不提供</span>
+      </div>
+    </div>
+    <div style="margin-top:14px; font-size:14.5px; background:#fff8e8; border-left:3px solid var(--gold); padding:10px 14px; color:#7a5c00; line-height:1.7;">
+      💡 青達免費雪具置放區主要給當日往返新幹線旅客使用，你們連租多日<strong>雪具要帶回飯店</strong>（HATAGO 有雪具置放處，Check in 時確認）
+    </div>
+  </div>
+
+  <!-- GALA 南區停業公告 -->
+
+
+
+  <!-- 📊 雪場決策總表 -->
+
+  <!-- SVG Overview Map -->
+
+  <!-- Shuttle Timetable -->
+  <div style="margin: 0 60px 30px; background: white; box-shadow: 0 2px 12px rgba(0,0,0,0.06); padding: 26px 30px; border-left: 4px solid #4a9fd4;">
+    <h3 style="font-family:'Bebas Neue',sans-serif; letter-spacing:3px; font-size:20px; color:var(--deep); margin-bottom:6px;">🚌 接駁車班次參考表</h3>
+    <p style="font-size:14.5px; color:#c0392b; margin-bottom:16px;">⚠ 以下為上季（2025/26）<strong>首班／末班參考</strong>，2026/27 正式時刻表約 12/20 公布，出發前務必到官網確認最新版！<br>
+    ⏰ <strong>田代組（Jing・Sandy・Vivi）09:00 上課</strong> → 教練處理交通；要搭接駁的話搭最早班，前一晚先確認發車時間。</p>
+
+    <div style="overflow-x:auto;">
+      <table class="rtable">
+        <thead>
+          <tr style="background:var(--deep); color:white;">
+            <th style="padding:9px 13px; text-align:left; letter-spacing:1px;">雪場</th>
+            <th style="padding:9px 13px; text-align:left;">上車地點</th>
+            <th style="padding:9px 13px; text-align:left;">車程</th>
+            <th style="padding:9px 13px; text-align:left;">首班（往雪場）</th>
+            <th style="padding:9px 13px; text-align:left;">末班（回車站）</th>
+            <th style="padding:9px 13px; text-align:left;">費用</th>
+          </tr>
+        </thead>
+        <tbody style="line-height:1.7;">
+          <tr style="border-bottom:1px solid #eef;"><td data-label="雪場" style="padding:10px 13px;"><strong>神樂（三俁）</strong><br><span style="color:var(--accent); font-size:13px;">你的 12/31、1/1</span></td><td data-label="上車地點" style="padding:10px 13px;">東口（Zone 站牌）<br><span style="color:var(--muted); font-size:13.5px;">本次教練開車</span></td><td data-label="車程" style="padding:10px 13px;">🚌 18 分</td><td data-label="首班（往雪場）" style="padding:10px 13px;">約 7:40 起<br><span style="color:var(--muted); font-size:13.5px;">路線公車・平日假日不同</span></td><td data-label="末班（回車站）" style="padding:10px 13px;">約 17:00 前後</td><td data-label="費用" style="padding:10px 13px;color:#c0392b; font-weight:600;">¥400 現金</td></tr>
+          <tr style="border-bottom:1px solid #eef; background:#f8fbff;"><td data-label="雪場" style="padding:10px 13px;"><strong>石打丸山</strong><br><span style="color:var(--accent); font-size:13px;">你的 1/2（全員）</span></td><td data-label="上車地點" style="padding:10px 13px;">東口</td><td data-label="車程" style="padding:10px 13px;">🚌 15–20 分</td><td data-label="首班（往雪場）" style="padding:10px 13px;">約 8:00<br><span style="color:var(--muted); font-size:13.5px;">三山循環線・每 15 分</span></td><td data-label="末班（回車站）" style="padding:10px 13px;">日間約 17:00<br><span style="color:var(--muted); font-size:13.5px;">夜滑日延後</span></td><td data-label="費用" style="padding:10px 13px;color:#27ae60; font-weight:600;">免費</td></tr>
+          <tr style="border-bottom:1px solid #eef;"><td data-label="雪場" style="padding:10px 13px;"><strong>神立高原</strong><br><span style="color:var(--accent); font-size:13px;">你的 1/1 夜滑</span></td><td data-label="上車地點" style="padding:10px 13px;">東口<br><span style="color:var(--muted); font-size:13.5px;">26/27 起從西口改東口</span></td><td data-label="車程" style="padding:10px 13px;">🚌 約 10 分</td><td data-label="首班（往雪場）" style="padding:10px 13px;">日間：平日約 8:05、假日約 7:45<br><span style="color:var(--muted); font-size:13.5px;">夜滑：19:10、20:15、21:15、22:05、23:30、24:15</span></td><td data-label="末班（回車站）" style="padding:10px 13px;">日間往雪場末班約 13:15–13:25<br><span style="color:var(--muted); font-size:13.5px;">夜滑回車站末班約 24:05</span></td><td data-label="費用" style="padding:10px 13px;color:#27ae60; font-weight:600;">免費</td></tr>
+          <tr style="border-bottom:1px solid #eef; background:#f8fbff;"><td data-label="雪場" style="padding:10px 13px;"><strong>GALA 湯澤</strong></td><td data-label="上車地點" style="padding:10px 13px;">東口 / 西口</td><td data-label="車程" style="padding:10px 13px;">🚌 5 分</td><td data-label="首班（往雪場）" style="padding:10px 13px;">約 8:00<br><span style="color:var(--muted); font-size:13.5px;">每 15 分循環，或新幹線 1 站</span></td><td data-label="末班（回車站）" style="padding:10px 13px;">約 16:30–17:00</td><td data-label="費用" style="padding:10px 13px;color:#27ae60; font-weight:600;">免費</td></tr>
+          <tr style="border-bottom:1px solid #eef;"><td data-label="雪場" style="padding:10px 13px;"><strong>岩原</strong><br><span style="color:var(--accent); font-size:13px;">1/4 備選</span></td><td data-label="上車地點" style="padding:10px 13px;">東口</td><td data-label="車程" style="padding:10px 13px;">🚌 12–15 分</td><td data-label="首班（往雪場）" style="padding:10px 13px;">約 8:00<br><span style="color:var(--muted); font-size:13.5px;">固定班次・可電話預約接送</span></td><td data-label="末班（回車站）" style="padding:10px 13px;">夜滑結束後<br><span style="color:var(--muted); font-size:13.5px;">至 19:00／20:00 場</span></td><td data-label="費用" style="padding:10px 13px;color:#27ae60; font-weight:600;">免費</td></tr>
+          <tr style="border-bottom:1px solid #eef; background:#f8fbff;"><td data-label="雪場" style="padding:10px 13px;"><strong>湯澤高原</strong><br><span style="color:var(--accent); font-size:13px;">1/4 備選</span></td><td data-label="上車地點" style="padding:10px 13px;">走路 or 東/西口</td><td data-label="車程" style="padding:10px 13px;">🚶 8 分 / 🚌 1 分</td><td data-label="首班（往雪場）" style="padding:10px 13px;">纜車 8:40 首班<br><span style="color:var(--muted); font-size:13.5px;">走路無限制</span></td><td data-label="末班（回車站）" style="padding:10px 13px;">下行末班 17:00</td><td data-label="費用" style="padding:10px 13px;color:#27ae60; font-weight:600;">免費</td></tr>
+          <tr style="border-bottom:1px solid #eef;"><td data-label="雪場" style="padding:10px 13px;"><strong>苗場</strong></td><td data-label="上車地點" style="padding:10px 13px;">東口（Zone 站牌）</td><td data-label="車程" style="padding:10px 13px;">🚌 45 分</td><td data-label="首班（往雪場）" style="padding:10px 13px;">路線公車<br><span style="color:var(--muted); font-size:13.5px;">與神樂/田代共用，旺季早點排</span></td><td data-label="末班（回車站）" style="padding:10px 13px;">依公車時刻表</td><td data-label="費用" style="padding:10px 13px;color:#c0392b; font-weight:600;">¥700 現金</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div style="margin-top:14px; font-size:14.5px; line-height:1.9; color:var(--text); background:#fff8e8; border-left:3px solid var(--gold); padding:10px 14px;">
+      💡 <strong>跨年旺季提醒</strong>：免費接駁先到先得，12/31–1/2 請提早 20–30 分鐘排隊 ／ 付費公車僅收現金（備千元鈔），雪具行李每件 +¥100 ／ 站牌有「Zone + 編號」，出站先確認位置
+    </div>
+
+    <div style="margin-top:12px; font-size:14.5px; color:var(--muted); line-height:2;">
+      🔗 <strong>官方時刻表連結</strong>：
+      <a href="https://gala.co.jp/winter/access/" style="color:var(--accent);">GALA 交通</a> ・
+      <a href="https://www.yuzawasnowlink.com/winter/zh/" style="color:var(--accent);">三山 SNOW LINK</a> ・
+      <a href="https://kandatsu.com/" style="color:var(--accent);">神立高原</a> ・
+      <a href="https://iwa-ppara.com/" style="color:var(--accent);">岩原</a> ・
+      <a href="https://www.princehotels.co.jp/ski/naeba/" style="color:var(--accent);">苗場</a>
+      <br>📚 資料來源：探雪者滑雪學校、澄野junya、娜塔蝦、SKIDIY、YUZAWA SNOW LINK 官網
+    </div>
+  </div>
+
+  <!-- 3-day suggestion -->
+  <div style="margin: 0 60px 40px; padding: 26px 30px; background: linear-gradient(135deg, #f0f9f0, #e8f4fc); border-left: 4px solid #27ae60; box-shadow: 0 2px 12px rgba(0,0,0,0.06);">
+    <h3 style="font-family:'Bebas Neue',sans-serif; letter-spacing:3px; font-size:20px; color:var(--deep); margin-bottom:16px;">⛷ 目前雪場安排</h3>
+    <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:16px; font-size:15.5px; line-height:1.8;">
+      <div>
+        <strong style="color:#7a3a8a;">12/31 — 神樂（三俁口）</strong><br>
+        小 Su 10:00–15:00 上課；田代組也在神樂，可以約會合；票用 WAmazing 共通券
+      </div>
+      <div>
+        <strong style="color:#7a3a8a;">1/1 — 神樂 ＋ 晚上神立夜滑</strong><br>
+        Phoebe 跟小 Su 12:00–16:00 上課，Jerry、文凱自由滑（一樣用 WAmazing 共通券）；18:00–22:00 Jerry、文凱神立夜滑，滑完泡神之湯
+      </div>
+      <div>
+        <strong style="color:#5a3a8a;">1/2 — 石打丸山（全員）</strong><br>
+        6 人一起自由滑；Jerry・Phoebe 用 WAmazing 1 日券；17:30 前到青達集合點
+      </div>
+    </div>
+  </div>
+
+  <details class="fold">
+    <summary>🎫 雪票清單與換票方式（都買好了）</summary>
   <div style="margin: 0 60px 20px; background: white; box-shadow: 0 2px 12px rgba(0,0,0,0.06); padding: 26px 30px; border-left: 4px solid #c0392b;">
-    <h3 style="font-family:'Noto Sans TC',sans-serif; font-weight:700; letter-spacing:1px; font-size:22px; color:var(--deep); margin-bottom:6px;">🎫 雪票購買清單（目前最便宜）</h3>
+    <h3 style="font-family:'Noto Sans TC',sans-serif; font-weight:700; letter-spacing:1px; font-size:22px; color:var(--deep); margin-bottom:6px;">🎫 雪票清單與換票方式</h3>
     <p style="font-size:15px; color:var(--muted); margin-bottom:14px; line-height:1.8;">雪場安排：<b style="color:var(--deep);">12/31 神樂 ／ 1/1 神樂＋神立夜滑 ／ 1/2 石打丸山（全員）</b>。<b style="color:#c0392b;">✅ Jerry・Phoebe 三天的票已在 WAmazing 買好；其他人 12/10 前買神樂、12/14 前買石打</b>。Lisa 不滑雪不用買；文凱滑 12/31–1/2。</p>
     <div style="overflow-x:auto;">
       <table class="rtable">
@@ -2783,44 +3031,9 @@
       📚 資料來源：WAmazing 商品頁、Alpen Group 網店（石打 ¥5,800、10/1–12/14 販售）、かぐら官網 26/27 票價、新潟觀光協會神立 25/26 資料（2026/10/21 查）
     </p>
   </div>
-
-  <!-- 雪具租借 -->
-  <div style="margin: 0 60px 20px; background: white; box-shadow: 0 2px 12px rgba(0,0,0,0.06); padding: 26px 30px; border-left: 4px solid #27ae60;">
-    <h3 style="font-family:'Bebas Neue',sans-serif; letter-spacing:3px; font-size:20px; color:var(--deep); margin-bottom:6px;">🏂 雪具租借 — 青達雪具 東口店</h3>
-    <p style="font-size:14.5px; color:var(--muted); margin-bottom:16px;">雪板＋雪鞋優惠組合｜越後湯澤站東口左轉步行約 350m</p>
-    <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:18px; font-size:15.5px; line-height:1.9;">
-      <div style="background:#f0f9f0; padding:14px 18px; border-left:3px solid #27ae60;">
-        <strong style="color:#1a7a3d;">📅 取件</strong><br>
-        <strong>12/30（三）18:30–20:30</strong><br>
-        <span style="color:var(--muted); font-size:13.5px;">抵達當天晚上，晚餐別排太晚</span>
-      </div>
-      <div style="background:#fff3f0; padding:14px 18px; border-left:3px solid #c0392b;">
-        <strong style="color:#922b21;">📦 歸還</strong><br>
-        <strong>1/2（六）</strong>Phoebe・Sandy・Vivi・Jing・文凱<br><span style="color:var(--muted); font-size:13.5px;">（王淳筣・卜郡廷・張家薇・陳冠憬・呂文凱）</span><br><span style="font-size:13.5px;">🪖 安全帽：Sandy、Vivi、文凱有租（11/1 加訂）</span><br>
-        <strong>1/4（一）</strong>陳冠文（Jerry）<br>
-        <span style="color:var(--muted); font-size:13.5px;">店裡 18:00 前，逾時 ¥2,500/hr</span><br>
-        <strong style="color:#1a7a3d;">✅ 也可以在雪場集合，青達載回店裡還</strong><br>
-        <span style="font-size:13.5px;">GALA・湯澤高原・石打丸山（石口）・神立・湯澤中里・湯澤 PARK・NASPA・岩原・神樂（三俁口）</span><br>
-        <span style="color:#c0392b; font-size:13.5px;">⚠ 集合點不是雪具店，最晚 17:30 要到（1/2 在石打）</span>
-      </div>
-      <div style="background:#f0f6fc; padding:14px 18px; border-left:3px solid #4a9fd4;">
-        <strong style="color:#185fa5;">🚐 接駁服務</strong><br>
-        每人每日 <strong>來回一次</strong>・當天跟店家約<br>
-        <strong style="color:#c0392b;">營業 7:30–17:30</strong><br>
-        <span style="color:var(--muted); font-size:13.5px;">夜滑不接送，需自行搭雪場接駁回東口</span>
-      </div>
-      <div style="background:#faf5e8; padding:14px 18px; border-left:3px solid #d4a843;">
-        <strong style="color:#854f0b;">📍 接駁範圍</strong><br>
-        岩原・湯澤中里・GALA・湯澤高原<br>神立・NASPA・石打丸山（石口）<br><strong>神樂三俁口</strong>・湯澤 PARK<br>
-        <span style="color:var(--muted); font-size:13.5px;">⚠ 苗場・上越國際等非湯澤區不提供</span>
-      </div>
-    </div>
-    <div style="margin-top:14px; font-size:14.5px; background:#fff8e8; border-left:3px solid var(--gold); padding:10px 14px; color:#7a5c00; line-height:1.7;">
-      💡 青達免費雪具置放區主要給當日往返新幹線旅客使用，你們連租多日<strong>雪具要帶回飯店</strong>（HATAGO 有雪具置放處，Check in 時確認）
-    </div>
-  </div>
-
-  <!-- GALA 南區停業公告 -->
+  </details>
+  <details class="fold fold-multi">
+    <summary>📊 當初的雪場比較（已決定，僅供參考）</summary>
   <div class="alert-card" style="margin-top:0; background: linear-gradient(135deg, #ffe8e0, #ffd5c8); border-left-color:#c0392b;">
     <span class="alert-icon">⚠️</span>
     <div>
@@ -2833,7 +3046,6 @@
       </p>
     </div>
   </div>
-
   <div class="alert-card" style="margin-top:0;">
     <span class="alert-icon">🎫</span>
     <div>
@@ -2841,7 +3053,6 @@
       <p class="alert-text">一張券自由往返 <strong>湯澤高原＋GALA湯澤＋石打丸山</strong> 三個雪場（山頂纜車互通）。2025/12/20 開賣，可線上購買（Webket）或現場買，單日券也能 +¥3,000 升級。三山之間還有<strong>免費接駁巴士</strong>（早晚每 15 分鐘一班）。三天滑雪剛好一天一個雪場！</p>
     </div>
   </div>
-
   <div class="gear-grid" style="grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));">
 
     <!-- 湯澤高原 -->
@@ -2929,8 +3140,6 @@
     </div>
 
   </div>
-
-  <!-- 📊 雪場決策總表 -->
   <div style="margin: 0 60px 30px; background: white; box-shadow: 0 2px 12px rgba(0,0,0,0.06); padding: 26px 30px; border-left: 4px solid #d4a843;">
     <h3 style="font-family:'Bebas Neue',sans-serif; letter-spacing:3px; font-size:20px; color:var(--deep); margin-bottom:6px;">📊 雪場決策總表 — 營業時間・夜滑・雪票價格</h3>
     <p style="font-size:14.5px; color:var(--muted); margin-bottom:6px;">以 HATAGO 井仙（越後湯澤站西口對面）為中心｜全員<strong style="color:var(--deep);">單板 Snowboard</strong>（NASPA 雙板專用已排除）｜匯率 1 JPY ≈ 0.21 TWD</p>
@@ -2972,8 +3181,6 @@
       📚 資料來源：各雪場官網 2025–26 雪季公告、YUZAWA SNOW LINK、娜塔蝦、探雪者滑雪學校
     </div>
   </div>
-
-  <!-- SVG Overview Map -->
   <div style="margin: 10px 60px 30px; background: white; box-shadow: 0 2px 12px rgba(0,0,0,0.06); padding: 26px 30px;">
     <h3 style="font-family:'Bebas Neue',sans-serif; letter-spacing:3px; font-size:20px; color:var(--deep); margin-bottom:6px;">🗺 全區相對位置總覽圖</h3>
     <p style="font-size:14.5px; color:var(--muted); margin-bottom:14px;">示意圖（非精確比例）— 方向與遠近關係供快速判斷</p>
@@ -3085,70 +3292,7 @@
       </g>
     </svg>
   </div>
-
-  <!-- Shuttle Timetable -->
-  <div style="margin: 0 60px 30px; background: white; box-shadow: 0 2px 12px rgba(0,0,0,0.06); padding: 26px 30px; border-left: 4px solid #4a9fd4;">
-    <h3 style="font-family:'Bebas Neue',sans-serif; letter-spacing:3px; font-size:20px; color:var(--deep); margin-bottom:6px;">🚌 接駁車班次參考表</h3>
-    <p style="font-size:14.5px; color:#c0392b; margin-bottom:16px;">⚠ 以下為上季（2025/26）<strong>首班／末班參考</strong>，2026/27 正式時刻表約 12/20 公布，出發前務必到官網確認最新版！<br>
-    ⏰ <strong>田代組（Jing・Sandy・Vivi）09:00 上課</strong> → 教練處理交通；要搭接駁的話搭最早班，前一晚先確認發車時間。</p>
-
-    <div style="overflow-x:auto;">
-      <table class="rtable">
-        <thead>
-          <tr style="background:var(--deep); color:white;">
-            <th style="padding:9px 13px; text-align:left; letter-spacing:1px;">雪場</th>
-            <th style="padding:9px 13px; text-align:left;">上車地點</th>
-            <th style="padding:9px 13px; text-align:left;">車程</th>
-            <th style="padding:9px 13px; text-align:left;">首班（往雪場）</th>
-            <th style="padding:9px 13px; text-align:left;">末班（回車站）</th>
-            <th style="padding:9px 13px; text-align:left;">費用</th>
-          </tr>
-        </thead>
-        <tbody style="line-height:1.7;">
-          <tr style="border-bottom:1px solid #eef;"><td data-label="雪場" style="padding:10px 13px;"><strong>神樂（三俁）</strong><br><span style="color:var(--accent); font-size:13px;">你的 12/31、1/1</span></td><td data-label="上車地點" style="padding:10px 13px;">東口（Zone 站牌）<br><span style="color:var(--muted); font-size:13.5px;">本次教練開車</span></td><td data-label="車程" style="padding:10px 13px;">🚌 18 分</td><td data-label="首班（往雪場）" style="padding:10px 13px;">約 7:40 起<br><span style="color:var(--muted); font-size:13.5px;">路線公車・平日假日不同</span></td><td data-label="末班（回車站）" style="padding:10px 13px;">約 17:00 前後</td><td data-label="費用" style="padding:10px 13px;color:#c0392b; font-weight:600;">¥400 現金</td></tr>
-          <tr style="border-bottom:1px solid #eef; background:#f8fbff;"><td data-label="雪場" style="padding:10px 13px;"><strong>石打丸山</strong><br><span style="color:var(--accent); font-size:13px;">你的 1/2（全員）</span></td><td data-label="上車地點" style="padding:10px 13px;">東口</td><td data-label="車程" style="padding:10px 13px;">🚌 15–20 分</td><td data-label="首班（往雪場）" style="padding:10px 13px;">約 8:00<br><span style="color:var(--muted); font-size:13.5px;">三山循環線・每 15 分</span></td><td data-label="末班（回車站）" style="padding:10px 13px;">日間約 17:00<br><span style="color:var(--muted); font-size:13.5px;">夜滑日延後</span></td><td data-label="費用" style="padding:10px 13px;color:#27ae60; font-weight:600;">免費</td></tr>
-          <tr style="border-bottom:1px solid #eef;"><td data-label="雪場" style="padding:10px 13px;"><strong>神立高原</strong><br><span style="color:var(--accent); font-size:13px;">你的 1/1 夜滑</span></td><td data-label="上車地點" style="padding:10px 13px;">東口<br><span style="color:var(--muted); font-size:13.5px;">26/27 起從西口改東口</span></td><td data-label="車程" style="padding:10px 13px;">🚌 約 10 分</td><td data-label="首班（往雪場）" style="padding:10px 13px;">日間：平日約 8:05、假日約 7:45<br><span style="color:var(--muted); font-size:13.5px;">夜滑：19:10、20:15、21:15、22:05、23:30、24:15</span></td><td data-label="末班（回車站）" style="padding:10px 13px;">日間往雪場末班約 13:15–13:25<br><span style="color:var(--muted); font-size:13.5px;">夜滑回車站末班約 24:05</span></td><td data-label="費用" style="padding:10px 13px;color:#27ae60; font-weight:600;">免費</td></tr>
-          <tr style="border-bottom:1px solid #eef; background:#f8fbff;"><td data-label="雪場" style="padding:10px 13px;"><strong>GALA 湯澤</strong></td><td data-label="上車地點" style="padding:10px 13px;">東口 / 西口</td><td data-label="車程" style="padding:10px 13px;">🚌 5 分</td><td data-label="首班（往雪場）" style="padding:10px 13px;">約 8:00<br><span style="color:var(--muted); font-size:13.5px;">每 15 分循環，或新幹線 1 站</span></td><td data-label="末班（回車站）" style="padding:10px 13px;">約 16:30–17:00</td><td data-label="費用" style="padding:10px 13px;color:#27ae60; font-weight:600;">免費</td></tr>
-          <tr style="border-bottom:1px solid #eef;"><td data-label="雪場" style="padding:10px 13px;"><strong>岩原</strong><br><span style="color:var(--accent); font-size:13px;">1/4 備選</span></td><td data-label="上車地點" style="padding:10px 13px;">東口</td><td data-label="車程" style="padding:10px 13px;">🚌 12–15 分</td><td data-label="首班（往雪場）" style="padding:10px 13px;">約 8:00<br><span style="color:var(--muted); font-size:13.5px;">固定班次・可電話預約接送</span></td><td data-label="末班（回車站）" style="padding:10px 13px;">夜滑結束後<br><span style="color:var(--muted); font-size:13.5px;">至 19:00／20:00 場</span></td><td data-label="費用" style="padding:10px 13px;color:#27ae60; font-weight:600;">免費</td></tr>
-          <tr style="border-bottom:1px solid #eef; background:#f8fbff;"><td data-label="雪場" style="padding:10px 13px;"><strong>湯澤高原</strong><br><span style="color:var(--accent); font-size:13px;">1/4 備選</span></td><td data-label="上車地點" style="padding:10px 13px;">走路 or 東/西口</td><td data-label="車程" style="padding:10px 13px;">🚶 8 分 / 🚌 1 分</td><td data-label="首班（往雪場）" style="padding:10px 13px;">纜車 8:40 首班<br><span style="color:var(--muted); font-size:13.5px;">走路無限制</span></td><td data-label="末班（回車站）" style="padding:10px 13px;">下行末班 17:00</td><td data-label="費用" style="padding:10px 13px;color:#27ae60; font-weight:600;">免費</td></tr>
-          <tr style="border-bottom:1px solid #eef;"><td data-label="雪場" style="padding:10px 13px;"><strong>苗場</strong></td><td data-label="上車地點" style="padding:10px 13px;">東口（Zone 站牌）</td><td data-label="車程" style="padding:10px 13px;">🚌 45 分</td><td data-label="首班（往雪場）" style="padding:10px 13px;">路線公車<br><span style="color:var(--muted); font-size:13.5px;">與神樂/田代共用，旺季早點排</span></td><td data-label="末班（回車站）" style="padding:10px 13px;">依公車時刻表</td><td data-label="費用" style="padding:10px 13px;color:#c0392b; font-weight:600;">¥700 現金</td></tr>
-        </tbody>
-      </table>
-    </div>
-
-    <div style="margin-top:14px; font-size:14.5px; line-height:1.9; color:var(--text); background:#fff8e8; border-left:3px solid var(--gold); padding:10px 14px;">
-      💡 <strong>跨年旺季提醒</strong>：免費接駁先到先得，12/31–1/2 請提早 20–30 分鐘排隊 ／ 付費公車僅收現金（備千元鈔），雪具行李每件 +¥100 ／ 站牌有「Zone + 編號」，出站先確認位置
-    </div>
-
-    <div style="margin-top:12px; font-size:14.5px; color:var(--muted); line-height:2;">
-      🔗 <strong>官方時刻表連結</strong>：
-      <a href="https://gala.co.jp/winter/access/" style="color:var(--accent);">GALA 交通</a> ・
-      <a href="https://www.yuzawasnowlink.com/winter/zh/" style="color:var(--accent);">三山 SNOW LINK</a> ・
-      <a href="https://kandatsu.com/" style="color:var(--accent);">神立高原</a> ・
-      <a href="https://iwa-ppara.com/" style="color:var(--accent);">岩原</a> ・
-      <a href="https://www.princehotels.co.jp/ski/naeba/" style="color:var(--accent);">苗場</a>
-      <br>📚 資料來源：探雪者滑雪學校、澄野junya、娜塔蝦、SKIDIY、YUZAWA SNOW LINK 官網
-    </div>
-  </div>
-
-  <!-- 3-day suggestion -->
-  <div style="margin: 0 60px 40px; padding: 26px 30px; background: linear-gradient(135deg, #f0f9f0, #e8f4fc); border-left: 4px solid #27ae60; box-shadow: 0 2px 12px rgba(0,0,0,0.06);">
-    <h3 style="font-family:'Bebas Neue',sans-serif; letter-spacing:3px; font-size:20px; color:var(--deep); margin-bottom:16px;">⛷ 目前雪場安排</h3>
-    <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:16px; font-size:15.5px; line-height:1.8;">
-      <div>
-        <strong style="color:#7a3a8a;">12/31 — 神樂（三俁口）</strong><br>
-        小 Su 10:00–15:00 上課；田代組也在神樂，可以約會合；票用 WAmazing 共通券
-      </div>
-      <div>
-        <strong style="color:#7a3a8a;">1/1 — 神樂 ＋ 晚上神立夜滑</strong><br>
-        Phoebe 跟小 Su 12:00–16:00 上課，Jerry、文凱自由滑（一樣用 WAmazing 共通券）；18:00–22:00 Jerry、文凱神立夜滑，滑完泡神之湯
-      </div>
-      <div>
-        <strong style="color:#5a3a8a;">1/2 — 石打丸山（全員）</strong><br>
-        6 人一起自由滑；Jerry・Phoebe 用 WAmazing 1 日券；17:30 前到青達集合點
-      </div>
-    </div>
-  </div>
+  </details>
 
 </section>
 
@@ -3669,9 +3813,9 @@
         </tr>
         <tr data-cat="🏂 滑雪">
           <td data-label="項目"><b>雪具 青達 板＋鞋（12/31–1/4，5 天）</b></td>
-          <td data-label="怎麼算" class="bud-note">首日 1,150＋之後每天 970 × 4（青達 26/27 台幣價目）</td>
-          <td data-label="狀態"><span class="bud-st st-est">💴 定價（還沒買）</span></td>
-          <td data-label="金額 NT$" class="bud-amt-td"><span class="bud-nt">NT$</span><input class="bud-amt" type="number" inputmode="numeric" placeholder="待填" data-id="h7" data-st="price" data-def="5030" value="5030" oninput="saveBud(this); calcBudget()"></td>
+          <td data-label="怎麼算" class="bud-note">已訂好；金額是照價目表算的（首日 1,150＋之後每天 970 × 4），實付以訂單為準，可以自己改</td>
+          <td data-label="狀態"><span class="bud-st st-ok">✅ 已付／已訂</span></td>
+          <td data-label="金額 NT$" class="bud-amt-td"><span class="bud-nt">NT$</span><input class="bud-amt" type="number" inputmode="numeric" placeholder="待填" data-id="h7" data-st="ok" data-def="5030" value="5030" oninput="saveBud(this); calcBudget()"></td>
         </tr>
         <tr data-cat="🏂 滑雪">
           <td data-label="項目"><b>雪票 12/31 神樂（WAmazing 共通券）</b></td>
@@ -3725,13 +3869,13 @@
         <tr data-cat="🚄 交通">
           <td data-label="項目"><b>1/5 越後湯澤 → 東京 新幹線</b></td>
           <td data-label="怎麼算" class="bud-note">班次還沒訂</td>
-          <td data-label="狀態"><span class="bud-st st-ask">⬜ 待確認</span></td>
+          <td data-label="狀態"><span class="bud-st st-ok">✅ 已買・金額待填</span></td>
           <td data-label="金額 NT$" class="bud-amt-td"><span class="bud-nt">NT$</span><input class="bud-amt" type="number" inputmode="numeric" placeholder="待填" data-id="h16" data-st="tbd" data-def="" value="" oninput="saveBud(this); calcBudget()"></td>
         </tr>
         <tr data-cat="🚄 交通">
           <td data-label="項目"><b>1/5 東京 → 成田 N'EX</b></td>
           <td data-label="怎麼算" class="bud-note">還沒訂</td>
-          <td data-label="狀態"><span class="bud-st st-ask">⬜ 待確認</span></td>
+          <td data-label="狀態"><span class="bud-st st-ok">✅ 已買・金額待填</span></td>
           <td data-label="金額 NT$" class="bud-amt-td"><span class="bud-nt">NT$</span><input class="bud-amt" type="number" inputmode="numeric" placeholder="待填" data-id="h17" data-st="tbd" data-def="" value="" oninput="saveBud(this); calcBudget()"></td>
         </tr>
         <tr data-cat="🚄 交通">
@@ -3982,14 +4126,14 @@
             <td data-label="雪場" style="padding:10px 12px;"><strong style="color:#7a3a8a;">神樂（三俁口）</strong><br><span style="color:var(--muted); font-size:13.5px;">兩天</span><br><span style="color:#8e6cc4; font-size:13.5px;">＋1/1 晚上神立夜滑</span></td>
           </tr>
           <tr style="border-bottom:1px solid #eef; background:#f8fbff;">
-            <td data-label="成員" style="padding:10px 12px;"><strong style="color:#c47a1a;">Jing</strong><br><span style="color:var(--muted); font-size:13px;">陳冠憬</span></td>
+            <td data-label="成員" style="padding:10px 12px;"><strong style="color:#c47a1a;">Jing</strong></td>
             <td data-label="教練" style="padding:10px 12px;"><strong>Michael 教練</strong></td>
             <td data-label="上課日" style="padding:10px 12px;">12/31 – 1/1<br><span style="color:var(--muted); font-size:13.5px;">連上兩天</span></td>
             <td data-label="上課時間" style="padding:10px 12px; color:#27ae60; font-weight:600;">09:00–15:00<br><span style="color:var(--muted); font-size:13.5px; font-weight:400;">兩天相同</span></td>
             <td data-label="雪場" style="padding:10px 12px;"><strong style="color:#7a3a8a;">神樂（田代）</strong></td>
           </tr>
           <tr>
-            <td data-label="成員" style="padding:10px 12px;"><strong style="color:#8e44ad;">Sandy · Vivi</strong><br><span style="color:var(--muted); font-size:13px;">卜郡廷・張家薇</span></td>
+            <td data-label="成員" style="padding:10px 12px;"><strong style="color:#8e44ad;">Sandy · Vivi</strong></td>
             <td data-label="教練" style="padding:10px 12px;"><strong>阿仙教練</strong></td>
             <td data-label="上課日" style="padding:10px 12px;">12/31 – 1/1<br><span style="color:var(--muted); font-size:13.5px;">連上兩天</span></td>
             <td data-label="上課時間" style="padding:10px 12px; color:#27ae60; font-weight:600;">09:00–15:00<br><span style="color:var(--muted); font-size:13.5px; font-weight:400;">兩天相同</span></td>
@@ -4124,15 +4268,26 @@
     heroBg.appendChild(s);
   }
 
-  // Tab switching
+  // Tab switching（裝備／預算／一日遊／教練 收在「更多」底下）
+  const MORE_IDS = ['gear', 'budget', 'daytrip', 'coach'];
+  function navTabFor(id) {
+    return document.querySelector(`.nav-tab[onclick*="'${MORE_IDS.includes(id) ? 'more' : id}'"]`);
+  }
+  function openTripInfo() {
+    showSection('itinerary');
+    const d = document.getElementById('tripinfo'); if (!d) return;
+    d.open = true; setTimeout(() => d.scrollIntoView({ block: 'start' }), 350);
+  }
+  function jumpTo(id) { const e = document.getElementById(id); if (e) e.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
   function showSection(id, tab) {
     const sec = document.getElementById(id); if (!sec) return;
     document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
     document.querySelectorAll('.nav-tab').forEach(t => t.classList.remove('active'));
     sec.classList.add('active');
     if (id === 'maps' && typeof gpsAuto === 'function') setTimeout(gpsAuto, 300);
-    tab = tab || document.querySelector(`.nav-tab[onclick*="'${id}'"]`);
-    if (tab) { tab.classList.add('active'); tab.scrollIntoView({ inline: 'center', block: 'nearest' }); }
+    tab = (tab && tab.classList.contains('nav-tab')) ? tab : navTabFor(id);
+    if (tab) tab.classList.add('active');
+    if (id === 'today' && typeof renderToday === 'function') renderToday();
     try { history.replaceState(null, '', '#' + id); } catch (e) {}
     window.scrollTo({ top: document.querySelector('.nav-tabs').offsetTop, behavior: 'smooth' });
   }
@@ -4142,7 +4297,7 @@
       document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
       document.querySelectorAll('.nav-tab').forEach(t => t.classList.remove('active'));
       document.getElementById(id).classList.add('active');
-      const t = document.querySelector(`.nav-tab[onclick*="'${id}'"]`); if (t) t.classList.add('active');
+      const t = navTabFor(id); if (t) t.classList.add('active');
       if (id === 'maps') setTimeout(() => { if (typeof gpsAuto === 'function') gpsAuto(); }, 500);
     }
   })();
@@ -4155,9 +4310,12 @@
     try { localStorage.setItem('todo_' + cb.dataset.id, cb.checked ? '1' : '0'); } catch (e) {}
     cb.closest('.td-item').classList.toggle('td-done', cb.checked);
     countTodo();
+    if (typeof renderTodayTodo === 'function') renderTodayTodo();
   }
   function countTodo() {
     document.querySelectorAll('.td-group').forEach(g => {
+      const items = [...g.querySelectorAll('.td-item')];
+      if (items.length) { const box = items[0].parentNode; items.filter(i => i.querySelector('input').checked).forEach(i => box.appendChild(i)); }
       const all = g.querySelectorAll('input').length, done = g.querySelectorAll('input:checked').length;
       const c = g.querySelector('.td-count'); if (c) c.textContent = `${done}/${all}`;
     });
@@ -4589,6 +4747,91 @@
     if (saved !== null && saved !== undefined && saved !== '') el.value = saved;
   });
   calcBudget();
+
+
+  // ===== 今天首頁 =====
+  // 時間一律用日本時間。網址加 ?now=2026-12-31T13:20 可以預覽旅途中的樣子。
+  const TRIP_START = Date.UTC(2026, 11, 30);
+  function jstNow() {
+    const q = new URLSearchParams(location.search).get('now');
+    if (q) { const m = q.match(/(\d+)-(\d+)-(\d+)(?:T(\d+):(\d+))?/); if (m) return new Date(Date.UTC(+m[1], m[2] - 1, +m[3], +(m[4] || 12), +(m[5] || 0))); }
+    return new Date(Date.now() + 9 * 3600000);   // 用 getUTC* 讀出來就是日本時間
+  }
+  function tripDayIdx() { const n = jstNow(); return Math.floor((Date.UTC(n.getUTCFullYear(), n.getUTCMonth(), n.getUTCDate()) - TRIP_START) / 86400000); }
+  const TODAY_TIMES = {
+    0: [[13, 40, '🚄 Toki 323 東京發車（23 號月台）'], [20, 30, '🎿 青達領雪具截止（18:30 開始）']],
+    1: [[14, 0, '三俁纜車 上山末班'], [14, 15, '三俁第 1 高速纜椅 上山末班（錯過上不了神樂區）'], [15, 0, '神樂纜車 上山末班'], [16, 30, '三俁纜車 下山最後一班'], [17, 30, '青達接駁收班']],
+    2: [[14, 0, '三俁纜車 上山末班'], [14, 15, '三俁第 1 高速纜椅 上山末班（錯過上不了神樂區）'], [15, 0, '神樂纜車 上山末班'], [16, 30, '三俁纜車 下山最後一班'], [17, 30, '青達接駁收班'],
+        [19, 10, '神立夜滑接駁 東口發車（25/26 時刻）'], [23, 20, '神立 → 東口 回程接駁（25/26 時刻）'], [24, 5, '神立 → 東口 末班接駁（25/26 時刻）']],
+    3: [[15, 0, 'THE VERANDA 圓頂帳篷最後入場'], [15, 30, 'THE VERANDA 咖啡廳最後點餐'], [17, 0, '石打白天纜車結束'], [17, 30, '青達集合最晚（石口）→ 載回店裡還雪具']],
+    5: [[18, 0, '青達還雪具截止（Jerry，有滑的話）']],
+    6: [[18, 10, '成田報到（BR195 20:20 T1／JX805 20:10 T2）']]
+  };
+  const TODAY_BRING = {
+    0: ['護照', '新幹線：Klook 的 QR Code → 東京駅 JR 綠色售票機換實體票'],
+    1: ['WAmazing「我的頁面」兌換券 → 三俁站纜車券窗口換 Mt.Naeba 1 日券（手機要能上網）', '日幣現金'],
+    2: ['WAmazing「我的頁面」兌換券 → 三俁站窗口換票（跟 12/31 一樣）', '神立夜滑 4 小時券 ¥3,900：晚上到現場窗口買', '日幣現金'],
+    3: ['WAmazing 石打 QR Code → 中央口售票機換票（Jerry・Phoebe）', '今天要還的雪具整套帶齊（Jerry 的租到 1/4）'],
+    6: ['護照', 'HATAGO 退房後就出發']
+  };
+  const TODAY_GUIDE = { 1: [['g-kagura', '神樂']], 2: [['g-kagura', '神樂'], ['g-kandatsu', '神立']], 3: [['g-ishiuchi', '石打丸山']] };
+  let todaySel = null;
+  function openGuide(id) { showSection('maps'); setTimeout(() => jumpTo(id), 450); }
+  function renderTodayTodo() {
+    const ul = document.getElementById('tdTodo'); if (!ul) return;
+    const open = [...document.querySelectorAll('#todo .td-item')].filter(i => !i.querySelector('input').checked);
+    ul.innerHTML = open.length ? open.map(i => { const b = i.querySelector('.td-text b'), sm = i.querySelector('.td-text small');
+      return `<li><b>${b ? b.innerHTML : ''}</b>${sm ? `<small>${sm.innerHTML}</small>` : ''}</li>`; }).join('') : '<li>都完成了 ✅</li>';
+    const h = document.querySelector('#tcTodo h3'); if (h) h.firstChild.textContent = `📌 還沒完成的事（${open.length}）`;
+  }
+  function renderTodayTimes() {
+    const ul = document.getElementById('tdTimes'); if (!ul) return;
+    const list = TODAY_TIMES[todaySel] || [], live = tripDayIdx() === todaySel, n = jstNow(), nowMin = n.getUTCHours() * 60 + n.getUTCMinutes();
+    ul.innerHTML = list.map(([h, m, what]) => {
+      const t = `${String(h % 24).padStart(2, '0')}:${String(m).padStart(2, '0')}`, d = h * 60 + m - nowMin;
+      let cls = '', left = '';
+      if (live) { if (d < 0) { cls = 'past'; left = '已過'; } else { if (d <= 45) cls = 'soon'; left = '還有 ' + (d >= 60 ? Math.floor(d / 60) + ' 小時 ' : '') + (d % 60) + ' 分'; } }
+      return `<li class="${cls}"><time>${t}</time><span class="what">${what}</span>${left ? `<span class="left">${left}</span>` : ''}</li>`;
+    }).join('');
+  }
+  function renderToday(sel) {
+    const days = [...document.querySelectorAll('.mcal-day')]; if (!days.length) return;
+    const idx = tripDayIdx(), inTrip = idx >= 0 && idx < days.length;
+    if (sel === undefined) sel = todaySel !== null ? todaySel : (inTrip ? idx : 0);
+    todaySel = sel;
+    const head = i => { const dh = days[i].querySelector('.mcal-dh'); return [dh.querySelector('b').textContent, dh.querySelector('span').textContent]; };
+    const title = document.getElementById('tdTitle'), sub = document.getElementById('tdSub');
+    if (idx < 0) { title.textContent = `還有 ${-idx} 天出發`; sub.textContent = '12/30（三）出發・越後湯澤 7 天 6 夜。下面可以先看每天的行程。'; }
+    else if (inTrip) { const [d, t] = head(idx); title.textContent = `今天 ${d}`; sub.textContent = t.replace(/^（(.)）/, '星期$1｜'); }
+    else { title.textContent = '旅程結束 🎿'; sub.textContent = '下面還是可以回顧每天的行程。'; }
+    document.getElementById('tdChips').innerHTML = days.map((_, i) => { const [d, t] = head(i);
+      return `<button class="${i === sel ? 'on' : ''} ${i === idx ? 'is-today' : ''}" onclick="renderToday(${i})">${d}<small>${i === idx ? '今天' : t.slice(0, 3)}</small></button>`; }).join('');
+    const [d, t] = head(sel);
+    document.getElementById('tdSchedH').textContent = `🗓 ${d}${t}`;
+    document.getElementById('tdSched').innerHTML = [...days[sel].querySelectorAll('.mrow')].map(r => r.outerHTML).join('');
+    renderTodayTimes();
+    const guides = TODAY_GUIDE[sel] || [];
+    document.getElementById('tdAlerts').innerHTML = guides.map(([id, name]) => { const a = document.querySelector(`#${id} .galert`);
+      return a ? `<div class="galert">${a.innerHTML}</div><a class="gl" onclick="openGuide('${id}')">${name}完整攻略・地圖 ›</a>` : ''; }).join('');
+    document.getElementById('tcTimes').style.display = (TODAY_TIMES[sel] || guides.length) ? '' : 'none';
+    const bring = TODAY_BRING[sel] || [];
+    document.getElementById('tdBring').innerHTML = bring.map(b => `<li>${b}</li>`).join('');
+    document.getElementById('tcBring').style.display = bring.length ? '' : 'none';
+    const note = document.querySelectorAll('.days-grid .day-card')[sel]; const dn = note && note.querySelector('.day-note');
+    document.getElementById('tdNote').innerHTML = dn ? dn.innerHTML : '';
+    document.getElementById('tcNote').style.display = dn ? '' : 'none';
+    // 出發前：待辦排最上面；旅途中：行程排最上面
+    const wrap = document.getElementById('tdWrap'), todo = document.getElementById('tcTodo');
+    if (inTrip) wrap.insertBefore(todo, document.getElementById('tcNote').nextSibling); else wrap.insertBefore(todo, wrap.firstChild);
+    renderTodayTodo();
+  }
+  renderToday();
+  setInterval(() => { if (document.getElementById('today').classList.contains('active')) renderTodayTimes(); }, 30000);
+
+  // 離線也能開：把網頁和雪道資料存在手機裡
+  if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
+    window.addEventListener('load', () => { navigator.serviceWorker.register('sw.js').catch(() => {}); });
+  }
 
   // Gear checklist
   function toggleCheck(el) {

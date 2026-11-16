@@ -1,11 +1,11 @@
 # 越後湯澤跨年滑雪 — 交接文件
 
 > 給下一個接手的 AI。讀完這份就能繼續做，不用重看之前的對話。
-> 最後更新：2026-11-04（新幹線、雪票、雪具全員都訂好；加入湯澤冬花火）
+> 最後更新：2026-11-16（網站改版：今天首頁、7 個分頁、已決定內容收合、離線可用、拿掉中文全名）
 
 ## 1. 專案是什麼
 
-- 使用者：**Jerry（陳冠文）**，用**繁體中文**溝通。
+- 使用者：**Jerry**，用**繁體中文**溝通。
 - 7 人跨年滑雪行程：**越後湯澤 12/30–1/5（2026–2027）**。
 - 網站：**https://jerry-6969.github.io/ski-trip/** （GitHub Pages）
 - Repo：**Jerry-6969/ski-trip**，整個網站只有一個檔案 `index.html`（HTML＋CSS＋JS 全部寫在裡面，約 4,400 行）。
@@ -24,10 +24,10 @@
 
 | 組 | 成員 | 備註 |
 |---|---|---|
-| A | Jerry、Phoebe（王淳筣） | 小 Su 教練 |
-| B | Sandy（卜郡廷）、Vivi（張家薇） | 阿仙教練；**1/3 之後的行程與交通自理，不列入規劃** |
+| A | Jerry、Phoebe | 小 Su 教練 |
+| B | Sandy、Vivi | 阿仙教練；**1/3 之後的行程與交通自理，不列入規劃** |
 | C | 文凱（Vivi 老公） | 不上課、自己滑；12/30–1/3 跟 B 組加床；**1/3 之後跟 Sandy・Vivi 一樣自理，不列入規劃** |
-| D | Jing（陳冠憬）、Lisa | Jing 跟 Michael 教練；**Lisa 不滑雪**；12/30–1/3 住天際溫泉，1/3 起住 HATAGO |
+| D | Jing、Lisa | Jing 跟 Michael 教練；**Lisa 不滑雪**；12/30–1/3 住天際溫泉，1/3 起住 HATAGO |
 
 ## 4. 目前確定的行程（雪場）
 
@@ -57,8 +57,16 @@
 
 ## 7. 網站結構（index.html）
 
-分頁（`.nav-tab` → `showSection(id)`，支援 `#id` 網址）：
-`itinerary`（每日行程，含桌機週曆 `.cal` 與手機版 `.mcal`）、`todo`、`restaurant`、`resorts`（雪場交通、雪票購買清單、決策表、接駁表）、`maps`（雪場地圖）、`gear`、`budget`、`daytrip`、`coach`。
+分頁列（`.nav-tab` → `showSection(id)`，支援 `#id` 網址）共 7 個：`today`（今天，預設頁）、`itinerary`（行程）、`todo`（待辦）、`resorts`（雪場交通）、`maps`（雪場地圖）、`restaurant`（餐廳）、`more`（更多）。
+`gear`、`budget`、`daytrip`、`coach` 四個 section 沒有自己的分頁，從「更多」頁或今天頁的按鈕進去（`MORE_IDS`，顯示時分頁列亮「更多」）。手機上分頁列是 7 等分、圖示在上文字在下，不用橫向滑。
+
+2026-11-16 改版重點：
+- **今天頁 `#today`**：`renderToday()`。日期用日本時間；出發前顯示倒數＋未完成待辦在最上面，旅途中（12/30–1/5）自動顯示當天。內容都是從別處複製過來的，不要在這裡另外維護行程：當天行程複製手機版週曆 `#mdN .mrow`、當天提醒複製 `.day-card` 的 `.day-note`、重要時間複製攻略卡的 `.galert`。只有 `TODAY_TIMES`（倒數用的時刻）、`TODAY_BRING`（要帶的票）是另外寫的，改行程時間時要一起改。**測試**：網址加 `?now=2026-12-31T13:20` 可以預覽旅途中的樣子。最下面有「給司機看」的日文卡。
+- **行程頁**：行程總表在最上面；機票／成員／住宿收在 `details#tripinfo`（`openTripInfo()` 會切過去並展開）。
+- **雪場交通頁**：雪票清單、當初的雪場比較（GALA 公告、SNOW LINK、各雪場卡片、決策總表、位置圖）都收進 `details.fold`，預設收合。
+- **待辦**：`countTodo()` 會把打勾的排到每組最後。
+- **離線**：`sw.js`（service worker）。自己網站的檔案 network-first（3.5 秒沒回應就用快取），所以平常 push 後會自動拿到新版，不用改版本號；Leaflet 從 CDN 快取。地圖底圖（OSM 圖磚）沒有離線，離線時只看得到雪道線和 GPS 點。`manifest.json`＋`icon-*.png` 讓手機可以「加入主畫面」。
+- **隱私**：網站是公開的。已加 `noindex`，網站和這份文件都**不要寫成員的中文全名**（青達訂單上的名字也不要放），也不要放訂單編號、教練價格。
 
 重點元件：
 - **週曆**：`.cal-b` 方塊用 `grid-row`，`row = 2 + round((時-7)*2)`（30 分一格），`grid-column` 2=12/30 … 8=1/5。手機版在 `.mcal-day#md0…md6`。改行程時桌機和手機版**都要改**。
@@ -76,7 +84,7 @@
 ## 8. 開發方式與注意
 
 - 編輯：用 Python 腳本做精確字串替換（先 `assert s.count(old)==1` 再 replace），比手動改安全。
-- 驗證：用 Playwright（Chromium 已裝）開 `file:///…/index.html`，檢查每個分頁沒有 JS 錯誤、手機寬度 390px 沒有水平溢出，並截圖目視檢查。外部網站（官網圖片、Overpass、OSM 圖磚、CDN）在這個環境連不到，測試時用 `page.route` 回傳假資料。
+- 驗證：用 Playwright（Chromium 已裝）開網站（測 service worker 要用本機 HTTP server，`file://` 不會註冊），檢查每個分頁沒有 JS 錯誤、手機寬度 390px 沒有水平溢出，並截圖目視檢查。外部網站（官網圖片、Overpass、OSM 圖磚、CDN）在這個環境連不到，測試時用 `page.route` 回傳假資料。
 - commit 訊息結尾加上工具要求的 Co-Authored-By／Session 行。
 - 已確認的資料都要附來源；網站上的價格、時間要標明是 25/26 還是 26/27。
 
