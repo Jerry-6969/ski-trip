@@ -1187,6 +1187,67 @@
     details.fold > .info-dark { padding: 18px 16px !important; }
     .jp-card .jp { font-size: 23px; }
   }
+
+  /* ===== 詳細流程（rundown） ===== */
+  .rd-who { display: flex; flex-wrap: wrap; gap: 8px; padding: 12px 60px 0; }
+  .rd-who button { border: 1.5px solid #cfe0ee; background: #fff; border-radius: 999px; padding: 9px 15px; font-size: 15.5px; font-weight: 700; color: #1c3d57; font-family: inherit; cursor: pointer; }
+  .rd-who button.on { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .rd-hint { padding: 14px 60px 0; font-size: 15px; font-weight: 700; color: #1c3d57; }
+  .rd-nrow { display: flex; gap: 10px; align-items: baseline; padding: 11px 0; border-bottom: 1px dashed #e3ebf2; cursor: pointer; color: #12283a; font-size: 16.5px; line-height: 1.55; }
+  .rd-nrow:last-child { border-bottom: none; }
+  .rd-nrow b { flex: 0 0 auto; min-width: 58px; text-align: center; background: #dfeaf3; color: #1c3d57; border-radius: 6px; font-size: 13.5px; padding: 2px 7px; }
+  .rd-nrow.cur b { background: #e8a33d; color: #2b1a00; }
+  .rd-nrow span { flex: 1; font-weight: 700; }
+  .rd-nrow i { display: block; font-style: normal; font-weight: 500; font-size: 14px; color: #5b6f80; }
+  .rd-dh { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+  .rd-dh h3 { font-family: 'Noto Sans TC', sans-serif; font-size: 23px; font-weight: 900; color: #12283a; line-height: 1.4; }
+  .rd-dh button { flex: 0 0 auto; border: 1.5px solid #cfe0ee; background: #fff; border-radius: 8px; padding: 8px 12px; font-size: 14.5px; font-weight: 700; color: var(--accent); font-family: inherit; cursor: pointer; }
+  .rd-n { font-size: 16px; line-height: 1.75; color: #3d5468; margin-top: 6px; }
+  .rd-list { display: flex; flex-direction: column; gap: 10px; }
+  .rd-step { background: #fff; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,.07); border: 2px solid transparent; scroll-margin-top: 84px; }
+  .rd-step.now { border-color: #e8a33d; }
+  .rd-step.past { opacity: .6; }
+  .rd-step summary, .rd-s { display: flex; gap: 12px; padding: 14px 14px; list-style: none; cursor: pointer; align-items: flex-start; }
+  .rd-s { cursor: default; }
+  .rd-step summary::-webkit-details-marker { display: none; }
+  .rd-t { flex: 0 0 58px; }
+  .rd-t b { display: block; font-size: 19px; font-weight: 900; color: #12283a; line-height: 1.35; font-variant-numeric: tabular-nums; }
+  .rd-t b.lab { font-size: 17px; }
+  .rd-t small { display: block; font-size: 13px; color: #5b6f80; line-height: 1.35; }
+  .rd-m { flex: 1; min-width: 0; }
+  .rd-tags { display: flex; flex-wrap: wrap; gap: 5px 7px; align-items: center; margin-bottom: 4px; }
+  .rd-tags span { font-size: 13.5px; font-weight: 700; color: #1c5b86; background: #e4f1fa; border-radius: 5px; padding: 2px 8px; }
+  .rd-tags em { font-style: normal; font-size: 13px; font-weight: 700; border-radius: 5px; padding: 2px 7px; }
+  .rd-tags em.ok { background: #e6f5ec; color: #1d6b3f; }
+  .rd-tags em.todo { background: #fdeeda; color: #8a4b00; }
+  .rd-tags em.now { background: #e8a33d; color: #2b1a00; }
+  .rd-h { font-size: 18px; font-weight: 800; color: #12283a; line-height: 1.45; }
+  .rd-one { font-size: 16px; color: #33495c; line-height: 1.65; margin-top: 3px; }
+  .rd-one b, .rd-b b { color: #b03a1e; font-weight: 800; }
+  .rd-ar { flex: 0 0 auto; font-size: 24px; line-height: 1; color: #7a92a6; transform: rotate(90deg); margin-top: 20px; transition: transform .15s; }
+  .rd-step[open] .rd-ar { transform: rotate(-90deg); }
+  .rd-b { border-top: 1px solid #eef3f8; padding: 12px 16px 16px; font-size: 16px; line-height: 1.75; color: #24384a; }
+  .rd-b ol { margin: 0; padding-left: 26px; }
+  .rd-b li { padding: 4px 0; }
+  .rd-b li::marker { font-weight: 800; color: var(--accent); }
+  .rd-b dl { margin: 10px 0 0; display: flex; flex-direction: column; gap: 7px; }
+  .rd-b dl:first-child { margin-top: 0; }
+  .rd-b dl > div { background: #f3f8fc; border-radius: 8px; padding: 8px 12px; }
+  .rd-b dl > div.w { background: #fff4e6; }
+  .rd-b dt { font-size: 14px; font-weight: 800; color: #4a6a84; }
+  .rd-b dl > div.w dt { color: #8a4b00; }
+  .rd-b dd { margin: 0; overflow-wrap: anywhere; }
+  .rd-b a { color: #1f78ad; font-weight: 700; cursor: pointer; }
+  .rd-jp { display: block; font-size: 21px; font-weight: 800; line-height: 1.5; color: #000; font-family: 'Noto Sans JP', 'Hiragino Sans', 'Noto Sans TC', sans-serif; }
+  .rd-l { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 12px; }
+  .rd-l a { display: inline-block; border: 1.5px solid #cfe0ee; border-radius: 9px; padding: 10px 15px; background: #fff; font-size: 15.5px; }
+  .rd-empty { background: #fff; border-radius: 10px; padding: 24px 18px; font-size: 16.5px; color: #3d5468; }
+  .rd-foot { font-size: 14px; line-height: 1.8; color: #4a6a84; }
+  @media (max-width: 768px) {
+    .rd-who { padding: 10px 20px 0; }
+    .rd-hint { padding: 14px 20px 0; }
+    .rd-dh h3 { font-size: 21px; }
+  }
 </style>
 </head>
 <body>
@@ -1247,6 +1308,7 @@
 <!-- NAV TABS -->
 <nav class="nav-tabs">
   <div class="nav-tab active" onclick="showSection('today', this)"><i>🏠</i>今天</div>
+  <div class="nav-tab" onclick="showSection('rundown', this)"><i>📋</i>流程</div>
   <div class="nav-tab" onclick="showSection('itinerary', this)"><i>📅</i>行程</div>
   <div class="nav-tab" onclick="showSection('todo', this)"><i>📌</i>待辦</div>
   <div class="nav-tab" onclick="showSection('resorts', this)"><i>🚡</i>雪場</div>
@@ -1264,6 +1326,7 @@
     <p class="today-sub" id="tdSub">12/30（三）出發・7 天 6 夜</p>
   </div>
   <div class="today-chips" id="tdChips"></div>
+  <div class="today-wrap" style="padding-bottom:0;"><div class="tcard" id="tcNow"><h3>📋 現在該做什麼<a onclick="showSection('rundown')">詳細流程 ›</a></h3><div class="tbody" id="tdNow"></div></div></div>
   <div class="today-wrap" id="tdWrap">
     <div class="tcard" id="tcTodo"><h3>📌 還沒完成的事<a onclick="showSection('todo')">全部待辦 ›</a></h3><div class="tbody"><ul class="ttodo" id="tdTodo"></ul></div></div>
     <div class="tcard" id="tcSched"><h3><span id="tdSchedH">🗓 行程</span><a onclick="showSection('itinerary')">完整行程 ›</a></h3><div class="tsched" id="tdSched"></div></div>
@@ -1284,7 +1347,33 @@
       <div class="jp-card"><div class="jp">HATAGO井仙まで お願いします。<br>越後湯沢駅 西口の前です。</div><div class="zh">回飯店 HATAGO 井仙（越後湯澤站西口對面）<br>新潟県南魚沼郡湯沢町湯沢2455｜☎ 025-784-3361</div></div>
       <div class="jp-card"><div class="jp">神立スノーリゾートまで お願いします。</div><div class="zh">去神立夜滑（從車站約 10 分鐘）<br>新潟県南魚沼郡湯沢町大字神立4121-1｜☎ 025-788-0111</div></div>
       <div class="jp-card"><div class="jp">越後湯沢駅 東口まで お願いします。</div><div class="zh">到越後湯澤站東口（青達雪具、神立接駁站牌都在東口）</div></div>
-      <div class="jp-card"><div class="jp">この住所まで お願いします。<br>湯沢町湯沢 2574-1</div><div class="zh">Jing・Lisa 12/30–1/3 住的天際溫泉飯店<br>新潟県南魚沼郡湯沢町湯沢 2574-1</div></div>
+      <div class="jp-card"><div class="jp">Trip7湯沢天空温泉ホテルまで お願いします。<br>湯沢町湯沢 1920-1</div><div class="zh">Jing・Lisa 12/30–1/3 住的天際溫泉飯店<br>新潟県南魚沼郡湯沢町湯沢 1920-1｜☎ 025-788-1125</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- RUNDOWN：詳細流程 -->
+<section class="section" id="rundown">
+  <div class="today-head">
+    <div class="today-eyebrow">RUNDOWN</div>
+    <h2 class="today-big">詳細流程</h2>
+    <p class="today-sub">現在該做什麼、怎麼做。選自己的名字，只看自己的步驟。</p>
+  </div>
+  <div class="rd-hint">你是誰？</div>
+  <div class="rd-who" id="rdWho"></div>
+  <div class="rd-hint">哪一天？</div>
+  <div class="today-chips" id="rdDays"></div>
+  <div class="today-wrap">
+    <div class="tcard" id="rdNowCard"><div class="tbody" id="rdNow"></div></div>
+    <div>
+      <div class="rd-dh"><h3 id="rdH"></h3><button id="rdAll" onclick="rdToggleAll()">全部展開</button></div>
+      <p class="rd-n" id="rdN"></p>
+    </div>
+    <div class="rd-list" id="rdList"></div>
+    <div class="rd-foot">
+      時間沒特別寫都是日本時間；寫「大約」的是建議時間，可以前後調整，沒寫的是訂好或公布的時間。<br>
+      <b>緊急電話</b>：警察 110、救護車／消防 119（日本）。<br>
+      📚 資料來源：我們自己的訂單；<a href="https://www.evaair.com/zh-tw/fly-prepare/at-the-airport/worldwide-airports/?countryCode=TSA" target="_blank" rel="noopener">長榮 松山報到</a>、<a href="https://matcha-jp.com/jp/6816" target="_blank" rel="noopener">羽田到東京站</a>、<a href="https://klook.com/en-US/notice_content/25816" target="_blank" rel="noopener">Klook N'EX 領票</a>、<a href="https://www.eki-net.com/top/tr/guide/registration/" target="_blank" rel="noopener">JR IC 卡綁定</a>、<a href="https://www.ravosport.com/ski_rental_detail.php?store_id=1" target="_blank" rel="noopener">青達東口店</a>、<a href="https://www.princehotels.co.jp/ski/kagura/winter/access/pdf/bus_time01.pdf" target="_blank" rel="noopener">神樂公車 26/27</a>、<a href="http://www.naeba.gr.jp/access/bus.pdf" target="_blank" rel="noopener">年底假日時刻說明</a>、<a href="https://www.wamazing.com/snow/items/15696" target="_blank" rel="noopener">WAmazing 石打</a>、<a href="https://www.kandatsu.com/price/" target="_blank" rel="noopener">神立票價</a>、<a href="https://travel.yahoo.co.jp/00922643/" target="_blank" rel="noopener">天際溫泉接送</a>、<a href="https://tokyotouristinfo.com/detail/M0156" target="_blank" rel="noopener">GINZA SIX 寄行李</a>（2026/12/24 查）。票價、時刻可能會變，以現場為準。
     </div>
   </div>
 </section>
@@ -1475,16 +1564,16 @@
         <div style="display:flex; flex-direction:column; gap:10px; border-left:1px solid rgba(255,255,255,0.1); padding-left:24px;">
           <div>
             <div style="font-size:12.5px; letter-spacing:2px; color:rgba(255,255,255,0.6); margin-bottom:3px;">地址</div>
-            <div style="color:white; font-size:15.5px; line-height:1.6;">〒949-6101<br>新潟縣南魚沼郡湯澤町湯澤 2574-1</div>
-            <div style="color:rgba(255,255,255,0.68); font-size:13.5px; margin-top:4px;">日文：新潟県南魚沼郡湯沢町湯沢 2574-1</div>
+            <div style="color:white; font-size:15.5px; line-height:1.6;">〒949-6101<br>新潟縣南魚沼郡湯澤町湯澤 1920-1<br>☎ 025-788-1125</div>
+            <div style="color:rgba(255,255,255,0.68); font-size:13.5px; margin-top:4px;">日文：Trip7湯沢天空温泉ホテル　新潟県南魚沼郡湯沢町湯沢 1920-1</div>
           </div>
           <div>
             <div style="font-size:12.5px; letter-spacing:2px; color:rgba(255,255,255,0.6); margin-bottom:3px;">交通</div>
-            <div style="color:rgba(255,255,255,0.85); font-size:14.5px;">🚕 越後湯澤站搭計程車</div>
+            <div style="color:rgba(255,255,255,0.85); font-size:14.5px;">🚕 越後湯澤站西口搭計程車，或走 5–10 分<br>🚌 免費接駁（免預約）：車站西口 15:00・16:00・17:00／飯店 8:00・9:00・10:00</div>
           </div>
           <div>
             <div style="font-size:12.5px; letter-spacing:2px; color:rgba(255,255,255,0.6); margin-bottom:3px;">地圖</div>
-            <a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%96%B0%E6%BD%9F%E7%9C%8C%E5%8D%97%E9%AD%9A%E6%B2%BC%E9%83%A1%E6%B9%AF%E6%B2%A2%E7%94%BA%E6%B9%AF%E6%B2%A22574-1" target="_blank" rel="noopener" style="color:#9bc4e0; font-size:14.5px;">📍 Google 地圖開啟</a>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Trip7%E6%B9%AF%E6%B2%A2%E5%A4%A9%E7%A9%BA%E6%B8%A9%E6%B3%89%E3%83%9B%E3%83%86%E3%83%AB" target="_blank" rel="noopener" style="color:#9bc4e0; font-size:14.5px;">📍 Google 地圖開啟</a>
           </div>
         </div>
       </div>
@@ -3530,7 +3619,7 @@
       <div class="gwrap">
         <div class="galert">⏰ <b>最重要的時間</b>：白天 <b>8:30–17:00</b>；夜滑 <b>16:00–20:00</b>（26/27：12/26–2/27 每天開，1/2 有）；青達集合最晚 <b>17:30</b>（再載回店裡還雪具）；THE VERANDA 咖啡廳 LO 15:30、圓頂帳篷最後入場 15:00</div>
         <details class="gsec ghl" open><summary>🗓 1/2 怎麼走</summary><div class="gbody"><ol class="gsteps">
-<li>從湯澤搭接駁到<b>中央口</b> → 換票：Jerry・Phoebe 的 WAmazing QR Code 到售票機換；買 Alpen 電子票的人到售票處問怎麼換</li>
+<li>青達接駁送到<b>石口（ハツカ石口）</b>；搭雪場自己的接駁可以到中央口 → 換票：Jerry・Phoebe 的 WAmazing QR Code 到售票機換；買 Alpen 電子票的人到售票處問怎麼換</li>
 <li>暖身：搭 <b>A-1 日出快線</b>到山腰 → <b>8 綠色道</b>（下車正前方）</li>
 <li>主要滑：<b>11 日出線</b>（1.35km 初級）、<b>3 天堂道</b>、<b>6 北丸山家庭雪場</b></li>
 <li>中午／下午：在山腰 <b>THE VERANDA</b> 吃鬆餅、預約<b>透明圓頂帳篷</b></li>
@@ -4330,6 +4419,7 @@
     tab = (tab && tab.classList.contains('nav-tab')) ? tab : navTabFor(id);
     if (tab) tab.classList.add('active');
     if (id === 'today' && typeof renderToday === 'function') renderToday();
+    if (id === 'rundown' && typeof renderRundown === 'function') renderRundown();
     try { history.replaceState(null, '', '#' + id); } catch (e) {}
     window.scrollTo({ top: document.querySelector('.nav-tabs').offsetTop, behavior: 'smooth' });
   }
@@ -4814,7 +4904,7 @@
     0: ['護照', '新幹線：各自帶「訂票時登記的那張 IC 卡」，直接刷新幹線閘門（不用印票）'],
     1: ['WAmazing「我的頁面」兌換券 → 三俁站纜車券窗口換 Mt.Naeba 1 日券（手機要能上網）', '日幣現金'],
     2: ['WAmazing「我的頁面」兌換券 → 三俁站窗口換票（跟 12/31 一樣）', '神立夜滑 4 小時券 ¥3,900：晚上到現場窗口買', '日幣現金'],
-    3: ['WAmazing 石打 QR Code → 中央口售票機換票（Jerry・Phoebe）', '今天要還的雪具整套帶齊（Jerry 的租到 1/4）'],
+    3: ['WAmazing 石打 QR Code → 石口的售票機換票（Jerry・Phoebe）', '今天要還的雪具整套帶齊（Jerry 的租到 1/4）'],
     4: ['新幹線：刷登記的 IC 卡（大宮 → 川越也用同一張扣）', '日幣現金（だるま市攤位、巴士）', '東京組：行李帶著，大宮站寄放（16:30 回來拿）', '東京組：とき310 紙本車票要先領好'],
     6: ['護照', '新幹線：刷登記的 IC 卡（Toki 310 09:14，記得早點退房）']
   };
@@ -4871,6 +4961,244 @@
   }
   renderToday();
   setInterval(() => { if (document.getElementById('today').classList.contains('active')) renderTodayTimes(); }, 30000);
+
+  // ===== 詳細流程（rundown）=====
+  // 每一步：t 開始時間（tw:1＝台灣時間，其他都是日本時間）、lab 取代時間顯示的字、est:1＝建議時間（不是訂好的）、
+  // who 誰（J Jerry・P Phoebe・W 文凱・S Sandy・V Vivi・G Jing・L Lisa）、st ok＝已訂已買 / todo＝還沒訂或還沒決定、
+  // one 一句話重點、how 照做步驟、rows [標題, 內容]、map 地圖搜尋字、tel 電話。改行程時這裡也要一起改。
+  const RD_NAMES = { J: 'Jerry', P: 'Phoebe', W: '文凱', S: 'Sandy', V: 'Vivi', G: 'Jing', L: 'Lisa' };
+  const RD_ALL = 'JPWSVGL';
+  const RD_DAYS = [
+    { d: '行前', s: '出發前', h: '出發前要做完的事', n: '這些事在台灣做完，到日本才不會卡住。' },
+    { d: 'Day 1', s: '12/30（三）', h: '12/30（三）出發 → 越後湯澤', n: '分三路出發：Jerry・Phoebe 松山→羽田；Sandy・Vivi・Jing・Lisa 桃園→成田；文凱 桃園→成田。晚上都在湯澤，18:30–20:30 領雪具。' },
+    { d: 'Day 2', s: '12/31（四）', h: '12/31（四）神樂滑雪 ＋ 跨年', n: '分兩隊上山：三俁口（Jerry・Phoebe・文凱）、田代口（Jing・Sandy・Vivi）。20:30 全員跨年晚餐。' },
+    { d: 'Day 3', s: '1/1（五）', h: '1/1（五）神樂 ＋ 神立夜滑', n: '白天跟昨天一樣分兩隊。晚上只有 Jerry・文凱去神立夜滑。' },
+    { d: 'Day 4', s: '1/2（六）', h: '1/2（六）石打丸山 全員', n: '6 個人一起滑（Lisa 不滑）。今天除了 Jerry，大家都要還雪具。' },
+    { d: 'Day 5', s: '1/3（日）', h: '1/3（日）川越一日遊 → 分開', n: '7 個人一起去川越。16:30 在大宮站分開：5 個人去東京，Jerry・Phoebe 回湯澤。' },
+    { d: 'Day 6', s: '1/4（一）', h: '1/4（一）Jerry・Phoebe 自由日', n: '只寫 Jerry・Phoebe；其他人 1/3 晚上起自己安排。' },
+    { d: 'Day 7', s: '1/5（二）', h: '1/5（二）銀座午餐 → 回台灣', n: '以 Jerry・Phoebe 為主；中午跟 Jing・Lisa・文凱在銀座吃飯。' }
+  ];
+  const RD = [
+  // ---------- 行前 ----------
+  [
+    { who: RD_ALL, i: '🛂', h: '護照放隨身包', one: '每個人帶自己的正本，不要放進託運行李。', how: ['出發前一晚就放進隨身包', '手機拍一張有照片那頁備用'] },
+    { who: RD_ALL, i: '📱', h: '填 Visit Japan Web（入境用的 QR Code）', one: '每個人都要有自己的 QR Code，最晚起飛前一天填完。', how: ['用自己的 Email 建帳號，填護照資料', '新增行程：填班機號碼（Jerry・Phoebe 填 BR192；文凱 IT200；Sandy・Vivi・Jing・Lisa 填 JX800）', '日本住宿填飯店地址、電話（在下面）', '填完「入境審查」和「海關申報」，產生 QR Code', '<b>截圖存在手機</b>，落地沒網路也能用'], rows: [['HATAGO', 'HATAGO井仙，〒949-6101 新潟県南魚沼郡湯沢町湯沢2455，025-784-3361'], ['天際溫泉', 'Trip7湯沢天空温泉ホテル，〒949-6101 新潟県南魚沼郡湯沢町湯沢1920-1，025-788-1125'], ['沒填怎麼辦', '還是可以在飛機上或機場寫紙本，只是比較慢']] },
+    { who: RD_ALL, i: '📶', h: '買日本 eSIM／網卡', one: '換雪票要用手機上網出示，山上也要聯絡，每個人都要有網路。', how: ['在台灣先買好、先安裝', '落地後再打開日本那張的行動數據'] },
+    { who: 'JP', i: '💳', h: '確認 4 班新幹線都綁到 IC 卡', st: 'todo', one: '每一班都要各自綁定，一個人一張卡，不能共用。', how: ['登入 JR-EAST Train Reservation 看訂單', '確認這 4 班都有綁：12/30 Toki 81、1/3 とき310、1/3 たにがわ405、1/5 Toki 310', '記住每個人綁的是哪一張卡，<b>整趟只用那一張</b>', '最晚要在發車前 4 分鐘綁完，別拖到車站'] },
+    { who: 'WSVGL', i: '💳', h: '帶一張 IC 卡（Suica／PASMO）', one: '在大宮 ⇄ 川越、去東京、坐公車都會用到。', how: ['沒有的話到成田機場買', '落地後儲值，建議先放 ¥3,000'] },
+    { who: RD_ALL, i: '🎫', h: '把票券都截圖', one: '訂單 QR Code、取票號碼、雪票頁面，全部截圖存好。', rows: [['Jerry・Phoebe', 'WAmazing 帳號先登入一次，確認「我的頁面」看得到神樂共通券 4 張、石打 2 張'], ['文凱・Sandy・Vivi', 'N\'EX 28 號、たにがわ405、とき310 的訂單；自己的雪票'], ['Jing・Lisa', 'Klook N\'EX QR Code 和座位憑證、たにがわ405、とき310 的訂單；Jing 的雪票']] },
+    { who: RD_ALL, i: '💴', h: '換日幣現金', st: 'todo', one: '公車、計程車、置物櫃、不倒翁市集、夜滑票都可能要現金。', how: ['每個人準備一些千圓鈔和零錢'] },
+    { who: RD_ALL, i: '🧳', h: '打包', one: '行動電源、鋰電池一定要放隨身，不能託運。', rows: [['滑雪的人', '雪衣、雪褲、防水手套、護目鏡、脖圍、發熱衣、毛襪、暖暖包'], ['安全帽', 'Jerry・Phoebe・Jing 要自己帶；文凱・Sandy・Vivi 有跟青達租'], ['大家', '防滑的鞋子、保濕、護唇膏、轉接頭（日本是兩孔扁插）'], ['清單', '<a onclick="showSection(\'gear\')">完整裝備清單 ›</a>']] },
+    { who: RD_ALL, i: '✈', h: '線上報到', one: '起飛前 48 小時內先用 App 辦好，到機場只要託運行李。' , rows: [['Jerry・Phoebe', '長榮 BR192，12/28 早上 07:15 起可以辦'], ['其他人', '星宇 JX800、虎航 IT200 用各自的 App 或官網']] }
+  ],
+  // ---------- Day 1 ----------
+  [
+    { t: '04:00', tw: 1, est: 1, who: 'W', i: '🛫', h: '文凱：到桃園機場第一航廈', st: 'ok', one: '虎航 IT200，06:10 起飛。最晚 05:10 辦完報到。', how: ['到第一航廈，找台灣虎航櫃檯（一般在 7 號，看現場螢幕）', '出示護照、託運行李、拿登機證', '過安檢、證照查驗', '05:30 前到登機門（登機證上有寫幾號）'], rows: [['要出示', '護照、登機證'], ['注意', '行動電源、鋰電池放隨身']] },
+    { t: '05:15', tw: 1, est: 1, who: 'JP', i: '🛫', h: 'Jerry・Phoebe：到松山機場第一航廈', st: 'ok', one: '長榮 BR192，07:15 起飛。櫃檯 05:15 開、06:35 關。', how: ['搭計程車去（這個時間捷運還沒開），前一晚先預約', '到第一航廈國際線出境大廳，看螢幕找長榮櫃檯', '出示護照、託運行李', '過安檢、證照查驗', '06:40 前到登機門'], rows: [['要出示', '護照、登機證（線上報到過也要去託運行李）'], ['注意', '起飛前 40 分鐘準時關櫃，遲到就上不了飛機']] },
+    { t: '06:00', tw: 1, est: 1, who: 'SVGL', i: '🛫', h: 'Sandy・Vivi・Jing・Lisa：到桃園機場第一航廈', st: 'ok', one: '星宇 JX800，08:25 起飛。最晚 07:25 辦完報到。', how: ['到第一航廈，看螢幕找星宇航空櫃檯', '出示護照、託運行李、拿登機證', '過安檢、證照查驗', '07:45 前到登機門'], rows: [['要出示', '護照、登機證'], ['注意', '12/30 是出國高峰，安檢會排隊，寧可早到']] },
+    { t: '10:35', who: 'W', i: '🛬', h: '文凱：成田第 2 航廈入境，等 Sandy・Vivi', one: '10:35 落地。等 12:35 那班 JX800，一樣是第 2 航廈。', how: ['出示 Visit Japan Web QR Code 入境', '領行李、過海關', '在第 2 航廈入境大廳找地方吃東西、休息', '有空先去 JR 售票機領今天的車票（步驟看 13:30）'], rows: [['注意', '下一班車是 14:23，中間有 3 個多小時，不用趕']] },
+    { t: '11:00', who: 'JP', i: '🛬', h: 'Jerry・Phoebe：羽田第 3 航廈入境', one: '出示 Visit Japan Web QR Code，領行李，過海關。', how: ['跟著「Arrivals／入国審査」走', '在機器或櫃檯出示 QR Code、護照，按指紋、拍照', '看螢幕找行李轉盤，領行李', '過海關，再出示一次 QR Code', '出來就是 2 樓入境大廳'], rows: [['預估', '大約 1 小時，12:00 左右出來']] },
+    { t: '12:00', est: 1, who: 'JP', i: '🚝', h: '羽田 → 東京站（單軌電車＋JR）', one: '單軌電車到浜松町，再換 JR 山手線到東京站，大約 25–40 分，¥686。', how: ['出 2 樓入境大廳後<b>往左走</b>，找「東京モノレール」閘門（右邊是京急線，不要走錯）', '先在售票機把 IC 卡儲值', '<b>刷綁定新幹線的那張 IC 卡</b>進站，手扶梯到 3 樓月台', '搭往「浜松町」的車，坐到終點站，空港快速最快 13 分', '在浜松町跟著「JR線」指標換車，搭山手線（往東京・上野）或京濱東北線（往大宮），3 站到東京', '到東京站<b>不要出閘門</b>'], rows: [['票', '沒有先買，直接刷 IC 卡扣款'], ['錯過車', '單軌電車幾分鐘一班，搭下一班就好']] },
+    { t: '12:45', est: 1, who: 'JP', i: '🍱', h: '東京站午餐（在閘門裡面吃）', one: '留在 JR 閘門內，GRANSTA 有很多吃的，也可以買便當上車吃。', how: ['吃完或買好便當，13:50 往新幹線走'] },
+    { t: '12:35', who: 'SVGL', i: '🛬', h: 'Sandy・Vivi・Jing・Lisa：成田第 2 航廈入境', one: '出示 Visit Japan Web QR Code，領行李，跟文凱會合。', how: ['在機器或櫃檯出示 QR Code、護照，按指紋、拍照', '領行李、過海關，再出示一次 QR Code', '到入境大廳跟文凱會合'], rows: [['預估', '大約 1 小時，13:30 左右出來']] },
+    { t: '13:30', est: 1, who: 'WSVGL', i: '🎫', h: '到 B1 的 JR 車站領票', st: 'ok', one: '車站叫「空港第2ビル駅」，在第 2 航廈地下 1 樓。先領票再進站。', how: ['搭手扶梯到地下 1 樓，找 <b>JR</b> 的售票機和閘門（旁邊是京成電鐵，不要走錯）', 'Jing・Lisa：在 JR 指定席售票機選「QR Code 領票」，掃 Klook 的 QR Code，每個人印一張<b>基本車票</b>；座位看 Klook 的座位憑證，那張就是特急券，車上查票要給看', '文凱・Sandy・Vivi：看訂單說明，寫要取票的就用同一種機器掃 QR Code 或輸入取票號碼', '沒有 IC 卡的人在這裡買，順便儲值'], rows: [['機器讀不到', '螢幕調到最亮、關掉深色模式再掃；還是不行就輸入取票號碼，或去旁邊的 JR 窗口'], ['時間', '14:10 前進站']] },
+    { t: '14:23', who: 'WSVGL', i: '🚆', h: 'N\'EX 28 號：成田 → 東京 15:15', st: 'ok', one: '從第 2 航廈站上車（車票寫第 1 航廈 14:20，是同一班車）。', how: ['14:10 到月台，看地上標示找車廂', '文凱・Sandy・Vivi：<b>7 號車 6A・6B・7A</b>', 'Jing・Lisa：<b>12 號車（綠色車廂）3A・3B</b>', '大行李放車廂前後的行李架，可以上鎖', '15:15 在「東京」下車'], rows: [['閘門不讓過', '車票寫第 1 航廈站沒關係，走有站務員的窗口給他看票'], ['沒趕上', '馬上去 JR 窗口問怎麼改下一班；新幹線是 17:12，還有時間']] },
+    { t: '14:00', est: 1, who: 'JP', i: '🚉', h: '換到新幹線月台', one: '走「新幹線のりかえ口」（東北・上越・北陸那一邊），刷同一張 IC 卡。', how: ['在站內跟著<b>綠色</b>的「東北・上越・北陸新幹線」指標走（藍色是東海道，不要走錯）', '在換乘閘門刷綁定的 IC 卡，座位看訂單或這一頁', '看螢幕找「とき 81 号 14:16 新潟」在幾號月台', '14:10 前到 11 號車的位置排隊'], rows: [['閘門不過', '走旁邊有站務員的通道，出示訂單和 IC 卡']] },
+    { t: '14:16', who: 'JP', i: '🚄', h: 'Toki 81：東京 → 越後湯澤 15:32', st: 'ok', one: '11 號車（綠色車廂）16C・16D。', how: ['大行李放頭上的架子或車廂最後一排座位後面', '15:25 開始準備下車', '在「越後湯沢」下車，出閘門刷同一張 IC 卡'], rows: [['沒趕上', '馬上去 JR 窗口，請他們安排下一班有位子的車']] },
+    { t: '15:15', who: 'WSVGL', i: '🎫', h: '東京站：把兩張新幹線票都領好', st: 'todo', one: '有將近 2 小時。今天的たにがわ405 和 1/3 的とき310 一起領。', how: ['N\'EX 在很深的地下月台，搭手扶梯上來要 10 分鐘', '找 JR 的<b>指定席售票機</b>（JR 東日本的，不是東海道新幹線的橘色機器）', '選領票 → 掃訂單 QR Code 或輸入取票號碼 → 印票', '<b>今天的票</b>（たにがわ405）和 <b>1/3 的票</b>（とき310 越後湯澤 → 大宮）都印出來', '每個人自己收好自己的票，1/3 的先放進護照夾', '買便當上車吃：到湯澤已經 18:36，還要趕領雪具'], rows: [['機器領不到', '去「みどりの窓口」，給站務員看訂單'], ['注意', '1/3 的票今天不領，1/3 早上在湯澤排隊會很趕']] },
+    { t: '15:40', est: 1, who: 'JP', i: '🏯', h: 'Jerry・Phoebe：HATAGO 井仙入住', st: 'ok', one: '越後湯澤站<b>西口</b>出來正對面，走 1 分鐘。14:00 起可入住。', how: ['出閘門後往<b>西口</b>走，過馬路就是', '從建築物左邊的旅館入口進去，脫鞋', '用觸控螢幕或找櫃檯辦入住，出示護照，<b>記下 4 位數的房門密碼</b>', '問 3 件事：雪具放哪裡、早餐幾點、大浴場時間', '放好行李'], rows: [['地址', '湯沢町湯沢2455'], ['溫泉', '大浴場 14:00 – 隔天 10:00'], ['住幾晚', '6 晚，1/5 退房']], map: '越後湯澤 HATAGO井仙', tel: '025-784-3361' },
+    { t: '17:00', est: 1, who: 'JP', i: '🍽', h: 'Jerry・Phoebe：先吃晚餐', one: '不用訂位，車站附近找。18:20 前吃完去領雪具。', rows: [['去哪吃', '<a onclick="showSection(\'restaurant\')">餐廳清單 ›</a>']] },
+    { t: '17:12', who: 'WSVGL', i: '🚄', h: 'たにがわ405：東京 → 越後湯澤 18:36', st: 'ok', one: '6 號車。文凱・Sandy・Vivi 4A・4B・4C，Jing・Lisa 9D・9E。', how: ['16:50 進新幹線閘門（東北・上越・北陸那一邊）', '去 21 號月台，上車前再看一次螢幕', '紙本車票：兩張疊在一起插進閘門，記得拿回來', '18:30 準備下車，在<b>「越後湯沢」下車</b>'], rows: [['注意', '這班車的終點是「ガーラ湯沢」，不要坐過頭'], ['坐過頭', '在 GALA 站找站務員，搭回頭車或計程車回越後湯澤，約 5 分鐘']] },
+    { t: '18:30', who: 'JP', i: '🎿', h: 'Jerry・Phoebe：青達雪具領裝備', st: 'ok', one: '東口店，18:30–20:30。從車站東口出去左轉，走 5 分鐘。', how: ['帶護照、訂單', '報訂單上的名字，領雪板、雪鞋', '<b>雪鞋當場穿起來走一走</b>，腳跟不能浮起來，腳趾不能頂到痛', '確認固定器角度、左腳還是右腳在前', '問明天的接駁：16:30 從神樂三俁口回湯澤，加青達 LINE', '拍一張雪板的照片，免得拿錯', '雪具拿回飯店，放在 Check-in 時問好的地方'], rows: [['租到哪天', 'Phoebe 到 1/2；Jerry 到 1/4'], ['安全帽', '你們自己帶的，沒有租'], ['注意', '下午 14:00–16:00 也能領，但 16:00–18:30 不辦領取']], map: '青達雪具 東口店 越後湯沢' },
+    { t: '18:40', who: 'WSV', i: '🏯', h: '文凱・Sandy・Vivi：HATAGO 井仙入住', st: 'ok', one: '車站<b>西口</b>出來正對面，走 1 分鐘。放好行李馬上去領雪具。', how: ['出閘門往<b>西口</b>走，過馬路就是', '從建築物左邊的旅館入口進去，脫鞋', '用觸控螢幕或找櫃檯辦入住，出示護照；三個人同一間，文凱是加床', '<b>記下 4 位數的房門密碼</b>', '19:10 前出門去青達'], rows: [['地址', '湯沢町湯沢2455'], ['住幾晚', '4 晚，1/3 退房'], ['溫泉', '大浴場 14:00 – 隔天 10:00']], map: '越後湯澤 HATAGO井仙', tel: '025-784-3361' },
+    { t: '18:40', who: 'GL', i: '♨', h: 'Jing・Lisa：天際溫泉飯店入住', st: 'ok', one: 'Trip7湯沢天空温泉ホテル。從西口搭計程車，或走 5–10 分鐘。', how: ['出閘門往<b>西口</b>走，在計程車站搭車，給司機看下面的日文', '飯店的免費接駁只有 15:00、16:00、17:00，這時間已經沒有了', '說訂房人的名字，出示護照', '放好行李，Jing 19:30 前出門去青達領雪具'], rows: [['給司機看', '<span class="rd-jp">Trip7湯沢天空温泉ホテルまで お願いします。<br>湯沢町湯沢1920-1</span>'], ['住幾晚', '4 晚，1/3 早上 10:00 前退房'], ['溫泉', '15:00–25:00、5:00–10:00']], map: 'Trip7湯沢天空温泉ホテル', tel: '025-788-1125' },
+    { t: '19:15', est: 1, who: 'WSVG', i: '🎿', h: '文凱・Sandy・Vivi・Jing：青達雪具領裝備', st: 'ok', one: '東口店，<b>20:30 關</b>。從車站東口出去左轉，走 5 分鐘。', how: ['從飯店穿過車站到東口', '帶護照、訂單，報訂單上的名字', '文凱：雪板、雪鞋、安全帽', 'Sandy・Vivi：雪板、雪鞋、安全帽', 'Jing：雪板、雪鞋（安全帽自己帶）', '<b>雪鞋當場穿起來走一走</b>，不合馬上換', '拍一張雪板的照片，免得拿錯', '問能不能送你們和雪具回飯店'], rows: [['租到哪天', '大家都是到 1/2'], ['沒趕上 20:30', '先傳 LINE 給青達；不行的話，隔天早上 7:30 開店去領（Jing・Sandy・Vivi 會趕不上 9 點的課，盡量今天領）']], map: '青達雪具 東口店 越後湯沢' },
+    { t: '20:30', est: 1, who: 'WSVGL', i: '🍽', h: '文凱・Sandy・Vivi・Jing・Lisa：晚餐', one: '沒有訂位。車上有吃便當的話就簡單吃。', how: ['車站附近找還開著的店，先問「ラストオーダー」是幾點', '太晚就去便利商店'], rows: [['去哪吃', '<a onclick="showSection(\'restaurant\')">餐廳清單 ›</a>']] },
+    { t: '21:30', est: 1, who: RD_ALL, i: '🌙', h: '睡前：把明天準備好', one: '衣服、票、集合時間都確認好再睡。', how: ['跟教練確認明天幾點、在哪裡上車（Jerry・Phoebe・文凱問小 Su；Jing 問 Michael；Sandy・Vivi 問阿仙）', '發熱衣、中層、雪衣雪褲、襪子排好', '手機、行動電源充飽', '護目鏡、手套、票、現金放進同一個包'], rows: [['Jerry・Phoebe', '石打的票如果要退，今天 23:59（日本時間）前要退，而且不能先產生 QR Code']] }
+  ],
+  // ---------- Day 2 ----------
+  [
+    { t: '06:45', est: 1, who: 'SVG', i: '🌅', h: '田代組：起床、早餐', one: '9 點上課，要比另一隊早出門。', how: ['吃早餐，穿好雪衣雪褲', '看神樂官網今天有沒有停駛'], rows: [['查營運', '<a href="https://www.princehotels.co.jp/ski/kagura/winter/" target="_blank" rel="noopener">神樂官網 ›</a>']] },
+    { t: '07:20', est: 1, who: 'SVG', i: '🚐', h: 'Jing・Sandy・Vivi：去神樂「田代口」', st: 'todo', one: '教練載，或搭 07:40 的公車。<b>青達的接駁不去田代。</b>', how: ['<b>教練會載</b>：照昨晚約的時間和地點上車，雪具帶齊', '<b>自己去</b>：07:20 到越後湯澤站<b>東口 1 號</b>公車站排隊', '搭 <b>07:40 急行</b>，07:58 三俁先不要下車，<b>08:10 到田代</b>下車', '下車付車資 ¥570，雪板另外 ¥100，準備零錢'], rows: [['下一班', '09:00 開、09:30 到，趕不上 9 點的課'], ['時刻表', '12/29–1/3 都用假日時刻表'], ['沒趕上', '馬上打給教練，搭計程車去「かぐらスキー場 田代ステーション」']], map: 'かぐらスキー場 田代ステーション', tel: '025-789-3111' },
+    { t: '08:00', est: 1, who: 'JPW', i: '🌅', h: '三俁組：早餐、換裝', one: '08:55 在飯店門口集合，雪具、票、現金帶齊。', how: ['吃早餐，穿好雪衣雪褲', '看神樂官網今天有沒有停駛', '確認手機可以上網（換票要用）'], rows: [['要帶', '雪板、雪鞋、安全帽、護目鏡、手套、手機、現金、行動電源'], ['查營運', '<a href="https://www.princehotels.co.jp/ski/kagura/winter/" target="_blank" rel="noopener">神樂官網 ›</a>']] },
+    { t: '08:15', est: 1, who: 'SVG', i: '🎫', h: '田代站：換雪票、上山', st: 'ok', one: '在田代站的售票窗口換票，搭田代纜車上去找教練。', how: ['WAmazing 共通券：打開「我的頁面」給窗口看，換成 Mt.Naeba 1 日券', '在官網買的票：照訂單說明到機器或窗口取票', '票收好，搭纜車、過閘門都要用', '搭田代纜車上山，08:50 前跟教練會合'], tel: '025-789-3111' },
+    { t: '09:00', who: 'SVG', i: '🏂', h: '田代組：上課 09:00–15:00', st: 'ok', one: 'Jing 跟 Michael；Sandy・Vivi 跟阿仙。', how: ['中間午休看教練安排', '想跟另一隊會合：請教練帶到神樂區的<b>和田小屋</b>，中午約在那裡吃飯'], rows: [['注意', '從田代到神樂要走中級的連絡道，自己不要亂走']] },
+    { t: '09:00', who: 'JPW', i: '🚐', h: '小 Su 來接 → 神樂「三俁口」', st: 'ok', one: 'Jerry・Phoebe・文凱三個人一起，車程約 20 分鐘。', how: ['在昨晚跟小 Su 約好的地方上車', '雪板、雪鞋、安全帽一起放上車'], rows: [['找不到人', '先打給小 Su，再請飯店櫃檯幫忙'], ['備案', '搭計程車去「かぐらスキー場 みつまたステーション」，約 15–20 分鐘']], map: 'かぐらスキー場 みつまたステーション', tel: '025-788-9221' },
+    { t: '09:30', est: 1, who: 'JPW', i: '🎫', h: '三俁站：換雪票', st: 'ok', one: '先換票再做別的事，年底窗口一定排隊。', how: ['進三俁站，找<b>纜車券窗口</b>', '打開 WAmazing →「我的頁面」→ 神樂共通券，給窗口看（<b>要連得上網</b>）', '換成 <b>Mt.Naeba 1 日券</b>', '一個人一張。今天用一張，1/1 再換另一張', '文凱用自己買的票換', '票收好，搭纜車、過閘門都要用'], rows: [['網路連不上', '用同伴的手機熱點；不要只給截圖'], ['票的時間', '用到 16:30']] },
+    { t: '10:00', who: 'JP', i: '🏂', h: 'Jerry・Phoebe：上課 10:00–15:00', st: 'ok', one: '小 Su，上 2 小時、休 1 小時、再上 2 小時。', how: ['搭三俁纜車上山', '跟著小 Su 走，要去神樂區會搭纜椅和纜車', '午休約 12:00，在神樂區的和田小屋或纜車山頂站吃飯'], rows: [['地圖', '<a onclick="openGuide(\'g-kagura\')">神樂雪道、餐廳 ›</a>']] },
+    { t: '10:00', who: 'W', i: '⛷', h: '文凱：自由滑', one: '跟 Jerry・Phoebe 一起上山，自己滑，約好幾點會合。', how: ['搭三俁纜車上山 → 三俁第 1 高速纜椅 → 神樂纜車，到神樂區', '12:00 跟大家約在和田小屋吃飯', '15:00 回來跟 Jerry・Phoebe 會合'], rows: [['末班', '三俁第 1 高速纜椅 14:15、神樂纜車 15:00，錯過就上不了神樂區'], ['地圖', '<a onclick="openGuide(\'g-kagura\')">神樂雪道、餐廳 ›</a>']] },
+    { t: '10:00', est: 1, who: 'L', i: '♨', h: 'Lisa：自由時間', one: '沒有排行程，20:15 到晚餐的餐廳就好。', how: ['可以搭湯澤高原纜車上山看雪景（走路或搭車就到）', '車站裡的「ぽんしゅ館」可以試喝清酒、買伴手禮', '回飯店泡溫泉（15:00 開）'] },
+    { t: '15:00', who: 'JPW', i: '⛷', h: '三俁組：下課，再滑一下', one: '<b>16:00 開始往下山的纜車移動</b>，不要拖。', how: ['在神樂區的話，搭神樂纜車下來（<b>15:45 停</b>），或滑 E1 纜車道回三俁', '16:00 往三俁纜車站走', '用 LINE 告訴青達大約幾點到'], rows: [['不要走', 'MR1 下山道是中級，新手搭纜車下山']] },
+    { t: '15:00', who: 'SVG', i: '🚐', h: '田代組：下課、回湯澤', st: 'todo', one: '搭田代纜車下山（<b>16:30 停</b>），教練載或搭公車回去。', how: ['下課時問教練能不能載回飯店', '自己回去：在田代站的公車站搭往「湯沢駅前」的車，約 30 分鐘', '<b>一到田代就先拍下回程時刻表</b>，班次不多'], rows: [['注意', '青達的接駁不到田代'], ['沒車了', '請田代站的服務台幫忙叫計程車']] },
+    { t: '16:00', est: 1, who: 'JPW', i: '🚡', h: '三俁纜車下山', one: '<b>末班 16:30</b>。下來後雪板先刷掉雪。', how: ['搭三俁纜車下山', '在三俁口等青達的車'], rows: [['沒搭到', '馬上找纜車站的工作人員，不要自己走下山']] },
+    { t: '16:30', est: 1, who: 'JPW', i: '🚐', h: '青達接駁：三俁口 → 飯店', st: 'todo', one: '青達<b>17:30 收班</b>，每人每天來回一次。', how: ['到昨天約好的集合點', '說住 HATAGO 井仙', '到飯店把雪具放好，雪鞋內襯拿出來晾乾'], rows: [['車沒來', '傳 LINE 給青達；或在三俁站前搭公車回湯澤（¥400），或叫計程車']] },
+    { t: '17:30', est: 1, who: RD_ALL, i: '♨', h: '休息、泡溫泉、換衣服', one: '20:30 才吃飯，先吃點東西墊一下。', rows: [['HATAGO', '大浴場到隔天 10:00'], ['天際溫泉', '15:00–25:00']] },
+    { t: '20:15', est: 1, who: RD_ALL, i: '🚶', h: '出門去跨年晚餐', one: '餐廳離車站走 1 分鐘。', how: ['HATAGO 的人走過去', 'Jing・Lisa 從天際溫泉走過來或搭計程車', '20:25 在餐廳門口集合'], rows: [['給司機看', '<span class="rd-jp">湯沢食堂だるままで お願いします。<br>湯沢町湯沢317-8</span>']], map: '新潟地酒炉端焼き 湯沢食堂だるま' },
+    { t: '20:30', who: RD_ALL, i: '🍽', h: '跨年晚餐：湯沢食堂だるま', st: 'ok', one: '7 人已訂位，海鮮爐端燒套餐，¥4,279／人，待到 22:30。', how: ['報訂位人的名字、7 個人', '飲料另外點', '提醒店家：有 1 個人只吃海鮮和蔬菜', '22:00 最後點餐，22:30 離開'], rows: [['地址', '湯沢町湯沢317-8'], ['遲到', '一定要先打電話']], map: '新潟地酒炉端焼き 湯沢食堂だるま', tel: '025-784-2566' },
+    { t: '22:30', who: RD_ALL, i: '🎆', h: '跨年：待在湯澤', st: 'todo', one: '地點還沒決定，吃飯時一起決定。', how: ['想喝酒：車站附近的酒吧', '想安靜：回飯店泡湯、看電視倒數', '田代組明天 9 點上課，不要太晚睡'], rows: [['酒吧', '<a onclick="showSection(\'restaurant\');setTimeout(()=>jumpTo(\'rc-bar\'),400)">酒吧清單 ›</a>'], ['煙火', 'NASPA 的煙火是 22:00，剛好在吃飯；半夜 12 點湯澤沒有查到煙火']] }
+  ],
+  // ---------- Day 3 ----------
+  [
+    { t: '06:45', est: 1, who: 'SVG', i: '🌅', h: '田代組：起床、早餐', one: '跟昨天一樣，9 點上課。', rows: [['查營運', '<a href="https://www.princehotels.co.jp/ski/kagura/winter/" target="_blank" rel="noopener">神樂官網 ›</a>']] },
+    { t: '07:20', est: 1, who: 'SVG', i: '🚐', h: 'Jing・Sandy・Vivi：去神樂「田代口」', st: 'todo', one: '教練載，或東口 1 號站牌 <b>07:40 急行</b>，08:10 到田代。', how: ['跟昨天一樣：07:20 到東口排隊', '08:10 在田代下車，¥570＋雪板 ¥100'], rows: [['注意', '青達不去田代；下一班 09:00 會遲到']], map: 'かぐらスキー場 田代ステーション', tel: '025-789-3111' },
+    { t: '08:15', est: 1, who: 'SVG', i: '🎫', h: '田代站：換雪票、上山', st: 'ok', one: 'WAmazing 每天都要重新換一張；2 日券直接用昨天那張。', how: ['WAmazing：打開「我的頁面」，出示<b>另一張</b>共通券換票', '搭田代纜車上山，08:50 前跟教練會合'] },
+    { t: '09:00', who: 'SVG', i: '🏂', h: '田代組：上課 09:00–15:00', st: 'ok', one: 'Jing 跟 Michael；Sandy・Vivi 跟阿仙。今天是最後一堂。' },
+    { t: '09:30', lab: '上午', who: 'JPW', i: '🚐', h: '小 Su 來接 → 三俁口', st: 'todo', one: '<b>時間還沒定</b>，12/31 當面跟小 Su 約好。', how: ['吃飽早餐，穿好雪衣雪褲', '在約好的時間、地點上車', '元旦換票人很多，課是 12:00，建議最晚 10:30 出發'], rows: [['備案', '東口 1 號站牌搭往苗場方向的公車，在「かぐら三俣スキー場前」下車，¥400＋雪板 ¥100']], map: 'かぐらスキー場 みつまたステーション', tel: '025-788-9221' },
+    { t: '10:00', est: 1, who: 'L', i: '♨', h: 'Lisa：自由時間', one: '元旦很多店休息，吃的先準備好。', how: ['可以去附近的神社新年參拜', '泡溫泉、逛車站裡的商店'] },
+    { t: '10:45', est: 1, who: 'JPW', i: '🎫', h: '三俁站：換雪票', st: 'ok', one: '跟昨天一樣，用 WAmazing 的<b>另一張</b>票換 Mt.Naeba 1 日券。', how: ['纜車券窗口出示「我的頁面」', '文凱用自己買的票換', '換好先上山滑一下暖身，或吃點東西'], rows: [['票的時間', '用到 16:30']] },
+    { t: '12:00', who: 'P', i: '🏂', h: 'Phoebe：上課 12:00–16:00', st: 'ok', one: '小 Su，4 小時<b>中間不休息</b>，11:30 前先吃飽。', how: ['口袋放巧克力、小瓶水', '16:00 下課要<b>馬上下山</b>：三俁纜車 16:30 是最後一班'], rows: [['提醒小 Su', '最後半小時留在三俁區，才來得及下山']] },
+    { t: '12:00', who: 'JW', i: '⛷', h: 'Jerry・文凱：自由滑', one: '15:45 前回到三俁區，等 Phoebe 下課。', how: ['先去神樂區滑，午餐避開 11:30–13:00 的人潮', '晚上還要夜滑 4 小時，不要滑到沒力'], rows: [['末班', '三俁第 1 高速纜椅 14:15、神樂纜車上山 15:00、下山 15:45'], ['地圖', '<a onclick="openGuide(\'g-kagura\')">神樂雪道、餐廳 ›</a>']] },
+    { t: '15:00', who: 'SVG', i: '🚐', h: '田代組：下課、回湯澤', st: 'todo', one: '搭田代纜車下山（<b>16:30 停</b>），教練載或搭公車。', how: ['跟教練道別、拍照', '公車往「湯沢駅前」，時刻看站牌'], rows: [['注意', '青達的接駁不到田代']] },
+    { t: '16:00', who: 'JPW', i: '🚡', h: '下課馬上搭三俁纜車下山', one: '<b>末班 16:30</b>，只有半小時。', how: ['Jerry・文凱先在三俁纜車站等', '三個人一起下山'], rows: [['沒搭到', '馬上找纜車站的工作人員，不要自己走下山']] },
+    { t: '16:30', est: 1, who: 'JPW', i: '🚐', h: '回湯澤', st: 'todo', one: '小 Su 載，或搭青達接駁（<b>17:30 收班</b>）。', how: ['中午前先問小 Su 能不能載回飯店', '不行就傳 LINE 給青達約 16:40 在三俁口'] },
+    { t: '17:00', est: 1, who: 'JW', i: '🍜', h: 'Jerry・文凱：快速吃晚餐、休息', one: '17:45 要出門。神立晚上餐廳大多不開，先吃飽。', how: ['17:00 到飯店，換掉濕的內層和襪子', '便利商店或車站附近快速吃', '帶毛巾和乾淨的衣服（滑完要泡湯）'], rows: [['要帶', '雪板、雪鞋、安全帽、護目鏡（晚上用透明或淺色鏡片）、毛巾、現金']] },
+    { t: '17:00', est: 1, who: 'PSVGL', i: '♨', h: '休息、泡溫泉', one: '先打電話問今晚想吃的店有沒有開，再去泡湯。', how: ['雪鞋內襯拿出來晾乾，明天還要穿', '濕手套放暖氣旁邊'], rows: [['HATAGO', '大浴場到隔天 10:00'], ['天際溫泉', '15:00–25:00']] },
+    { t: '18:00', est: 1, who: 'PSVGL', i: '🍽', h: 'Phoebe・Sandy・Vivi・Jing・Lisa：晚餐', st: 'todo', one: '沒有訂位。元旦很多店公休，下午先打電話問有沒有開。', rows: [['去哪吃', '<a onclick="showSection(\'restaurant\')">餐廳清單 ›</a>'], ['都沒開', '飯店附近的便利商店，或問飯店櫃檯']] },
+    { t: '17:45', est: 1, who: 'JW', i: '🚕', h: 'Jerry・文凱：去神立', st: 'todo', one: '搭計程車約 10 分鐘。青達晚上不接送。', how: ['在越後湯澤站搭計程車，給司機看日文', '想省錢：東口有免費接駁，約 7 分鐘；夜滑的班次看站牌（去年第一班夜滑接駁是 19:10）'], rows: [['給司機看', '<span class="rd-jp">神立スノーリゾートまで お願いします。</span>']], map: '神立スノーリゾート', tel: '025-788-0111' },
+    { t: '18:00', who: 'JW', i: '🌙', h: '神立夜滑 18:00–22:00', st: 'todo', one: '現場買<b>夜滑 4 小時券 ¥3,900</b>，從第一次過閘門開始算。', how: ['到 GROUND BASE（中心大樓）的售票處，說「ナイター 4時間券」', '貴重物品放置物櫃（¥100–800）', '先滑織女星（ベガ）暖身，再去北河三、南河三，都是初級', '兩個人一起行動，約好 21:45 回大樓'], rows: [['不要去', '獵戶座、武仙座等上級道；北河三旁邊的跳台區'], ['地圖', '<a onclick="openGuide(\'g-kandatsu\')">神立雪道 ›</a>']] },
+    { t: '22:00', est: 1, who: 'JW', i: '♨', h: '神之湯泡湯', one: '中心大樓 4 樓，今天是週五，開到隔天早上 9 點。2 小時 ¥1,500。', how: ['先看好回程接駁幾點，再決定泡多久', '浴巾可以租 ¥300'] },
+    { t: '23:00', est: 1, who: 'JW', i: '🚌', h: '回湯澤', st: 'todo', one: '免費接駁到越後湯澤站東口，或搭計程車。', how: ['一到神立就先拍下回程時刻表', '到東口後穿過車站，從西口出去就是 HATAGO'], rows: [['去年的時刻', '21:55、23:20、24:05（末班）；今年以站牌為準'], ['沒車了', '請櫃檯叫計程車，給司機看「HATAGO井仙まで お願いします。」']] },
+    { t: '21:00', est: 1, who: 'PSVGL', i: '🌙', h: '睡前：約好明天的車', st: 'todo', one: '傳 LINE 給青達：明天 6 個人去石打，幾點、在哪裡上車。', how: ['HATAGO 5 個人（Jerry・Phoebe・文凱・Sandy・Vivi）、天際溫泉 1 個人（Jing）', '建議約 08:00 出發', '順便問：下午還雪具的集合點在石口哪裡'] }
+  ],
+  // ---------- Day 4 ----------
+  [
+    { t: '07:15', est: 1, who: 'JPWSVG', i: '🌅', h: '早餐、換裝', one: '租的雪具<b>整套</b>帶出門，今天直接在雪場還。', how: ['Phoebe・文凱・Sandy・Vivi・Jing：雪板、雪鞋、租的安全帽全部帶', 'Jerry：雪具租到 1/4，今天不用還', '雪鞋的鞋墊、自己的東西先拿出來'], rows: [['要帶', '一雙走路的鞋（還完雪鞋要穿）、手機、現金、票']] },
+    { t: '08:00', est: 1, who: 'JPWSVG', i: '🚐', h: '青達接駁 → 石打丸山「石口」', st: 'todo', one: '照昨晚約的時間上車，車程 15–20 分鐘。到的是<b>石口（ハツカ石口）</b>。', how: ['在約好的地方等，提早 10 分鐘', '下車時問司機：<b>下午 17:30 在哪裡集合</b>，拍照記下來', '記住自己是從「ハツカ石口」進來的，下午要回同一個口'], rows: [['備案', '越後湯澤站東口搭石打丸山自己的免費接駁，時刻看站牌']], map: '石打丸山スキー場 ハツカ石口', tel: '025-783-2222' },
+    { t: '08:25', est: 1, who: 'JPWSVG', i: '🎫', h: '換雪票', st: 'ok', one: 'Jerry・Phoebe 用 WAmazing QR Code 到售票機換；其他人看自己的票。', how: ['Jerry・Phoebe：打開 WAmazing「我的頁面」→ 石打 1 日券 → <b>產生 QR Code</b> → 對著自動售票機掃 → 拿 IC 卡雪票', '用 Alpen 電子票的人：打開手機上的票，給售票處的人看，問在哪裡換', '票放進左邊口袋'], rows: [['機器不能用', '去售票窗口，給他看 QR Code'], ['票很重要', '通過閘門那一刻開始算使用，弄丟不補']] },
+    { t: '09:00', est: 1, who: 'JPWSVG', i: '⛷', h: '一起滑石打丸山', one: '沒有教練課，6 個人一起玩。', how: ['先在緩坡暖身，確認大家都 OK', '往山腰的 THE VERANDA 移動：日出快線下車就到', '初級主力是 11 日出線（最長）、6 北丸山家庭（最安全）、3 天堂道', '走散了：約在 <b>THE VERANDA</b> 門口'], rows: [['新手不要去', '15 惡魔坡（中央口旁邊）、22 巨人道（從天堂道岔進去）、A-5 纜椅上面'], ['地圖', '<a onclick="openGuide(\'g-ishiuchi\')">石打雪道、餐廳 ›</a>']] },
+    { t: '10:00', est: 1, who: 'L', i: '♨', h: 'Lisa：自由時間', one: '沒有排行程，18:20 到晚餐的餐廳。明天要退房，下午可以先收行李。' },
+    { t: '11:15', est: 1, who: 'JPWSVG', i: '🍔', h: '早一點吃午餐', one: '11:30–13:00 最擠，11:15 就去排。', rows: [['THE VERANDA', '山腰，鬆餅、咖哩、三明治；咖啡廳最後點餐 15:30'], ['圓頂帳篷', '最後入場 15:00；要先預約，沒約到就在露台拍照']] },
+    { t: '16:30', est: 1, who: 'JPWSVG', i: '⛷', h: '收板，滑回石口', one: '走 24 林間道（初級）回ハツカ石口，不要滑到中央口。', how: ['6 個人先集合，一起下去', '到了先去上廁所、換鞋', '雪板、雪鞋把雪刷乾淨'], rows: [['滑錯口', '搭場內的巡迴車回ハツカ石口，或馬上打給青達']] },
+    { t: '17:15', est: 1, who: 'JPWSVG', i: '📦', h: '青達集合點 → 回店裡還雪具', st: 'ok', one: '<b>最晚 17:30</b>。集合點在石口，不是雪具店。', how: ['到早上拍照的集合點', '搭青達的車回東口店', 'Phoebe・文凱・Sandy・Vivi・Jing 在店裡還雪具，<b>18:00 前</b>', '檢查手套、護目鏡有沒有留在雪鞋或袋子裡', '拿回押在店裡的東西（如果有）'], rows: [['Jerry', '雪具不用還，帶回飯店'], ['超過 18:00', '每小時 ¥2,500；超過 19:00 多算一天'], ['車沒來', '馬上打給青達，並搭免費接駁回東口']] },
+    { t: '18:30', who: RD_ALL, i: '🍽', h: '全員聚餐', st: 'todo', one: '預定 湯沢釜蔵 18:30、7 人，<b>還沒確認有沒有訂到</b>。', how: ['從東口店穿過車站到西口，走路過去', 'Lisa 從天際溫泉直接過去'], rows: [['沒訂到', '當天下午先打電話問 7 個人有沒有位子，或分兩桌'], ['餐廳', '<a onclick="showSection(\'restaurant\')">餐廳清單 ›</a>']], map: '湯沢釜蔵 越後湯沢', tel: '025-788-1077' },
+    { t: '21:00', est: 1, who: 'WSVGL', i: '🧳', h: '文凱・Sandy・Vivi・Jing・Lisa：收行李', one: '明天早上退房，行李帶著一起去川越。', how: ['把 1/3 的<b>とき310 紙本車票</b>拿出來放隨身包', '還沒領的話，現在去越後湯澤站的 JR 售票機領', '川越要用的東西放小包包，大行李明天放大宮站的置物櫃'] },
+    { t: '21:00', est: 1, who: 'JP', i: '🌙', h: 'Jerry・Phoebe：準備明天', one: '你們續住，行李留在房間。', how: ['綁新幹線的 IC 卡放好，餘額夠不夠', '確認 1/4 要不要滑，要滑就先跟青達約 Phoebe 的雪具'] }
+  ],
+  // ---------- Day 5 ----------
+  [
+    { t: '07:30', est: 1, who: 'GL', i: '🧳', h: 'Jing・Lisa：早餐、退房', st: 'ok', one: '飯店有免費接駁到車站，搭 <b>08:00</b> 那班。', how: ['飯店接駁 08:00、09:00、10:00（免預約）；<b>09:00 那班太趕，不要搭</b>', '櫃檯退房、結清費用', '沒趕上 08:00 就走路 5–10 分鐘，或請櫃檯叫計程車', '08:50 前到車站'], tel: '025-788-1125' },
+    { t: '08:15', est: 1, who: 'WSV', i: '🧳', h: '文凱・Sandy・Vivi：退房', st: 'ok', one: 'HATAGO 走 1 分鐘就到車站。', how: ['櫃檯退房，結清加床和其他費用', '檢查房間、大浴場、雪具間有沒有漏東西'] , tel: '025-784-3361' },
+    { t: '08:50', est: 1, who: RD_ALL, i: '🚉', h: '越後湯澤站：新幹線閘門前集合', one: '7 個人到齊，先確認每個人的票都在手上。', how: ['Jerry・Phoebe：綁定的 IC 卡', '文凱・Sandy・Vivi・Jing・Lisa：とき310 紙本車票', '09:05 前進閘門，看螢幕找月台'], rows: [['票還沒領', '現在馬上去 JR 售票機，要排隊']] },
+    { t: '09:14', who: RD_ALL, i: '🚄', h: 'とき310：越後湯澤 → 大宮 10:04', st: 'ok', one: 'Jerry・Phoebe 10 號車 18D・18E；其他人 8 號車。', how: ['文凱・Sandy・Vivi：<b>8 號車 4A・4B・4C</b>', 'Jing・Lisa：<b>8 號車 3A・3B</b>', 'Jerry・Phoebe：<b>10 號車 18D・18E</b>', '大行李放頭上架子或車廂最後一排後面', '<b>10:00 準備下車</b>，大宮停很短'], rows: [['注意', '1/3 是返程高峰，車廂和月台都很擠'], ['沒下到車', '下一站是上野／東京，搭 JR 回大宮，約 30 分鐘']] },
+    { t: '10:04', who: RD_ALL, i: '🧳', h: '大宮站：換車、寄行李', st: 'todo', one: '從「新幹線のりかえ口」出來，5 個人先找大型置物櫃。', how: ['走換乘閘門：Jerry・Phoebe 刷 IC 卡；其他人<b>先插紙本車票，再刷 IC 卡</b>', '出來分頭找大型置物櫃，幾個人合用一格', '拍下置物櫃位置、號碼、密碼或收據', '10:25 前到 <b>地下 21・22 號月台</b>（川越線）'], rows: [['櫃子滿了', '問站務員哪裡還有；真的沒有就搭下一班車（20 分鐘一班），或把行李帶去川越找'], ['Jerry・Phoebe', '沒有大行李，幫忙找櫃子']] },
+    { t: '10:31', who: RD_ALL, i: '🚃', h: 'JR 川越線：大宮 → 川越 10:54', one: '刷 IC 卡。沒趕上就搭 10:51。', how: ['地下 21・22 號月台，搭往「川越」的車', '終點站川越下車'], rows: [['班次', '每 20 分鐘一班（11 分、31 分、51 分）']] },
+    { t: '11:00', est: 1, who: RD_ALL, i: '🎎', h: '喜多院：不倒翁市集', one: '今天剛好是一年一次的「だるま市」。從川越站走 15–20 分鐘。', how: ['跟著人潮往喜多院走', '逛攤位、買不倒翁、拍照', '喜多院周邊 9:00–18:00 交通管制，巴士不停，用走的'], rows: [['要現金', '攤位大多只收現金'], ['注意', '建築裡面今天很可能不能參觀']], map: '川越大師 喜多院' },
+    { t: '12:00', est: 1, who: RD_ALL, i: '🍱', h: '午餐：鰻魚飯', st: 'todo', one: '首選 いちのや 本店，<b>還沒訂位</b>，也還沒確認 1/3 有沒有開。', how: ['有訂到：照訂位時間到，報名字、7 個人', '沒訂到：分成 3＋4 兩桌，或在老街邊走邊吃'], rows: [['價格', '鰻重約 ¥4,000 起']], map: '川越 いちのや 本店', tel: '049-222-0354' },
+    { t: '13:15', est: 1, who: RD_ALL, i: '🏯', h: '老街：一番街、時之鐘', one: '藏造老房子一條街，11:00–14:00 人最多。', how: ['一番街拍照', '時之鐘旁邊有星巴克', '走散了：約在<b>時之鐘</b>下面'], map: '川越 時の鐘' },
+    { t: '14:15', est: 1, who: RD_ALL, i: '🍠', h: '菓子屋橫丁、冰川神社', one: '兩個都想去就走快一點；累了選一個。', how: ['菓子屋橫丁：古早味零食、地瓜甜點', '冰川神社：新年參拜、釣鯛魚籤'], rows: [['交通', '巴士刷 IC 卡；東武的一日券 12/31–1/3 不能用']], map: '川越氷川神社' },
+    { t: '15:15', est: 1, who: RD_ALL, i: '🚌', h: '往川越站移動', one: '走路要 30 分鐘以上，或搭巴士。15:40 前到車站。', how: ['傍晚路上會塞車，不要太晚才等公車'] },
+    { t: '15:45', who: RD_ALL, i: '🚃', h: 'JR 川越線：川越 → 大宮 16:09', one: '沒趕上就搭 16:05。每 20 分鐘一班。', how: ['搭往「大宮」或直通「新宿」方向的車，在大宮下車'] },
+    { t: '16:15', est: 1, who: RD_ALL, i: '👋', h: '大宮站：拿行李，分開', one: '5 個人去東京，Jerry・Phoebe 回湯澤。', how: ['一起去置物櫃拿行李', '拍合照', '約好 1/5 的午餐：Jing・Lisa・文凱 11:30 在銀座'] },
+    { t: '16:30', est: 1, who: 'WSVGL', i: '🚃', h: '文凱・Sandy・Vivi・Jing・Lisa：去東京', one: '刷 IC 卡搭 JR，不用訂票。之後的行程各自安排。', how: ['去東京站、上野：上野東京線或京濱東北線', '去新宿、澀谷：埼京線或湘南新宿線'], rows: [['回程', 'Sandy・Vivi JX801 1/4 13:45；Jing・Lisa JX805 1/5 20:10；文凱 MM627 1/5 22:05']] },
+    { t: '16:30', est: 1, who: 'JP', i: '☕', h: 'Jerry・Phoebe：在大宮站等車', one: '還有 1 小時，買點吃的。17:20 進新幹線閘門。', how: ['刷綁定的 IC 卡進「新幹線のりかえ口」', '看螢幕找「たにがわ 405 号 ガーラ湯沢」的月台'] },
+    { t: '17:37', who: 'JP', i: '🚄', h: 'たにがわ405：大宮 → 越後湯澤 18:36', st: 'ok', one: '8 號車 18D・18E，刷 IC 卡。', how: ['<b>在「越後湯沢」下車</b>，終點 GALA 湯澤不要坐過頭'], rows: [['沒趕上', '去 JR 窗口問下一班有位子的車；停越後湯澤的末班大約 21:45 從大宮開']] },
+    { t: '19:00', est: 1, who: 'JP', i: '🍽', h: 'Jerry・Phoebe：晚餐', one: '不用訂位，車站附近找。', rows: [['去哪吃', '<a onclick="showSection(\'restaurant\')">餐廳清單 ›</a>']] },
+    { t: '20:30', est: 1, who: 'JP', i: '🌙', h: '決定明天滑不滑', st: 'todo', one: '看天氣和雪況決定。要滑就先跟青達約。', how: ['看各雪場官網的營運和積雪', '要滑：傳 LINE 給青達，Phoebe 要重新租雪板、雪鞋，也順便約接駁', '1/5 回程的 BR195 今晚 20:20 起可以線上報到'], rows: [['雪場資訊', '<a onclick="showSection(\'resorts\')">雪場・接駁 ›</a>']] }
+  ],
+  // ---------- Day 6 ----------
+  [
+    { t: '08:00', est: 1, who: 'JP', i: '🌅', h: '早餐，照昨晚的決定走', one: '滑雪看 A，不滑看 B。' },
+    { t: '08:30', est: 1, lab: 'A 滑雪', who: 'JP', i: '⛷', h: 'A：去滑雪', st: 'todo', one: 'Jerry 有雪具；<b>Phoebe 要先去青達東口店租</b>。', how: ['Phoebe 08:30 到青達東口店（7:30 開）租雪板、雪鞋，現場付錢', '搭青達接駁去雪場，或走路去湯澤高原（最近，8 分鐘）', '雪票到現場窗口買', '16:00 前收板，留時間還雪具'], rows: [['選哪裡', '湯澤高原：最近、輕鬆；岩原：坡寬、票便宜；GALA：離車站 5 分鐘'], ['資訊', '<a onclick="showSection(\'resorts\')">雪場比較・接駁 ›</a>']] },
+    { t: '09:30', est: 1, lab: 'B 不滑', who: 'JP', i: '♨', h: 'B：不滑雪', st: 'todo', one: '先把 Jerry 的雪具還掉，一整天就輕鬆了。', how: ['早上拿雪具去青達東口店還', '湯澤高原纜車上山看雪景', '車站裡的ぽんしゅ館試喝清酒、買伴手禮', '回 HATAGO 泡湯'] },
+    { t: '17:00', est: 1, who: 'J', i: '📦', h: 'Jerry：還雪具（最晚 18:00）', st: 'ok', one: '青達<b>東口店</b>，18:00 前。Phoebe 今天有租也一起還。', how: ['雪板、雪鞋刷乾淨', '拿到店裡，檢查有沒有東西留在裡面', '請店員確認還好了'], rows: [['超過 18:00', '每小時 ¥2,500；超過 19:00 多算一天']], map: '青達雪具 東口店 越後湯沢' },
+    { t: '18:30', est: 1, who: 'JP', i: '🍽', h: '晚餐（最後一晚）', one: '不用訂位，車站附近找。', rows: [['去哪吃', '<a onclick="showSection(\'restaurant\')">餐廳清單 ›</a>']] },
+    { t: '20:30', est: 1, who: 'JP', i: '🧳', h: '打包、確認明天', st: 'todo', one: '明天 08:45 就要出門。', how: ['行李全部收好，液體和酒放託運', 'BR195 線上報到', '打給包車公司再確認：<b>15:30 GINZA SIX 上車、司機在哪裡等、成田 T2 先下再到 T1</b>', '綁新幹線的 IC 卡和護照放隨身包', '泡最後一次溫泉'] }
+  ],
+  // ---------- Day 7 ----------
+  [
+    { t: '07:45', est: 1, who: 'JP', i: '🌅', h: '早餐、退房', st: 'ok', one: '08:45 前退房，走 1 分鐘到車站。', how: ['櫃檯退房、結清費用', '檢查房間、保險箱、大浴場'], tel: '025-784-3361' },
+    { t: '09:14', who: 'JP', i: '🚄', h: 'Toki 310：越後湯澤 → 東京 10:29', st: 'ok', one: '11 號車（綠色車廂）1A・1B，刷 IC 卡。', how: ['09:05 前進閘門', '大行李放在座位附近的架子', '終點東京站下車'], rows: [['沒趕上', '去 JR 窗口問下一班有位子的車，午餐先打電話說會晚到']] },
+    { t: '10:35', est: 1, who: 'JP', i: '🚕', h: '東京站 → GINZA SIX', one: '有大行李，搭計程車最快，約 10 分鐘。', how: ['跟著「タクシー」指標出站', '或搭地鐵丸之內線 1 站到「銀座」，A3 出口走 2 分鐘'], rows: [['給司機看', '<span class="rd-jp">GINZA SIXまで お願いします。<br>中央区銀座6-10-1</span>']], map: 'GINZA SIX' },
+    { t: '10:50', est: 1, who: 'JP', i: '🧳', h: 'GINZA SIX 寄行李', st: 'todo', one: '1 樓的「TERMINAL GINZA」，寄行李 10:30–20:30。', how: ['進 1 樓找遊客服務中心 TERMINAL GINZA', '寄行李、付錢、<b>收好收據</b>', '護照、機票、貴重物品自己帶著'], rows: [['收滿了', '附近車站的置物櫃，或請餐廳幫忙放']], map: 'GINZA SIX' },
+    { t: '11:20', est: 1, who: 'JPGLW', i: '🚶', h: '走去餐廳', one: '就在 GINZA SIX 旁邊，走幾分鐘。', how: ['Jing・Lisa・文凱從東京自己過來', '到「かねまつビル」搭電梯到 7 樓'], map: '焼肉牛印 銀座' },
+    { t: '11:30', who: 'JPGLW', i: '🍖', h: '午餐：焼肉牛印 銀座', st: 'ok', one: '5 人已訂位（只訂座位，菜現場點）。', how: ['報訂位人的名字、5 個人'], rows: [['地址', '中央区銀座6-9-9 かねまつビル 7F'], ['遲到', '先打電話']], map: '焼肉牛印 銀座', tel: '03-5537-7229' },
+    { t: '13:00', est: 1, who: 'JPGLW', i: '🛍', h: '逛街', one: '在 GINZA SIX 附近就好，不要走太遠。', how: ['15:10 回到 GINZA SIX 1 樓', '免稅品要打包好放進行李'] },
+    { t: '15:10', est: 1, who: 'JPGL', i: '🧳', h: '拿行李', one: '1 樓 TERMINAL GINZA，用收據領。', how: ['先去上廁所', '確認司機已經到了、在哪個門口'] },
+    { t: '15:30', who: 'JPGL', i: '🚐', h: '包車：GINZA SIX → 成田機場', st: 'todo', one: '<b>還沒訂</b>。先到第 2 航廈放 Jing・Lisa，再到第 1 航廈。', how: ['跟司機說：T2 先下 2 個人，T1 再下 2 個人', '上車前數行李'], rows: [['不能停兩個航廈', '都在 T2 下車，Jerry・Phoebe 搭免費的航廈接駁巴士到 T1，約 10 分鐘'], ['沒訂到車', '16:00 前去東京站搭 N\'EX 到成田']] },
+    { t: '17:30', est: 1, who: 'JP', i: '🛫', h: '成田第 1 航廈南翼：報到', st: 'ok', one: '長榮 BR195，20:20 起飛。最晚 <b>19:20</b> 前辦完。', how: ['到第 1 航廈<b>南翼</b>（South Wing）4 樓出境大廳', '用自助機器印行李條，再去櫃檯託運', '過安檢、出境審查', '19:40 前到登機門'], rows: [['最晚', '18:20 前要到機場'], ['Jing・Lisa', 'JX805 20:10，在第 2 航廈']] },
+    { t: '20:20', who: 'JP', i: '✈', h: 'BR195：成田 → 桃園 23:25（台灣時間）', st: 'ok', one: '桃園第 2 航廈入境。先想好半夜怎麼回家。', how: ['領行李、過海關', '太晚沒有捷運：搭計程車、機場接送或客運'] }
+  ]
+  ];
+  let rdDay = null, rdWho = 'all', rdOpenAll = false;
+  try { const w = localStorage.getItem('rd_who'); if (w && (w === 'all' || RD_NAMES[w])) rdWho = w; } catch (e) {}
+  const rdMin = (d, s) => s.t ? (d - 1) * 1440 + (+s.t.slice(0, 2)) * 60 + (+s.t.slice(3)) + (s.tw ? 60 : 0) : null;   // 換成日本時間的分鐘
+  const rdNowMin = () => Math.floor((jstNow() - TRIP_START) / 60000);
+  const rdMine = s => rdWho === 'all' || s.who.includes(rdWho);
+  function rdList(d) { return RD[d].map((s, i) => ({ s, d, i, m: rdMin(d, s) })).filter(x => rdMine(x.s)).sort((a, b) => a.m - b.m || a.i - b.i); }
+  function rdTag(who) {
+    if (who === RD_ALL) return '全員';
+    if (who.length === 6 && !who.includes('L')) return '滑雪的 6 人';
+    return [...who].map(c => RD_NAMES[c]).join('・');
+  }
+  const RD_PRE = new RegExp(`^(?:(?:${Object.values(RD_NAMES).join('|')})・?)+：`);   // 標籤已經有名字，標題就不重複
+  const rdTime = s => s.lab || (s.t ? s.t : '');
+  // 現在這一步、下一步（同一個時間有分組的話，全部列出來）
+  function rdCurrent() {
+    const all = []; for (let d = 1; d < RD.length; d++) all.push(...rdList(d));
+    all.sort((a, b) => a.m - b.m);
+    const n = rdNowMin(), past = all.filter(x => x.m <= n), next = all.find(x => x.m > n);
+    let now = [];
+    if (past.length) {
+      if (rdWho === 'all') {            // 全部人：每個人各自最新的一步
+        const seen = new Map();
+        for (const c of RD_ALL) { const x = past.filter(y => y.s.who.includes(c)).pop(); if (x) seen.set(x.d + '-' + x.i, x); }
+        now = [...seen.values()].filter(x => n - x.m < 720).sort((a, b) => a.m - b.m);
+      } else now = [past[past.length - 1]];
+    }
+    const last = all[all.length - 1];
+    return { now, next, nexts: next ? all.filter(x => x.m === next.m) : [], over: last && n > last.m + 300, before: !past.length };
+  }
+  function rdNowHTML() {
+    const c = rdCurrent(), row = (x, k) => `<a class="rd-nrow${k === '現在' ? ' cur' : ''}" onclick="rdJump(${x.d},${x.i})"><b>${k}</b><span><i>${x.d > 0 ? RD_DAYS[x.d].s.replace(/（.）/, '') + ' ' : ''}${rdTime(x.s)}${x.s.tw ? '（台灣）' : ''}</i>${x.s.i} ${x.s.h}</span></a>`;
+    if (c.over) return '';
+    if (c.before) {
+      const nx = c.nexts.map(x => row(x, '第一步')).join('');
+      return `<a class="rd-nrow cur" onclick="rdGo(0)"><b>現在</b><span>🧳 還沒出發：先把「行前」的事做完</span></a>${nx}`;
+    }
+    return c.now.map(x => row(x, '現在')).join('') + c.nexts.map(x => row(x, '接下來')).join('');
+  }
+  function rdStep(x, cur) {
+    const s = x.s, isNow = cur.now.some(y => y.d === x.d && y.i === x.i), past = x.m !== null && !isNow && x.m < rdNowMin();
+    const st = s.st === 'ok' ? '<em class="ok">✅ 已訂好</em>' : s.st === 'todo' ? '<em class="todo">⚠ 待處理</em>' : '';
+    const g = s.map ? `<a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(s.map)}" target="_blank" rel="noopener">📍 開地圖</a>` : '';
+    const tel = s.tel ? `<a href="tel:${s.tel.replace(/-/g, '')}">📞 ${s.tel}</a>` : '';
+    const body = (s.how ? `<ol>${s.how.map(h => `<li>${h}</li>`).join('')}</ol>` : '') +
+      (s.rows ? `<dl>${s.rows.map(([a, b]) => `<div class="${/注意|沒|錯過|超過|不能|不要|卡住|末班|遲到|備案|連不上|讀不到|滿了|不過/.test(a) ? 'w' : ''}"><dt>${a}</dt><dd>${b}</dd></div>`).join('')}</dl>` : '') +
+      (g || tel ? `<div class="rd-l">${g}${tel}</div>` : '');
+    const t = x.d === 0 ? '' : `<div class="rd-t"><b class="${s.lab ? 'lab' : ''}">${rdTime(s)}</b>${s.tw ? '<small>台灣時間</small>' : ''}${s.est && !s.lab ? '<small>大約</small>' : ''}</div>`;
+    const head = `${t}<div class="rd-m"><div class="rd-tags"><span>${rdTag(s.who)}</span>${isNow ? '<em class="now">現在</em>' : ''}${st}</div><div class="rd-h">${s.i} ${s.h.replace(RD_PRE, '')}</div><div class="rd-one">${s.one}</div></div>`;
+    const cls = `rd-step${isNow ? ' now' : ''}${past ? ' past' : ''}`, id = `rd-${x.d}-${x.i}`;
+    return body ? `<details class="${cls}" id="${id}" ${rdOpenAll || isNow ? 'open' : ''}><summary>${head}<span class="rd-ar">›</span></summary><div class="rd-b">${body}</div></details>`
+      : `<div class="${cls}" id="${id}"><div class="rd-s">${head}</div></div>`;
+  }
+  function renderRundown() {
+    if (!document.getElementById('rdDays')) return;
+    const idx = tripDayIdx();
+    if (rdDay === null) rdDay = idx < 0 ? 0 : Math.min(idx + 1, RD.length - 1);
+    document.getElementById('rdDays').innerHTML = RD_DAYS.map((d, i) => `<button class="${i === rdDay ? 'on' : ''} ${i === idx + 1 && idx >= 0 ? 'is-today' : ''}" onclick="rdGo(${i})">${d.d}<small>${i === idx + 1 && idx >= 0 ? '今天' : d.s}</small></button>`).join('');
+    document.getElementById('rdWho').innerHTML = [['all', '全部'], ...Object.entries(RD_NAMES)].map(([k, n]) => `<button class="${k === rdWho ? 'on' : ''}" onclick="rdPick('${k}')">${n}</button>`).join('');
+    const cur = rdCurrent(), nowH = rdNowHTML(), list = rdList(rdDay);
+    document.getElementById('rdNow').innerHTML = nowH; document.getElementById('rdNowCard').style.display = nowH ? '' : 'none';
+    document.getElementById('rdH').textContent = RD_DAYS[rdDay].h; document.getElementById('rdN').textContent = RD_DAYS[rdDay].n;
+    document.getElementById('rdList').innerHTML = list.length ? list.map(x => rdStep(x, cur)).join('') : `<div class="rd-empty">這一天沒有排 ${RD_NAMES[rdWho]} 的行程，自己安排。</div>`;
+    document.getElementById('rdAll').textContent = rdOpenAll ? '全部收起' : '全部展開';
+    const on = document.querySelector('#rdDays .on'); if (on) on.parentNode.scrollLeft = on.offsetLeft - on.parentNode.offsetLeft - 60;
+  }
+  function rdTop() { const e = document.getElementById('rdH'); if (e) window.scrollTo({ top: e.getBoundingClientRect().top + scrollY - 80, behavior: 'smooth' }); }
+  function rdGo(d) { rdDay = d; renderRundown(); rdTop(); }
+  function rdPick(w) { rdWho = w; try { localStorage.setItem('rd_who', w); } catch (e) {} renderRundown(); renderTodayNow(); }
+  function rdToggleAll() { rdOpenAll = !rdOpenAll; renderRundown(); }
+  function rdJump(d, i) {
+    rdDay = d;
+    if (!document.getElementById('rundown').classList.contains('active')) showSection('rundown'); else renderRundown();
+    setTimeout(() => { const e = document.getElementById(`rd-${d}-${i}`); if (!e) return; if (e.tagName === 'DETAILS') e.open = true;
+      window.scrollTo({ top: e.getBoundingClientRect().top + scrollY - 84, behavior: 'smooth' }); }, 420);
+  }
+  function renderTodayNow() { const b = document.getElementById('tdNow'); if (!b) return; const h = rdNowHTML(); b.innerHTML = h; document.getElementById('tcNow').style.display = h ? '' : 'none'; }
+  renderRundown(); renderTodayNow();
+  setInterval(() => {      // 每分鐘更新「現在」，不動使用者已經展開的步驟
+    renderTodayNow(); const b = document.getElementById('rdNow'); if (b) { const h = rdNowHTML(); if (b.innerHTML !== h) b.innerHTML = h; }
+  }, 60000);
 
   // 離線也能開：把網頁和雪道資料存在手機裡
   if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
