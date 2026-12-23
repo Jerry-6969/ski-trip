@@ -1,7 +1,7 @@
 # 越後湯澤跨年滑雪 — 交接文件
 
 > 給下一個接手的 AI。讀完這份就能繼續做，不用重看之前的對話。
-> 最後更新：2026-11-16（網站改版：今天首頁、7 個分頁、已決定內容收合、離線可用、拿掉中文全名）
+> 最後更新：2026-12-24（重整成 5 個分頁、拿掉預算頁、加雪票怎麼領和我的票）
 
 ## 1. 專案是什麼
 
@@ -15,7 +15,7 @@
 
 - **沒確認的資訊不要寫上去**。估的、猜的金額或時間一律空白或標「待確認」。
 - **大改動先討論再做**；小修正、他明確說「直接做」的就直接做。
-- 預算表以**一個人**為單位（用 Jerry 的行程算，Phoebe 相同）。
+- 預算頁 12/24 已依使用者指示拿掉。
 - 字要大、手機要好讀；行程總表要維持「週曆格子」格式。
 - 不能幫他登入、輸入個資或付款：訂票只開到付款前一頁給他看。
 - 回覆用繁體中文、口語、精簡，用表格整理比較。
@@ -55,33 +55,36 @@
 - 接駁：**不用先約**，當天依實際狀況跟店家約。每人每天來回一次，接送 **7:30–17:30**，**夜滑不接送**（要自己搭雪場免費接駁回湯澤站東口）。
 - 1/2 還雪具：集合點**不是雪具店**，最晚 **17:30** 到石打的青達集合點（之前青達說是「石口」），青達載回店裡再還。店裡 18:00 前，逾時 ¥2,500/hr。
 
-## 7. 網站結構（index.html）
+## 7. 網站結構（index.html）— 2026-12-24 重整
 
-分頁列（`.nav-tab` → `showSection(id)`，支援 `#id` 網址）共 8 個：`today`（今天，預設頁）、`rundown`（流程）、`itinerary`（行程）、`todo`（待辦）、`resorts`（雪場交通）、`maps`（雪場地圖）、`restaurant`（餐廳）、`more`（更多）。
-`gear`、`budget`、`daytrip`、`coach` 四個 section 沒有自己的分頁，從「更多」頁或今天頁的按鈕進去（`MORE_IDS`，顯示時分頁列亮「更多」）。手機上分頁列是 7 等分、圖示在上文字在下，不用橫向滑。
+原則：**手機優先、旅途中打開就看到「現在該做什麼」、同一件事只寫一個地方**。使用者 12/24 同意重整，並指示拿掉預算頁。舊版在 git `7f61c62` 之前可以找回。
 
-2026-11-16 改版重點：
-- **今天頁 `#today`**：`renderToday()`。日期用日本時間；出發前顯示倒數＋未完成待辦在最上面，旅途中（12/30–1/5）自動顯示當天。內容都是從別處複製過來的，不要在這裡另外維護行程：當天行程複製手機版週曆 `#mdN .mrow`、當天提醒複製 `.day-card` 的 `.day-note`、重要時間複製攻略卡的 `.galert`。只有 `TODAY_TIMES`（倒數用的時刻）、`TODAY_BRING`（要帶的票）是另外寫的，改行程時間時要一起改。**測試**：網址加 `?now=2026-12-31T13:20` 可以預覽旅途中的樣子。最下面有「給司機看」的日文卡。
-- **行程頁**：行程總表在最上面；機票／成員／住宿收在 `details#tripinfo`（`openTripInfo()` 會切過去並展開）。
-- **雪場交通頁**：雪票清單、當初的雪場比較（GALA 公告、SNOW LINK、各雪場卡片、決策總表、位置圖）都收進 `details.fold`，預設收合。
-- **待辦**：`countTodo()` 會把打勾的排到每組最後。
-- **離線**：`sw.js`（service worker）。自己網站的檔案 network-first（3.5 秒沒回應就用快取），所以平常 push 後會自動拿到新版，不用改版本號；Leaflet 從 CDN 快取。地圖底圖（OSM 圖磚）沒有離線，離線時只看得到雪道線和 GPS 點。`manifest.json`＋`icon-*.png` 讓手機可以「加入主畫面」。
-- **隱私**：網站是公開的。已加 `noindex`，網站和這份文件都**不要寫成員的中文全名**（青達訂單上的名字也不要放），也不要放訂單編號、教練價格。
+分頁列 5 個（`.nav-tab` → `showSection(id)`，支援 `#id`）：
+| 分頁 | id | 內容 |
+|---|---|---|
+| 📋 現在（預設） | `rundown` | 選人、現在／接下來、4 個快捷鈕、選哪一天、今天要帶、每一步 |
+| 📅 行程 | `itinerary` | 7 天總表（桌機週曆＋手機 `.mcal-day`），點日期跳到當天流程 |
+| 🎿 雪場 | `resorts` | 🎟 雪票怎麼領（`#sk`，各張 `sk-kagura`／`sk-kandatsu`／`sk-ishiuchi`／`sk-14`）、GPS（`#gps`）、三個雪場攻略卡、雪具 `#sk-rent`、接駁 `#sk-bus` |
+| 🍜 餐廳 | `restaurant` | 資料在 `FOOD`，一家一行，當天公休會變淡並排到後面 |
+| ☰ 更多 | `more` | `tickets` 我的票・住宿、`todo` 還沒搞定、`help` 給司機看・緊急・雪況連結、`daytrip` 川越、`gear` 裝備 |
 
-- **詳細流程 `#rundown`（2026-12-24 新增）**：分頁「流程」。資料在 `RD_DAYS`（行前＋Day 1–7）和 `RD`（每一步：`t` 時間、`tw` 台灣時間、`est` 大約、`who` 誰、`st` ok／todo、`one` 重點、`how` 步驟、`rows` 補充、`map`、`tel`）。可以選人（localStorage `rd_who`），「現在／接下來」用 `rdCurrent()` 算，今天頁的「現在該做什麼」也用同一份。1/3 以前 7 人都有，1/4–1/5 只寫 Jerry・Phoebe（加 1/5 午餐的人）。**改行程時間時，週曆、`TODAY_TIMES` 和 `RD` 都要改。** 使用者 12/24 指示：先假設雪場都照計畫開。
+- 舊網址用 `ALIAS` 轉：`#today`→rundown、`#maps`→resorts、`#budget`→more、`#coach`→tickets。
+- **資料陣列**：`RD_DAYS`（每天標題、說明、`bring` 要帶什麼）、`RD`（每一步：`t` 時間、`tw` 台灣時間、`est` 大約、`lab` 取代時間的字、`who` 誰、`st` ok／todo、`one`、`how`、`rows`、`map`、`tel`）、`TK`（每人的票、座位、住宿、雪具）、`FOOD`（餐廳）。人的代號：J Jerry・P Phoebe・W 文凱・S Sandy・V Vivi・G Jing・L Lisa。
+- **改行程時間要改三個地方**：週曆（桌機 `.cal-b`＋手機 `.mrow`）、`RD`、`TK`。
+- 選的名字存 localStorage `rd_who`，首頁和「我的票」共用（`[data-who]`）。
+- `rdCurrent()` 算現在和下一步（日本時間）。**測試**：網址加 `?now=2026-12-31T09:40`。
+- `body.in-trip`（12/30 起）和 `body.not-home` 會藏掉最上面的大標題圖。
+- 待辦：做完的預設藏起來，`toggleDone()` 切換；id 用過 t0–t21、d1–d3、c*，t9／t10 沒用但不要重用。
+- **離線**：`sw.js`，自己網站的檔案先連網路、3.5 秒沒回應用快取，push 後會自動拿到新版。地圖底圖沒有離線。
+- **隱私**：網站公開。不放中文全名、訂單編號、QR Code、教練價格；預算頁已拿掉，不要加回來。
+- GPS：`gpsLoad('kagura'|'ishiuchi'|'kandatsu'|'here')`；雪道資料 `data/pistes-*.json` 由 GitHub Actions 抓 OpenStreetMap；難度以 `GPS_OFFICIAL` 為準。
+- 週曆方塊：`grid-row = 2 + round((時-7)*2)`，`grid-column` 2=12/30 … 8=1/5。
 
-重點元件：
-- **週曆**：`.cal-b` 方塊用 `grid-row`，`row = 2 + round((時-7)*2)`（30 分一格），`grid-column` 2=12/30 … 8=1/5。手機版在 `.mcal-day#md0…md6`。改行程時桌機和手機版**都要改**。
-- **預算**：`.bud-amt` input，`data-id="h0"…`、`data-st` = `ok`（已付/已訂）/`price`（定價還沒買）/`tbd`（待確認，空白）/`self`。空白不計入總額。localStorage key `budv3_`。目前每人已知總額 **NT$40,875**（不含教練費）。
-- **待辦**：`.td-item` checkbox，`data-id`，localStorage key `todo_`。已完成加 `td-done` 與 `checked`。
-- **雪場地圖分頁 `#maps`**：
-  - `#gps`：GPS 雪道定位（測試版）。Leaflet 1.9.4 動態載入（jsDelivr → unpkg 備援）、OSM 底圖、Overpass API 抓 `piste:type=downhill` 與 `aerialway`，存 localStorage `gps_v1_<key>`。函式：`gpsLoad('kagura'|'ishiuchi'|'kandatsu'|'here')`、`gpsToggle()`、`gpsRecenter()`。`GPS_AREAS` 的 bbox 是**估的座標**，沒實測；`GPS_ZH` 是日文雪道名→中文；`GPS_LIFT_TIME` 是神樂纜車末班。
-  - **雪道資料內建在網站**：`data/pistes-<kagura|ishiuchi|kandatsu>.json`，由 GitHub Actions（`.github/workflows/pistes.yml` → `tools/fetch_pistes.py`）從 OpenStreetMap Overpass 抓（這個開發環境連不到 Overpass，所以交給 Actions）。改 `tools/fetch_pistes.py` 並 push 就會重抓；`data/pistes-summary.md` 列出抓到的雪道和纜車名稱，可以用來檢查。雪場範圍是用 OSM 的 `landuse=winter_sports` 區域自動算的。
-  - JSON 欄位：`p` 雪道（n 名稱、d 難度、g 座標）、`a` 纜車（k 種類，座標方向＝下站→上站）、`m` 地標（餐廳、廁所、纜車站等）。地圖上纜車是紫色虛線＋▲方向＋上車／下車標示；點擊顯示營業時間（`LIFT_HOURS`）、可接的雪道；`GPS_TIPS` 是各雪場的轉乘步驟。
-  - 網頁載入順序：網站內建 JSON → 手機 localStorage → 即時 Overpass（25 秒逾時）。打開 `#maps` 會自動顯示上次看的雪場（`gps_last`）。難度以官網為準（`GPS_OFFICIAL` 覆蓋 OSM 標的難度）。
-  - `#g-kagura`、`#g-ishiuchi`、`#g-kandatsu`：雪場攻略卡（纜車時刻、雪道中日對照、新手路線、景點、餐廳、注意事項、票價），用 `<details class="gsec">` 收合。
-  - 地圖圖片是**直接連官網圖片**（hotlink，`referrerpolicy="no-referrer"`），載不出來時 `mapFail()` 換成「開原圖」連結；點圖 `openMap()` 開全螢幕放大（`#mapbox`）。
-- 雪票購買清單在 `resorts` 分頁「🎫 雪票購買清單」。
+### 雪票規則（12/24 查證）
+- **WAmazing 共通券**（26/27 第 15083 項）：神樂三俁／田代的**人工窗口**換 **Mt.Naeba 1 日券**；當天換當天用；要用購票帳號開「我的頁面」、要連網；有效到 2027/5/16，22 座雪場任選一座。
+- **WAmazing 石打 1 日券**（15696）：QR Code 要在使用日當天以前產生，產生後不能取消，沒產生會作廢；自動售票機換；3 天前可退（12/30 23:59 JST）。
+- **Alpen 電子票**：手機開畫面給工作人員看，白色畫面是正常的，沒有 QR Code。
+- 石打 IC 卡：感應器在左邊，單獨放左口袋。石口（ハツカ石口）有售票處和自動售票機。
 
 ## 8. 開發方式與注意
 
@@ -108,7 +111,6 @@
 - 神立夜滑回程接駁（25/26）：21:55、23:20、24:05 末班；26/27 時刻表 12 月公布再更新。
 - 湯澤冬花火 2027（e-yuzawa.gr.jp 公布日程，時間「確定次第更新」）：12/31 NASPA スキーガーデン（去年 22:00–22:30）、1/1 湯沢中里スノーリゾート（去年 17:00）＋中里スノーウッド（去年 19:00）。使用者不去 NASPA（不是跨年倒數、還要搭車），已從 12/31 拿掉；1/1 中里那則留在 day-note 給其他人參考。
 - 跨年倒數候選：上越國際スキー場「2026大晦日カウントダウン」（官網 jkokusai.co.jp/ski/countdown，12/31 22:30–0:30，0:00 煙火，免費，誰都可以來；在南魚沼市，回程過午夜要計程車），等使用者決定。
-- BR195 回程機票金額（預算空白中）。
 - **不用提醒旅平險**：使用者說他們會自己處理。
 
 ## 10. 主要資料來源
