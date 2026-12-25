@@ -1271,6 +1271,32 @@
   .tk .rd-l a, .sk-b .rd-l a, .tcard .rd-l a { color: #1f78ad; font-weight: 700; cursor: pointer; }
   .fd summary { align-items: center; }
   .fd .rd-ar { margin-top: 0; }
+  .fd-p { flex: 0 0 92px; width: 92px; height: 92px; position: relative; border-radius: 9px; overflow: hidden; background: #e4eef6; display: block; }
+  .fd-p i { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-size: 36px; font-style: normal; }
+  .fd-p img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .fd-p small { position: absolute; left: 0; bottom: 0; background: rgba(12,30,45,.72); color: #fff; font-size: 11.5px; font-weight: 700; padding: 1px 6px; border-radius: 0 6px 0 0; }
+  .fd-p img ~ small { display: block; } .fd-p small:nth-child(2) { display: none; }
+  .fd-x { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 6px; }
+  .fd-x span { font-size: 14px; font-weight: 700; border-radius: 5px; padding: 1px 8px; background: #eef3f7; color: #43596b; }
+  .fd-x .yen { background: #fff2d9; color: #7a4a00; } .fd-x .on { background: #dff3e6; color: #17603a; } .fd-x .later { background: #e4f1fa; color: #1c5b86; } .fd-x .off, .fd-x .done { background: #fbe4e1; color: #a02a1c; }
+  #fdKind { display: grid; grid-template-columns: repeat(4, 1fr); gap: 7px; max-width: 640px; } #fdKind button { padding: 9px 2px; font-size: 15px; white-space: nowrap; }
+  .fd-f { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; } .fd-f button { flex: 0 0 auto; white-space: nowrap; } .fd-x .soon { background: #fdeeda; color: #8a4b00; }
+  .fd-f button { font-size: 14.5px; padding: 8px 12px; border-radius: 9px; font-weight: 600; } .fd-f .mp { background: #1c3d57; border-color: #1c3d57; color: #fff; }
+  .fd-m { width: 100%; border-collapse: collapse; margin-bottom: 6px; } .fd-m td { padding: 5px 0; border-bottom: 1px solid #dde8f0; } .fd-m td:last-child { text-align: right; font-weight: 700; white-space: nowrap; padding-left: 12px; }
+  .fd dd small { display: block; font-size: 13.5px; color: #5b6f80; } .fd dd.rd-jp { font-size: 18px; }
+  .fd-c { font-size: 13px; color: #5b6f80; margin-top: 12px; line-height: 1.6; } .fd-c a { font-weight: 400; text-decoration: underline; }
+  .fd-n { background: #fff8e8; border-radius: 10px; padding: 12px 15px; font-size: 16px; line-height: 1.7; color: #4a3500; }
+  #fdMap { height: 62vh; min-height: 380px; border-radius: 10px; z-index: 0; } #fdMap a { color: #1f78ad; font-weight: 700; cursor: pointer; font-size: 15px; } #fdMap .leaflet-popup-content { font-size: 15px; line-height: 1.6; }
+  .fd-pin { display: flex; width: 36px; height: 36px; align-items: center; justify-content: center; font-size: 19px; background: #fff; border: 3px solid #4a9fd4; border-radius: 50%; box-shadow: 0 2px 5px rgba(0,0,0,.3); box-sizing: border-box; }
+  .fd-pin.me { border-color: #e8a33d; } .fd-pin.off, .fd-pin.done { border-color: #a9b6c1; opacity: .65; } .fd-pin.on { border-color: #2f9e5f; }
+  .fd-s { margin-top: 12px; } .fd-s h5 { font-size: 15px; font-weight: 800; color: #4a6a84; margin: 0 0 6px; } .fd-s p { font-size: 14.5px; color: #8a4b00; margin-top: 6px; }
+  .fd-s a { display: flex; gap: 11px; align-items: center; padding: 8px; border: 1.5px solid #dbe8f2; border-radius: 10px; margin-top: 7px; font-weight: 400; color: #33495c; font-size: 14.5px; line-height: 1.5; }
+  .fd-s a b { display: block; color: #12283a; font-size: 16px; } .fd-s .fd-p { flex-basis: 62px; width: 62px; height: 62px; } .fd-s .fd-p small { font-size: 10.5px; padding: 0 4px; }
+  .snow { display: flex; flex-wrap: wrap; gap: 8px 10px; align-items: center; background: #fff; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,.07); padding: 12px 15px; } .snow b { font-size: 16px; color: #12283a; flex-basis: 100%; }
+  .snow a { border: 1.5px solid #cfe0ee; border-radius: 9px; padding: 9px 13px; font-size: 15px; font-weight: 700; color: #1f78ad; text-decoration: none; }
+  .tk-old { margin-top: 12px; } .tk-old > summary { font-size: 16px; font-weight: 700; color: #4a6a84; padding: 10px 0; cursor: pointer; } .tk-old .tk { margin-top: 9px; opacity: .7; }
+  .mcard.fold .mcard-hd { cursor: pointer; position: relative; padding-right: 48px; padding-bottom: 14px; } .mcard.fold .mcard-hd::after { content: '›'; position: absolute; right: 18px; top: 14px; font-size: 26px; color: #7a92a6; transform: rotate(-90deg); } .mcard.fold.shut .mcard-hd::after { transform: rotate(90deg); }
+  .mcard.shut > *:not(.mcard-hd) { display: none; }
   .fd-t { flex: 0 0 auto; font-size: 22px; width: 46px; height: 46px; line-height: 44px; text-align: center; border: 1.5px solid #cfe0ee; border-radius: 10px; }
   .sk-h h3 { font-family: 'Noto Sans TC', sans-serif; font-size: 23px; font-weight: 900; color: #12283a; }
   .sk-h p { font-size: 16px; line-height: 1.7; color: #3d5468; margin-top: 4px; }
@@ -1382,10 +1408,11 @@
     <h2 class="today-big" id="tdTitle">越後湯澤跨年滑雪</h2>
     <p class="today-sub" id="tdSub"></p>
   </div>
-  <div class="rd-hint">你是誰？（點自己的名字，只看自己的）</div>
+  <div class="rd-hint who-hint">你是誰？（點自己的名字，只看自己的）</div>
   <div class="rd-who" data-who></div>
   <div class="today-wrap" style="padding-bottom:0;">
     <div class="tcard" id="rdNowCard"><div class="tbody" id="rdNow"></div></div>
+    <div class="snow" id="snowCard" style="display:none"></div>
     <div class="qk">
       <a onclick="showSection('tickets')">🎫<b>我的票</b></a>
       <a onclick="goTicket()">🎟<b>雪票怎麼領</b></a>
@@ -2261,10 +2288,11 @@
 <!-- RESTAURANT -->
 <section class="section" id="restaurant">
   <div class="today-head"><h2 class="today-big">吃飯・喝酒</h2>
-    <p class="today-sub">都在越後湯澤站附近。<b>年底年初常臨時休息，去之前先打電話。</b></p></div>
+    <p class="today-sub"><b>年底年初常臨時休息，去之前先打電話。</b></p></div>
   <div class="rd-who" id="fdKind"></div>
-  <div class="today-wrap"><div class="rd-list" id="fdList"></div>
-    <p class="rd-foot">⭐ 是朋友推薦。營業時間來自 Google 地圖、Tabelog 和部落客文章，不是新年期間的時間。</p></div>
+  <div class="rd-who fd-f" id="fdFilter"></div>
+  <div class="today-wrap"><p class="fd-n" id="fdNote"></p><div class="rd-list" id="fdList"></div><div id="fdMap" style="display:none"></div>
+    <p class="rd-foot">⭐ 是朋友推薦，或自己想先去的店。營業時間是<b>平常</b>的，不是新年期間的，來自 Google 地圖、Tabelog、HotPepper（2026/12/25 查）。走路時間用直線距離估，下雪走慢一點。台幣用 1 日圓 ≈ 0.207 估。</p></div>
 </section>
 
 <!-- MORE -->
@@ -2616,7 +2644,7 @@
   function navTabFor(id) {
     return document.querySelector(`.nav-tab[onclick*="'${MORE_IDS.includes(id) ? 'more' : id}'"]`);
   }
-  function jumpTo(id) { const e = document.getElementById(id); if (e) e.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+  function jumpTo(id) { const e = document.getElementById(id); if (e && e.classList.contains('shut')) setFold(id, true); if (e) e.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
   function showSection(id, tab) {
     id = ALIAS[id] || id;
     const sec = document.getElementById(id); if (!sec) return;
@@ -2634,7 +2662,7 @@
     if (id === 'rundown') renderRundown();
     if (id === 'tickets') renderTickets();
     if (id === 'restaurant') renderFood();
-    if (id === 'resorts') { orderResorts(); setTimeout(gpsAuto, 300); }
+    if (id === 'resorts') { orderResorts(); foldResorts(); }
     if (id === 'todo') todoLeft();
   }
   (function countdown() {
@@ -3212,7 +3240,7 @@
     { t: '10:50', est: 1, who: 'JP', i: '🧳', h: 'GINZA SIX 寄行李', st: 'todo', one: '1 樓的「TERMINAL GINZA」，寄行李 10:30–20:30。', how: ['進 1 樓找遊客服務中心 TERMINAL GINZA', '寄行李、付錢、<b>收好收據</b>', '護照、機票、貴重物品自己帶著'], rows: [['收滿了', '附近車站的置物櫃，或請餐廳幫忙放']], map: 'GINZA SIX' },
     { t: '11:20', est: 1, who: 'JPGLW', i: '🚶', h: '走去餐廳', one: '就在 GINZA SIX 旁邊，走幾分鐘。', how: ['Jing・Lisa・文凱從東京自己過來', '到「かねまつビル」搭電梯到 7 樓'], map: '焼肉牛印 銀座' },
     { t: '11:30', who: 'JPGLW', i: '🍖', h: '午餐：焼肉牛印 銀座', st: 'ok', one: '5 人已訂位（只訂座位，菜現場點）。', how: ['報訂位人的名字、5 個人'], rows: [['地址', '中央区銀座6-9-9 かねまつビル 7F'], ['遲到', '先打電話']], map: '焼肉牛印 銀座', tel: '03-5537-7229' },
-    { t: '13:00', est: 1, who: 'JPGLW', i: '🛍', h: '逛街', one: '在 GINZA SIX 附近就好，不要走太遠。', how: ['15:10 回到 GINZA SIX 1 樓', '免稅品要打包好放進行李'] },
+    { t: '13:00', est: 1, who: 'JPGLW', i: '🛍', h: '逛街', one: '在 GINZA SIX 附近，想看高爾夫就往新橋走 10 分鐘。', how: ['15:10 回到 GINZA SIX 1 樓', '退稅品<b>不要先託運</b>：到機場先過海關確認，再託運行李'], rows: [['高爾夫球店', '<a onclick="foodPick(\'ginza\')">5 家店和走法 ›</a>'], ['買球桿的話', '請店家裝箱，先確認長榮託運件數、包車放不放得下']] },
     { t: '15:10', est: 1, who: 'JPGL', i: '🧳', h: '拿行李', one: '1 樓 TERMINAL GINZA，用收據領。', how: ['先去上廁所', '確認司機已經到了、在哪個門口'] },
     { t: '15:30', who: 'JPGL', i: '🚐', h: '包車：GINZA SIX → 成田機場', st: 'todo', one: '<b>還沒訂</b>。先到第 2 航廈放 Jing・Lisa，再到第 1 航廈。', how: ['跟司機說：T2 先下 2 個人，T1 再下 2 個人', '上車前數行李'], rows: [['不能停兩個航廈', '都在 T2 下車，Jerry・Phoebe 搭免費的航廈接駁巴士到 T1，約 10 分鐘'], ['沒訂到車', '16:00 前去東京站搭 N\'EX 到成田']] },
     { t: '17:30', est: 1, who: 'JP', i: '🛫', h: '成田第 1 航廈南翼：報到', st: 'ok', one: '長榮 BR195，20:20 起飛。最晚 <b>19:20</b> 前辦完。', how: ['到第 1 航廈<b>南翼</b>（South Wing）4 樓出境大廳', '用自助機器印行李條，再去櫃檯託運', '過安檢、出境審查', '19:40 前到登機門'], rows: [['最晚', '18:20 前要到機場'], ['Jing・Lisa', 'JX805 20:10，在第 2 航廈']] },
@@ -3261,37 +3289,57 @@
     { d: '1/5', who: 'W', i: '✈', h: 'MM627　成田 22:05 → 桃園 01:25（1/6）', seat: '樂桃航空', get: '護照報到。航廈看訂單。', st: 'ok' }
   ];
   // ===== 餐廳 =====  k 類別 eat/cafe/bar；off 公休日 0＝週日…6＝週六；fr 朋友推薦
+  // 餐廳：k 種類（eat／cafe／bar／ginza）、H 每星期幾幾點開（all 全部，0=日…6=六 個別蓋掉，'' 公休）、y 每人大約日幣 [低, 高]、
+  // m 菜單價錢、ps 價錢從哪裡來、big 坐得下 7 人、bk 可以訂位、ph 示意圖（FOOD_IMG）、pid Google 地點代號
   const FOOD = [
-    { k: 'eat', n: '保よし', t: '鍋・定食', w: '西口 3 分', hr: '11:00–13:30・17:00–20:00', offT: '週一休、週二只有晚餐', off: [1], tel: '025-784-2244', rec: '麻糬豬涮涮鍋（2–3 人份）、村上牛石燒、薑汁燒肉定食', tip: '有中文菜單，適合多人；先預約' },
-    { k: 'eat', n: '越後とんかつ 人参亭', t: '炸豬排', w: '5 分・湯澤高原雪場對面', fr: 1, rec: '厚切里肌豬排定食', tip: '永遠大排隊，早點去；有英文菜單' },
-    { k: 'eat', n: '食家 あさくさ', t: '釜飯', w: '3 分', hr: '11:30–14:00・17:30–23:30', offT: '週四休', off: [4], tel: '025-784-3749', rec: '牡蠣釜飯（冬季）、舞茸釜飯、牡蠣可樂餅', tip: '現煮要等，先訂位' },
-    { k: 'eat', n: 'むらんごっつぉ', t: '魚沼套餐', w: 'HATAGO 2 樓', rec: '魚沼食材的套餐', tip: '下雪不想出門、元旦外面沒開時最方便；先預約' },
-    { k: 'eat', n: 'そば処 中野屋', t: '蕎麥麵', w: '2 分', fr: 1, hr: '11:00–19:00', offT: '週四休', off: [4], tel: '025-784-3720', rec: '冷的へぎそば、舞茸天婦羅', tip: '下午 3–4 點人最少，其他時間排 40–60 分；份量很大' },
-    { k: 'eat', n: '湯沢釜蔵（湯沢かまくら）', t: '居酒屋', w: '2 分', hr: '17:00–21:30', tel: '025-788-1077', rec: '和牛壽喜燒、豬排、玉子燒', tip: '1/2 全員聚餐預定這家；包廂 2–24 人' },
-    { k: 'eat', n: '炭火燒鳥 池屋', t: '串燒', w: '3 分', hr: '18:00–23:00', offT: '週一、週四休', off: [1, 4], tel: '025-784-1660', rec: '各種烤雞串配日本酒' },
-    { k: 'eat', n: '泰幸宴（日文店名：大光園）', t: '燒肉', w: '5 分', fr: 1, hr: '17:00–22:00', offT: '週一休、週四 18:30 開', off: [1], tel: '025-784-4188', rec: '厚切牛舌、橫膈膜', tip: '位子很少，一定要先訂；衣服會有烤肉味' },
-    { k: 'eat', n: 'Vitraux', t: '義大利麵・牛排', w: '東口 3 分', hr: '11:30–21:00', offT: '全年無休', tel: '025-785-7338', rec: '牛排蓋飯、手工披薩', tip: '只有日文菜單，用翻譯 App' },
-    { k: 'eat', n: '越後維新', t: '沾麵', w: '10 分（車站裡也有分店）', hr: '11:00–21:00', offT: '全年無休', rec: '辛旨沾麵（大份同價）、煎餃', tip: '用售票機點餐，常排 30–45 分' },
-    { k: 'eat', n: '娘娘拉麵', t: '辣味拉麵', w: '8 分', rec: 'Stamina 拉麵 ¥950', tip: '口味重、偏鹹' },
-    { k: 'eat', n: '湯沢食堂だるま', t: '爐端燒', w: '1 分', tel: '025-784-2566', rec: '海鮮爐端燒', tip: '12/31 20:30 已訂 7 人' },
-    { k: 'cafe', n: 'Chalo Coffee', t: '咖啡・甜點', w: '湯澤高原雪場對面', rec: '蜂蜜肉桂起司吐司、抹茶巴斯克、手沖', tip: '營業日不固定，先看 IG；會說英文' },
-    { k: 'cafe', n: 'Koji Latte', t: '米麴飲料', w: '車站 CoCoLo 裡面', rec: '麴拿鐵、酒粕霜淇淋', tip: '等新幹線時剛好' },
-    { k: 'cafe', n: 'And tap cafe', t: '咖啡＋精釀啤酒', w: '車站觀光中心裡面', rec: '可頌配咖啡、胡麻味噌拉麵（常賣完）' },
-    { k: 'cafe', n: '溫泉珈琲 水屋', t: '咖啡・布丁', w: 'HATAGO 1 樓', rec: '溫泉水沖的咖啡、溫泉布丁' },
-    { k: 'bar', n: 'ぽんしゅ館 唎酒番所', t: '清酒試飲', w: '車站 CoCoLo 裡面', fr: 1, hr: '9:30–19:00', rec: '¥500 換小杯＋5 枚代幣，100 多款新潟清酒；也有梅酒', tip: '晚上 7 點就關，白天去' },
-    { k: 'bar', n: '地酒bar 山新', t: '清酒吧', w: '東口 5 分', offT: '週二、週三休', off: [2, 3], rec: '清酒小杯 ¥250–1,000，可請店家推薦', tip: '21:00 最後點餐' },
-    { k: 'bar', n: '酒処 五郎', t: '居酒屋・清酒', w: '車站附近', tel: '025-785-7746', rec: '新潟地酒配生魚片、奶油烤牡蠣' },
-    { k: 'bar', n: 'Beer Labo Jokun', t: '精釀啤酒', w: '車站附近', rec: '湯澤在地啤酒，5 款生啤' },
-    { k: 'bar', n: 'BAR 天国 〜1059〜', t: '酒吧', w: '3 分・B1', hr: '16:00–24:00', rec: '調酒、日本酒，有桌遊，牆上放滑雪影片', tip: '坐得下 7 個人' },
-    { k: 'bar', n: 'MUSIC BAR 湯沢FLAT', t: 'DJ 酒吧', w: '1 分・2 樓', hr: '19:00–24:00', rec: '想聽音樂、跳舞來這裡' },
-    { k: 'bar', n: 'マンハッタン', t: '卡拉 OK・飛鏢', w: '車站附近', hr: '20:00–凌晨 2:00', rec: '一家人經營，評價很好' },
-    { k: 'bar', n: 'カラオケバー圭', t: '卡拉 OK 酒吧', w: '車站附近', hr: '到凌晨 2:00' , rec: '開得晚，適合續攤' },
-    { k: 'bar', n: 'Cab9', t: '酒吧', w: '車站附近', hr: '到凌晨 2:00', rec: '開得晚，適合續攤' },
-    { k: 'bar', n: 'SWING BAR', t: '酒吧・撞球', w: '3 分・B1', hr: '到凌晨 2:00', rec: '有撞球、飛鏢、電視轉播', tip: '入場費 ¥1,000，撞球每人 ¥1,000' }
-  ];
+    { k: 'eat', n: '保よし', t: '鍋・定食', ph: 'nabe', g: [36.93814, 138.80611], pid: 'ChIJT6PYcyQCHmARLYRv-xVY798', ad: '湯沢町湯沢328-1', H: { all: '11:00-13:30,17:00-20:00', 0: '11:00-13:30', 1: '', 2: '17:00-20:00' }, y: [1200, 4000], m: [['舞茸御膳', '¥1,980'], ['銀鱈西京燒', '¥1,200']], ps: 'るるぶ、Retty', tel: '025-784-2244', bk: 1, url: 'https://www.tablecheck.com/shops/yasuyoshi/reserve', big: 1, rec: '麻糬豬涮涮鍋（2–3 人份）、村上牛石燒、薑汁燒肉定食', tip: '網路訂位要在前一天 20:00 前，當天只能打電話或現場等。星期日只開中午' },
+    { k: 'eat', n: '越後とんかつ 人参亭', t: '炸豬排', ph: 'katsu', fr: 1, g: [36.94012, 138.80500], pid: 'ChIJVQKt0yMCHmARcOJjJf9GkQ0', ad: '湯沢町湯沢497-4', H: { all: '11:30-20:30' }, y: [1000, 3000], ps: 'Tabelog', tel: '025-785-5727', rec: '厚切里肌豬排定食', tip: '不能訂位，常大排長龍，早點去；有英文菜單' },
+    { k: 'eat', n: '食家 あさくさ', t: '釜飯', ph: 'kama', g: [36.93850, 138.80648], pid: 'ChIJA8C1eSQCHmARbkofhJnPGv8', ad: '湯沢町湯沢327-1', H: { all: '11:30-14:30,17:30-22:30', 4: '' }, y: [1000, 2000], ps: 'Tabelog', tel: '025-784-3749', bk: 1, big: 1, rec: '牡蠣釜飯（冬季）、舞茸釜飯、牡蠣可樂餅', tip: '釜飯現煮要等。54 席，有包廂；菜單只有日文' },
+    { k: 'eat', n: 'むらんごっつぉ', t: '魚沼套餐', ph: 'sashimi', g: [36.93561, 138.80826], pid: 'ChIJl0tBaCUCHmARcUjN2r9MsgQ', ad: '湯沢町湯沢2455　HATAGO井仙 2F', H: { all: '11:30-14:30,17:45-21:00', 3: '', 4: '' }, y: [1870, 15950], yt: '午餐 ¥1,870 起・晚餐 ¥15,950', m: [['午餐套餐', '¥1,870 起'], ['晚餐 雪國美食全餐', '¥15,950']], ps: 'まっぷる、樂天旅遊的 HATAGO 方案', tel: '025-784-3361', bk: 1, rec: '魚沼食材的套餐', tip: '就在 HATAGO 樓上。晚餐很貴，中午划算；晚餐分 17:45、19:30 兩輪，先問櫃檯' },
+    { k: 'eat', n: 'そば処 中野屋', t: '蕎麥麵', ph: 'soba', fr: 1, east: 1, g: [36.93708, 138.80958], pid: 'ChIJ73zD1yQCHmARf0VrvFq1bjw', ad: '湯沢町湯沢2-1-5', H: { all: '11:00-19:00', 4: '' }, y: [1000, 3000], m: [['天婦羅拼盤', '¥935（2024）']], ps: 'Tabelog', tel: '025-784-3720', big: 1, rec: '冷的へぎそば、舞茸天婦羅', tip: '不能訂位。下午 3–4 點人最少，其他時間排 40–60 分；へぎそば 兩人份起' },
+    { k: 'eat', n: '湯沢釜蔵（湯沢かまくら）', t: '居酒屋', ph: 'sashimi', g: [36.93705, 138.80770], pid: 'ChIJTfXR4iQCHmARSTFgj5GKyk8', ad: '湯沢町湯沢2440-10', H: { all: '17:00-21:30', 0: '11:30-13:30,17:00-21:30', 6: '11:30-13:30,17:00-21:30' }, y: [3000, 5000], m: [['和牛牡蠣壽喜燒（1–2 人）', '¥2,728'], ['特上海鮮散壽司丼', '¥2,728'], ['もち豚丼', '¥1,188'], ['新潟醬汁豬排丼', '¥1,188']], ps: 'ぐるなび、Tabelog', tel: '025-788-1077', bk: 1, big: 1, rec: '和牛壽喜燒、豬排、玉子燒', tip: '1/2 全員聚餐預定這家；包廂 2–24 人' },
+    { k: 'eat', n: '炭火燒鳥 池屋', q: '炭火焼鳥 池屋', t: '串燒', ph: 'yakitori', g: [36.93485, 138.80927], pid: 'ChIJ_ca1_C8CHmARbPfX2VAQXe0', ad: '湯沢町湯沢2384-1', H: { all: '18:00-23:00', 1: '', 4: '' }, tel: '025-784-1660', rec: '各種烤雞串配日本酒', tip: '上菜比較慢' },
+    { k: 'eat', n: '泰幸宴（日文店名：大光園）', q: '大光園', t: '燒肉', ph: 'yakiniku', fr: 1, g: [36.93895, 138.80610], pid: 'ChIJAYzWjSMCHmARPMuiaHNwiV0', ad: '湯沢町湯沢356-4', H: { all: '17:00-22:00', 1: '', 4: '18:30-22:00' }, y: [3000, 4000], ps: 'Tabelog', tel: '025-784-4188', bk: 1, rec: '厚切牛舌、橫膈膜', tip: '位子很少，一定要先訂；衣服會有烤肉味' },
+    { k: 'eat', n: 'Vitraux', t: '義大利麵・牛排', ph: 'pizza', east: 1, g: [36.93580, 138.81081], pid: 'ChIJe0AOdTACHmARjBTmlfmROBI', ad: '湯沢町湯沢1-10-2　原宿ビル 2F', H: { all: '11:00-15:00,17:00-22:00' }, y: [1000, 4000], m: [['牛排蓋飯', '¥1,738'], ['瑪格麗特披薩', '¥1,485'], ['番茄培根義大利麵', '¥1,133'], ['黑毛和牛小排', '¥3,278']], ps: 'HotPepper', tel: '025-785-7338', big: 1, rec: '牛排蓋飯、手工披薩', tip: '沒有固定公休日。中午 14:00、晚上 21:00 最後點餐；平板點餐只有日文' },
+    { k: 'eat', n: '越後維新（車站店）', q: '越後つけ麺 維新 湯沢がんぎどおり店', t: '沾麵', ph: 'tsuke', g: [36.93596, 138.80902], pid: 'ChIJVVimTyUCHmAR9TIaihYwtLc', ad: '湯沢町湯沢2427-1　越後湯沢駅 がんぎどおり', H: { all: '11:00-20:00' }, y: [850, 1500], m: [['招牌沾麵（つけとん）', '¥850（2023）']], ps: '網友貼文，可能已經漲價', tel: '025-788-0488', rec: '辛旨沾麵（大份同價）、煎餃', tip: '車站裡面，只有 12 個位子。本店在北邊，走路約 15 分，開到 21:00' },
+    { k: 'eat', n: '娘娘拉麵', q: '娘娘 湯沢店', t: '辣味拉麵', ph: 'ramen', east: 1, g: [36.93785, 138.81450], pid: 'ChIJ4emyAAADHmARFPFmggL4KNk', ad: '湯沢町神立30', H: { all: '11:00-14:00,17:00-21:00', 0: '11:00-21:00', 6: '11:00-21:00' }, y: [950, 1500], m: [['Stamina 拉麵', '¥950']], ps: '網友文章', tel: '070-9180-0351', rec: 'Stamina 拉麵', tip: '口味重、偏鹹；人多會請你們分桌' },
+    { k: 'eat', n: '湯沢食堂だるま', t: '爐端燒', ph: 'sashimi', g: [36.93748, 138.80751], pid: 'ChIJQ2LMh9YDHmAR2J7tQ9uP2gM', ad: '湯沢町湯沢317-8', H: { all: '11:00-23:00' }, y: [4279, 6000], m: [['12/31 我們訂的海鮮爐端燒套餐', '¥4,279／人']], ps: '我們的訂位', tel: '025-784-2566', bk: 1, big: 1, booked: 1, rec: '海鮮爐端燒', tip: '12/31 20:30 已訂 7 人。有客人留言說手機掃碼的英文菜單比日文菜單貴：加點看日文菜單，結帳對一下明細' },
 
-  let rdDay = null, rdWho = 'all', rdOpenAll = false;
-  try { const w = localStorage.getItem('rd_who'); if (w && (w === 'all' || RD_NAMES[w])) rdWho = w; } catch (e) {}
+    { k: 'cafe', n: 'Chalo Coffee', t: '咖啡・甜點', ph: 'cake', g: [36.94032, 138.80482], pid: 'ChIJJe1A-HoDHmARfe5VcWuhNtQ', ad: '湯沢町湯沢493-8', tel: '080-5338-8078', rec: '蜂蜜肉桂起司吐司、抹茶巴斯克、手沖', tip: '營業日不固定，先看 IG；會說英文' },
+    { k: 'cafe', n: 'Koji Latte', q: '糀らって', t: '米麴飲料', ph: 'cake', g: [36.93678, 138.80839], pid: 'ChIJAQAAUyUCHmARKG_k--BXdBQ', ad: '湯沢町湯沢2427-3　CoCoLo湯沢', H: { all: '09:30-19:00' }, y: [380, 700], m: [['米麴霜淇淋', '¥380（2021）'], ['咖啡漂浮', '¥500（2022）']], ps: '4travel，可能已經漲價', tel: '025-784-3758', rec: '麴拿鐵、酒粕霜淇淋', tip: '在車站裡，等新幹線時剛好' },
+    { k: 'cafe', n: 'And tap cafe', t: '咖啡＋精釀啤酒', ph: 'beer', g: [36.93612, 138.80937], pid: 'ChIJT5ACqqADHmAR8nVprXtWMKM', ad: '湯沢町湯沢2427-1　越後湯沢駅 観光センター内', H: { all: '09:00-19:00' }, tel: '025-785-2870', rec: '可頌配咖啡、胡麻味噌拉麵（常賣完）' },
+    { k: 'cafe', n: '溫泉珈琲 水屋', q: '温泉珈琲 水屋', t: '咖啡・布丁', ph: 'cake', g: [36.93567, 138.80830], pid: 'ChIJ0es5aCUCHmARYZQUY2cYhBw', ad: '湯沢町湯沢2455　HATAGO井仙 1F', H: { all: '09:00-18:00' }, y: [590, 1200], m: [['溫泉咖啡', '¥590']], ps: 'Retty', tel: '025-784-3361', rec: '溫泉水沖的咖啡、溫泉布丁、米粉蛋糕捲「湯澤るうろ」', tip: '17:30 最後點餐；蛋糕捲每天 24 條，會賣完' },
+
+    { k: 'bar', n: 'ぽんしゅ館 唎酒番所', t: '清酒試飲', ph: 'ponshu', real: 1, fr: 1, g: [36.93667, 138.80858], pid: 'ChIJiefpTiUCHmAR5YK08sB7FVE', ad: '湯沢町湯沢2427-3　CoCoLo湯沢', H: { all: '09:30-19:00' }, y: [500, 1000], m: [['小杯＋5 枚代幣', '¥500']], ps: 'Google 地圖', tel: '025-784-3758', rec: '100 多款新潟清酒；也有梅酒', tip: '晚上 7 點就關，白天去' },
+    { k: 'bar', n: '地酒bar 山新', t: '清酒吧', ph: 'ponshu', east: 1, g: [36.93800, 138.81181], pid: 'ChIJVVUl9zoCHmARDAA9WHCWeps', ad: '湯沢町湯沢3-4-10', H: { all: '11:30-14:00,17:00-21:00', 2: '', 3: '' }, y: [1000, 3000], m: [['清酒小杯（60–90 ml）', '¥250–1,000']], ps: 'Google 地圖', tel: '025-784-3441', rec: '請店家推薦清酒，配家常下酒菜' },
+    { k: 'bar', n: '酒処 五郎', t: '居酒屋・清酒', ph: 'sashimi', g: [36.93823, 138.80649], pid: 'ChIJ3a_qeiQCHmARr6LJg7BNWrI', ad: '湯沢町湯沢321-5', H: { all: '17:30-22:00', 0: '17:00-22:00', 6: '17:00-22:00', 4: '' }, y: [6000, 8000], ps: 'Tabelog', tel: '025-785-7746', bk: 1, rec: '新潟地酒配生魚片、奶油烤牡蠣' },
+    { k: 'bar', n: 'Beer Labo Jokun', q: 'ビアラボ ジョークン', t: '精釀啤酒', ph: 'beer', g: [36.93770, 138.80697], pid: 'ChIJv6uasqwDHmARsjlE38L8Zx0', ad: '湯沢町湯沢318-6　シャインプレイス一茶 203', rec: '湯澤在地啤酒，5 款生啤' },
+    { k: 'bar', n: 'BAR 天国 〜1059〜', t: '酒吧', ph: 'bar', g: [36.93803, 138.80703], pid: 'ChIJiRXJmJkDHmARVlXmKd2_DSw', ad: '湯沢町湯沢315-8　B1F', H: { all: '16:00-24:00' }, big: 1, rec: '調酒、日本酒，有桌遊，牆上放滑雪影片', tip: '有 7 個人一起去過的留言，坐得下' },
+    { k: 'bar', n: 'MUSIC BAR 湯沢FLAT', t: 'DJ 酒吧', ph: 'bar', g: [36.93628, 138.80810], pid: 'ChIJl8aaSwADHmARSFe5-1B73w8', ad: '湯沢町湯沢2451-3　TheDayビル 2F', H: { all: '19:00-24:00' }, rec: '想聽音樂、跳舞來這裡' },
+    { k: 'bar', n: 'マンハッタン', q: 'カラオケ&ダーツバー マンハッタン', t: '卡拉 OK・飛鏢', ph: 'mic', g: [36.93753, 138.80530], pid: 'ChIJmStGECQCHmAR1CG4hr32U9w', ad: '湯沢町湯沢337-16', H: { all: '20:00-26:00' }, tel: '025-784-3100', rec: '一家人經營，評價很好' },
+    { k: 'bar', n: 'カラオケバー圭', t: '卡拉 OK 酒吧', ph: 'mic', g: [36.93778, 138.80678], pid: 'ChIJxVODeSQCHmAR-DdhVXIJ2ow', ad: '湯沢町湯沢321-8', H: { all: '20:00-26:00', 0: '', 3: '', 5: '' }, tel: '025-784-3985', rec: '開得晚，適合續攤' },
+    { k: 'bar', n: 'Cab9', t: '卡拉 OK・飛鏢', ph: 'mic', g: [36.93784, 138.80707], pid: 'ChIJRfOmiiQCHmARIqyP6kKDGx4', ad: '湯沢町湯沢315-26', H: { all: '21:00-26:00' }, tel: '025-788-0212', rec: '開得晚，適合續攤', tip: '客人留言說沒有入場費' },
+    { k: 'bar', n: 'SWING BAR', t: '酒吧・撞球', ph: 'bar', g: [36.93838, 138.80659], pid: 'ChIJA3KWeyQCHmARlVk8lq9uxBw', ad: '湯沢町湯沢321-9　B1', H: { all: '19:00-26:00' }, y: [2000, 4000], m: [['入場費', '¥1,000'], ['撞球', '每人 ¥1,000']], ps: 'Google 地圖留言', tel: '025-788-1727', rec: '有撞球、飛鏢、電視轉播', tip: '入場費和撞球費另外算，坐下前先問清楚' },
+
+    { k: 'ginza', n: '焼肉牛印 銀座', t: '1/5 午餐', ph: 'yakiniku', g: [35.66974, 139.76313], pid: 'ChIJTUk2IQCLGGARHdFVtbM-aFs', ad: '中央区銀座6-9-9　かねまつビル 7F', H: { all: '11:30-15:00,17:00-23:00' }, tel: '03-5537-7229', bk: 1, booked: 1, tip: '1/5 11:30 已訂 5 人，菜現場點' },
+    { k: 'ginza', n: 'Victoria Golf 新橋日比谷口店', q: 'ヴィクトリアゴルフ 新橋日比谷口店', t: '高爾夫・新品＋二手', em: '⛳', fr: 1, g: [35.66793, 139.75782], pid: 'ChIJ3Tn8YReLGGARuTjl7qnP7vs', ad: '港区新橋1-13-12', H: { all: '11:00-20:00', 0: '10:00-19:00', 6: '10:00-19:00' }, tel: '03-3539-5186', url: 'https://mygolf.supersports.com/tokyo-shimbashi-hibiyaguchi', rec: 'B1 試打、1 樓球具、2 樓服飾和鞋子；二手桿也在這棟', tip: '試打位只有右打；免費揮桿診斷先上網預約' },
+    { k: 'ginza', n: '有賀園ゴルフ 新橋TOKYO店', t: '高爾夫・新品', em: '⛳', g: [35.66778, 139.75679], pid: 'ChIJP6NQuXWLGGARhggLShD63Fo', ad: '港区新橋2-6-2　新橋アイマークビル 1・2F', H: { all: '10:30-20:00', 0: '10:00-19:00', 6: '10:00-19:00' }, tel: '03-5157-4011', rec: '離 Victoria 走 1–2 分，適合比價' },
+    { k: 'ginza', n: '本間ゴルフ 新橋銀座口店', t: '高爾夫・HONMA', em: '⛳', g: [35.66726, 139.75974], pid: 'ChIJebxQkEmLGGARX5fhHPTuPfU', ad: '港区新橋1-10-6　新橋M SQUARE 1F', H: { all: '11:00-20:00', 0: '11:00-19:30', 6: '11:00-19:30' }, tel: '03-6845-0171', rec: '回 GINZA SIX 的路上，只賣 HONMA' },
+    { k: 'ginza', n: 'TaylorMade 銀座', q: 'テーラーメイド 銀座', t: '高爾夫・TaylorMade', em: '⛳', g: [35.67159, 139.76205], pid: 'ChIJyyRB7qKLGGARPkRCFCEeyE8', ad: '中央区銀座6-4-3　GICROS GINZA GEMS', H: { all: '11:00-19:00' }, tel: '03-3570-5678', rec: '離午餐最近的品牌店', tip: '關門時間有 19:00、21:00 兩種說法，這裡寫早的' },
+    { k: 'ginza', n: 'Double Eagle 銀座店', t: '高爾夫・高階選品', em: '⛳', g: [35.67262, 139.76548], pid: 'ChIJG7NAWeSLGGARR7BeBR04yQk', ad: '中央区銀座3-4-12　2F', H: { all: '11:00-20:00' }, tel: '03-3538-3363', rec: '球桿為主，可以量身挑桿' }
+  ];
+  // 示意圖：Wikimedia Commons 的免費授權照片，[檔名, 作者]
+  const FOOD_IMG = {
+    nabe: ['Shabu-shabu Sapporo.jpg', '漱石の猫'], katsu: ['Tonkatsu Menu, Tonkatsu Tombo, Paris 6 December 2016.jpg', 'Guilhem Vellut'], kama: ['峠の釜めし20190519-P1010855.jpg', 'くろふね'],
+    soba: ['Tempura and Hegisoba in Yuzawa.jpg', 'Syced'], sashimi: ['Sashimi (8019630191).jpg', 'Ikusuki'], yakitori: ['Cooking yakitori.jpg', '竹麦魚(Searobin)'], yakiniku: ['Yakiniku 002.jpg', 'Jonathan Lin'],
+    pizza: ['Pizza Margherita stu spivack.jpg', 'stu_spivack'], tsuke: ['Tsukemen at a Tokyo restaurant.jpg', 'City Foodsters'], ramen: ['Hakata Style 48-Hour Tonkotsu Ramen.jpg', 'City Foodsters'],
+    cake: ['プレミアムロールケーキ.jpg', 'Popbeans'], beer: ['Big Timber Brewing flight of beer.jpg', 'Aparkswv'], ponshu: ['Ponshu-kan, Echigo-Yuzawa, Niigata, 越後湯沢駅のぽんしゅ館.jpg', 'SLIMHANNYA'],
+    bar: ['Glowing cocktail.jpg', 'w00kie'], mic: ['01-karaoke-mikro.JPG', 'Elmschrat']
+  };
+  const FOOD_HASH = {"nabe": "b0", "katsu": "e0", "kama": "a6", "soba": "fd", "sashimi": "26", "yakitori": "4b", "yakiniku": "b7", "pizza": "c8", "tsuke": "56", "ramen": "3b", "cake": "3d", "beer": "27", "ponshu": "56", "bar": "b3", "mic": "59"};
+
+  let rdDay = null, rdWho = 'all', rdOpenAll = false, whoAsked = false;
+  try { const w = localStorage.getItem('rd_who'); if (w && (w === 'all' || RD_NAMES[w])) { rdWho = w; whoAsked = true; } } catch (e) {}
   const rdMin = (d, s) => s.t ? (d - 1) * 1440 + (+s.t.slice(0, 2)) * 60 + (+s.t.slice(3)) + (s.tw ? 60 : 0) : null;   // 換成日本時間的分鐘
   const rdNowMin = () => Math.floor((jstNow() - TRIP_START) / 60000);
   const rdMine = s => rdWho === 'all' || s.who.includes(rdWho);
@@ -3335,23 +3383,27 @@
     const tel = s.tel ? `<a href="tel:${s.tel.replace(/-/g, '')}">📞 ${s.tel}</a>` : '';
     const body = (s.how ? `<ol>${s.how.map(h => `<li>${h}</li>`).join('')}</ol>` : '') +
       (s.rows ? `<dl>${s.rows.map(([a, b]) => `<div class="${/注意|沒|錯過|超過|不能|不要|卡住|末班|遲到|備案|連不上|讀不到|滿了|不過/.test(a) ? 'w' : ''}"><dt>${a}</dt><dd>${b}</dd></div>`).join('')}</dl>` : '') +
-      (g || tel ? `<div class="rd-l">${g}${tel}</div>` : '');
+      fdSuggest(x.d, s) + (g || tel ? `<div class="rd-l">${g}${tel}</div>` : '');
     const t = x.d === 0 ? '' : `<div class="rd-t"><b class="${s.lab ? 'lab' : ''}">${rdTime(s)}</b>${s.tw ? '<small>台灣時間</small>' : ''}${s.est && !s.lab ? '<small>大約</small>' : ''}</div>`;
     const head = `${t}<div class="rd-m"><div class="rd-tags"><span>${rdTag(s.who)}</span>${isNow ? '<em class="now">現在</em>' : ''}${st}</div><div class="rd-h">${s.i} ${s.h.replace(RD_PRE, '')}</div><div class="rd-one">${s.one}</div></div>`;
     const cls = `rd-step${isNow ? ' now' : ''}${past ? ' past' : ''}`, id = `rd-${x.d}-${x.i}`;
     return body ? `<details class="${cls}" id="${id}" ${rdOpenAll || isNow ? 'open' : ''}><summary>${head}<span class="rd-ar">›</span></summary><div class="rd-b">${body}</div></details>`
       : `<div class="${cls}" id="${id}"><div class="rd-s">${head}</div></div>`;
   }
+  let whoOpen = false;
   function renderWho() {
-    const h = [['all', '全部'], ...Object.entries(RD_NAMES)].map(([k, n]) => `<button class="${k === rdWho ? 'on' : ''}" onclick="rdPick('${k}')">${n}</button>`).join('');
+    const one = rdWho !== 'all' && !whoOpen;      // 選過名字就縮成一行
+    const h = one ? `<button class="on">👤 ${RD_NAMES[rdWho]}</button><button onclick="whoOpen=true;renderWho()">換人</button>`
+      : [['all', '全部'], ...Object.entries(RD_NAMES)].map(([k, n]) => `<button class="${k === rdWho ? 'on' : ''}" onclick="rdPick('${k}')">${n}</button>`).join('');
     document.querySelectorAll('[data-who]').forEach(e => { e.innerHTML = h; });
+    document.querySelectorAll('.who-hint').forEach(e => { e.style.display = one ? 'none' : ''; });
   }
   function renderRundown() {
     if (!document.getElementById('rdDays')) return;
     const idx = tripDayIdx();
     if (rdDay === null) rdDay = idx < 0 ? 0 : Math.min(idx + 1, RD.length - 1);
     document.getElementById('rdDays').innerHTML = RD_DAYS.map((d, i) => `<button class="${i === rdDay ? 'on' : ''} ${i === idx + 1 && idx >= 0 ? 'is-today' : ''}" onclick="rdGo(${i})">${d.d}<small>${i === idx + 1 && idx >= 0 ? '今天' : d.s}</small></button>`).join('');
-    renderWho();
+    renderWho(); renderSnow();
     const cur = rdCurrent(), nowH = rdNowHTML(), list = rdList(rdDay);
     document.getElementById('rdNow').innerHTML = nowH; document.getElementById('rdNowCard').style.display = nowH ? '' : 'none';
     document.getElementById('rdH').textContent = RD_DAYS[rdDay].h; document.getElementById('rdN').textContent = RD_DAYS[rdDay].n;
@@ -3362,9 +3414,20 @@
     document.getElementById('rdAll').textContent = rdOpenAll ? '全部收起' : '全部展開';
     const on = document.querySelector('#rdDays .on'); if (on) on.parentNode.scrollLeft = on.offsetLeft - on.parentNode.offsetLeft - 60;
   }
+  // 早上顯示今天那座雪場的雪況連結（05:00–12:00）；1/1 下午加神立夜滑
+  function renderSnow() {
+    const el = document.getElementById('snowCard'); if (!el) return;
+    const d = tripDayIdx(), h = jstNow().getUTCHours();
+    const K = ['神樂今天有沒有開', 'https://www.princehotels.co.jp/ski/kagura/winter/'], A = ['全部雪場積雪', 'https://www.e-yuzawa.gr.jp/ski-print/'];
+    let l = [];
+    if (h >= 5 && h < 12) l = { 1: [K, A], 2: [K, A], 3: [['石打哪幾條有開', 'https://ishiuchi.or.jp/winter/ski/lift-course/'], A], 5: [A] }[d] || [];
+    else if (d === 2 && h >= 12 && h < 19) l = [['神立今晚有沒有夜滑', 'https://www.kandatsu.com/winter/']];
+    el.style.display = l.length ? '' : 'none';
+    el.innerHTML = l.length ? '<b>❄ 今天雪況</b>' + l.map(([n, u]) => `<a href="${u}" target="_blank" rel="noopener">${n} ›</a>`).join('') : '';
+  }
   function rdTop() { const e = document.getElementById('rdH'); if (e) window.scrollTo({ top: e.getBoundingClientRect().top + scrollY - 80, behavior: 'smooth' }); }
   function rdGo(d) { rdDay = d; renderRundown(); rdTop(); }
-  function rdPick(w) { rdWho = w; try { localStorage.setItem('rd_who', w); } catch (e) {} renderRundown(); renderTickets(); }
+  function rdPick(w) { rdWho = w; whoOpen = false; whoAsked = true; try { localStorage.setItem('rd_who', w); } catch (e) {} renderRundown(); renderTickets(); }
   function rdToggleAll() { rdOpenAll = !rdOpenAll; renderRundown(); }
   function rdJump(d, i) {
     rdDay = d;
@@ -3373,15 +3436,17 @@
       window.scrollTo({ top: e.getBoundingClientRect().top + scrollY - 84, behavior: 'smooth' }); }, 420);
   }
   // ===== 我的票 =====
+  function tkEnd(t) { const m = t.d.match(/(\d+)\/(\d+)(?!.*\/)/); return m ? (+m[1] === 12 ? +m[2] - 30 : +m[2] + 1) : 9; }   // 最後一天是第幾天（12/30＝0）
   function renderTickets() {
     const el = document.getElementById('tkList'); if (!el) return;
-    const list = TK.filter(t => rdWho === 'all' || t.who.includes(rdWho));
-    let last = '';
-    el.innerHTML = list.map(t => {
+    if (rdWho === 'all' && !whoAsked) { el.innerHTML = '<div class="rd-empty">先在上面點自己的名字，只會看到自己的票。要看大家的就點「全部」。</div>'; return; }
+    const today = tripDayIdx(), all = TK.filter(t => rdWho === 'all' || t.who.includes(rdWho));
+    const old = all.filter(t => tkEnd(t) < today), list = all.filter(t => tkEnd(t) >= today), cards = l => { let last = ''; return l.map(t => {
       const day = t.d, hd = day !== last ? `<div class="tk-d">${day}</div>` : ''; last = day;
       const l = (t.go ? `<a onclick="goTicket('${t.go}')">🎟 怎麼領 ›</a>` : '') + (t.map ? `<a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(t.map)}" target="_blank" rel="noopener">📍 地圖</a>` : '') + (t.tel ? `<a href="tel:${t.tel.replace(/-/g, '')}">📞 ${t.tel}</a>` : '');
       return `${hd}<div class="rd-step tk"><div class="rd-tags"><span>${rdTag(t.who)}</span>${t.st === 'todo' ? '<em class="todo">⚠ 待處理</em>' : ''}</div><div class="rd-h">${t.i} ${t.h}</div><div class="tk-s">${t.seat}</div><div class="rd-one">${t.get}</div>${l ? `<div class="rd-l">${l}</div>` : ''}</div>`;
-    }).join('');
+    }).join(''); };
+    el.innerHTML = cards(list) + (old.length ? `<details class="tk-old"><summary>已經用過的 ${old.length} 張</summary>${cards(old)}</details>` : '');
   }
   function goTicket(id) {
     const d = tripDayIdx(), n = jstNow().getUTCHours();
@@ -3390,20 +3455,106 @@
     setTimeout(() => { const e = document.getElementById(id); if (e) { e.open = true; window.scrollTo({ top: e.getBoundingClientRect().top + scrollY - 84, behavior: 'smooth' }); } }, 420);
   }
   // ===== 餐廳 =====
-  let fdKind = 'eat';
+  const FD_HOTEL = [36.93559, 138.80822], FD_LUNCH = [35.66974, 139.76313], YEN = 0.207;   // YEN：1 日圓大約幾台幣
+  const FD_EM = { eat: '🍜', cafe: '☕', bar: '🍶', ginza: '🗼' };
+  let fdKind = 'eat', fdMap = null, fdLayer = null, fdView = 'list';
+  const fdF = { open: 0, cheap: 0, bk: 0, big: 0 };
+  const fdQ = f => f.q || f.n.replace(/（.*?）/g, '');
+  function fdWalk(f) {      // 直線距離估走路時間；東口的店要穿過車站，多算一點
+    const o = f.k === 'ginza' ? FD_LUNCH : FD_HOTEL, k = 111320, dy = (f.g[0] - o[0]) * k, dx = (f.g[1] - o[1]) * k * Math.cos(o[0] * Math.PI / 180);
+    return Math.max(1, Math.ceil(Math.hypot(dx, dy) * (f.east ? 1.6 : 1.35) / 75));
+  }
+  function fdHours(f, wd) { if (!f.H) return null; const s = f.H[wd] !== undefined ? f.H[wd] : f.H.all; return s ? s.split(',').map(r => r.split('-').map(t => { const [h, m] = t.split(':'); return +h * 60 + +m; })) : []; }
+  const fdHM = m => `${String(Math.floor(m / 60) % 24).padStart(2, '0')}:${String(m % 60).padStart(2, '0')}`;
+  // 那個時間有沒有開：on 開著、later 晚點開、off 公休、done 今天已經關、na 沒查到
+  function fdState(f, wd, min) {
+    const h = fdHours(f, wd); if (!h) return { s: 'na', t: '時間沒查到' };
+    if (min < 300) { const y = (fdHours(f, (wd + 6) % 7) || []).find(([a, b]) => b > 1440 && min < b - 1440); if (y) return { s: 'on', t: `開到 ${fdHM(y[1])}`, end: y[1] - 1440 }; }
+    if (!h.length) return { s: 'off', t: '今天公休' };
+    const c = h.find(([a, b]) => min >= a && min < b); if (c) return c[1] - min < 45 ? { s: 'soon', t: `${fdHM(c[1])} 就關`, end: c[1] } : { s: 'on', t: `開到 ${c[1] === 1440 ? '24:00' : fdHM(c[1])}`, end: c[1] };
+    const n = h.find(([a]) => a > min); return n ? { s: 'later', t: `${fdHM(n[0])} 開` } : { s: 'done', t: '今天已關' };
+  }
+  function fdWeek(f) {      // 把一樣時間的星期合起來
+    if (!f.H) return ''; const N = '日一二三四五六', g = new Map();
+    for (const d of [1, 2, 3, 4, 5, 6, 0]) { const s = f.H[d] !== undefined ? f.H[d] : f.H.all; g.set(s, (g.get(s) || '') + N[d]); }
+    const show = s => s ? s.replace(/24:00/g, '24:00').replace(/26:00/g, '凌晨 2:00').replace(/-/g, '–').replace(/,/g, '・') : '公休';
+    return g.size === 1 ? `每天 ${show([...g.keys()][0])}` : [...g].map(([s, d]) => `週${[...d].join('・')}　${show(s)}`).join('<br>');
+  }
+  const fdTwd = y => (Math.round(y * YEN / 10) * 10).toLocaleString();
+  const fdPrice = f => f.yt ? f.yt : f.y ? `¥${f.y[0].toLocaleString()}–${f.y[1].toLocaleString()}` : '價錢沒查到';
+  function fdImgUrl(k) { const n = FOOD_IMG[k][0].replace(/ /g, '_'), e = encodeURIComponent(n); return `https://upload.wikimedia.org/wikipedia/commons/thumb/${FOOD_HASH[k][0]}/${FOOD_HASH[k]}/${e}/330px-${e}`; }
+  function fdThumb(f) {
+    const em = f.em || FD_EM[f.k];
+    return `<span class="fd-p"><i>${em}</i>${f.ph ? `<img src="${fdImgUrl(f.ph)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">${f.real ? '' : '<small>示意圖</small>'}` : ''}</span>`;
+  }
+  const fdPlace = f => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(fdQ(f))}&query_place_id=${f.pid}`;
+  const fdRoute = f => `https://www.google.com/maps/dir/?api=1&origin=${encodeURIComponent(f.k === 'ginza' ? '焼肉牛印 銀座' : '越後湯澤 HATAGO井仙')}&destination=${encodeURIComponent(fdQ(f))}&destination_place_id=${f.pid}&travelmode=walking`;
+  const fdId = f => 'fd-' + FOOD.indexOf(f);
+  function fdCard(f, st) {
+    const lunch = f.k === 'ginza' && f.booked;
+    const line = [f.t, lunch ? '' : `${f.k === 'ginza' ? '從午餐走' : '走'}約 ${fdWalk(f)} 分`].filter(Boolean).join('・');
+    const c = FOOD_IMG[f.ph];
+    return `<details class="rd-step fd${st && (st.s === 'off' || st.s === 'done') ? ' past' : ''}" id="${fdId(f)}"><summary>${fdThumb(f)}<div class="rd-m">
+        <div class="rd-h">${f.fr ? '⭐ ' : ''}${f.n}</div><div class="rd-one">${line}</div>
+        <div class="fd-x">${f.k === 'ginza' ? '' : `<span class="${f.y ? 'yen' : 'na'}">${fdPrice(f)}</span>`}${f.booked ? '<span class="on">已訂位</span>' : ''}${st ? `<span class="${st.s}">${st.t}</span>` : ''}</div></div><span class="rd-ar">›</span></summary>
+      <div class="rd-b"><dl>
+        ${f.rec ? `<div><dt>${f.k === 'ginza' ? '看什麼' : '點什麼'}</dt><dd>${f.rec}</dd></div>` : ''}
+        ${f.k === 'ginza' ? '' : `<div><dt>價錢</dt><dd>${f.m ? `<table class="fd-m">${f.m.map(([a, b]) => `<tr><td>${a}</td><td>${b}</td></tr>`).join('')}</table>` : ''}${f.y ? `${f.yt ? '' : '每人大約 '}${fdPrice(f)}（約 ${fdTwd(f.y[0])}${f.yt ? '、' : '–'}${fdTwd(f.y[1])} 台幣）<small>來源：${f.ps}</small>` : '沒查到，進去前先看門口菜單。'}</dd></div>`}
+        <div><dt>平常營業時間</dt><dd>${fdWeek(f) || '沒查到'}</dd></div>
+        <div><dt>地址（給司機看）</dt><dd class="rd-jp">${fdQ(f)}<br>${f.ad}</dd></div>
+        ${f.tip ? `<div class="w"><dt>注意</dt><dd>${f.tip}</dd></div>` : ''}</dl>
+      <div class="rd-l"><a href="${fdPlace(f)}" target="_blank" rel="noopener">📷 看店家照片</a>${lunch ? '' : `<a href="${fdRoute(f)}" target="_blank" rel="noopener">🚶 ${f.k === 'ginza' ? '從午餐走過去' : '從飯店走過去'}</a>`}${f.tel ? `<a href="tel:${f.tel.replace(/-/g, '')}">📞 ${f.tel}</a>` : ''}${f.url ? `<a href="${f.url}" target="_blank" rel="noopener">🗓 網路預約</a>` : ''}</div>
+      ${c ? `<p class="fd-c">${f.real ? '照片' : '示意圖，不是這家店的菜'}：${c[1]}／<a href="https://commons.wikimedia.org/wiki/File:${encodeURIComponent(c[0].replace(/ /g, '_'))}" target="_blank" rel="noopener">Wikimedia Commons（授權見原頁）</a></p>` : ''}</div></details>`;
+  }
+  const fdInTrip = () => { const i = tripDayIdx(); return i >= 0 && i < 7; };
+  function fdNow() { const n = jstNow(); return [n.getUTCDay(), n.getUTCHours() * 60 + n.getUTCMinutes()]; }
+  function fdList() {
+    const live = fdInTrip(), [wd, min] = fdNow(), g = fdKind === 'ginza';
+    const rank = { on: 0, soon: 1, later: 1, na: 2, done: 3, off: 4 };
+    return FOOD.filter(f => f.k === fdKind).map(f => ({ f, st: g ? { ...fdState(f, 2, 780), t: fdState(f, 2, 780).t } : live ? fdState(f, wd, min) : null }))
+      .filter(({ f, st }) => g || ((!fdF.open || !live || st.s === 'on') && (!fdF.cheap || (f.y && f.y[0] <= 2000 && f.y[1] <= 3000)) && (!fdF.bk || f.bk) && (!fdF.big || f.big)))
+      .sort((a, b) => g ? 0 : (live ? rank[a.st.s] - rank[b.st.s] : 0) || (b.f.fr || 0) - (a.f.fr || 0) || fdWalk(a.f) - fdWalk(b.f));
+  }
   function renderFood() {
     const box = document.getElementById('fdList'); if (!box) return;
-    const kinds = [['eat', '🍜 吃飯'], ['cafe', '☕ 咖啡甜點'], ['bar', '🍶 清酒・酒吧']];
+    const kinds = [['eat', '🍜 吃飯'], ['cafe', '☕ 咖啡'], ['bar', '🍶 喝酒'], ['ginza', '🗼 1/5銀座']], g = fdKind === 'ginza';
     document.getElementById('fdKind').innerHTML = kinds.map(([k, n]) => `<button class="${k === fdKind ? 'on' : ''}" onclick="foodPick('${k}')">${n}</button>`).join('');
-    const idx = tripDayIdx(), wd = idx >= 0 && idx < 7 ? jstNow().getUTCDay() : -1;
-    const list = FOOD.filter(f => f.k === fdKind).map(f => ({ f, off: wd >= 0 && (f.off || []).includes(wd) })).sort((a, b) => a.off - b.off || (b.f.fr || 0) - (a.f.fr || 0));
-    box.innerHTML = list.map(({ f, off }) => `<details class="rd-step fd${off ? ' past' : ''}"><summary><div class="rd-m">
-        <div class="rd-h">${f.fr ? '⭐ ' : ''}${f.n}</div><div class="rd-one">${f.t}・${f.w}${off ? '・<b>今天公休</b>' : f.offT ? '・' + f.offT : ''}</div></div>
-        ${f.tel ? `<a class="fd-t" href="tel:${f.tel.replace(/-/g, '')}" onclick="event.stopPropagation()" aria-label="打電話">📞</a>` : ''}<span class="rd-ar">›</span></summary>
-        <div class="rd-b"><dl>${f.rec ? `<div><dt>點什麼</dt><dd>${f.rec}</dd></div>` : ''}${f.hr ? `<div><dt>營業時間</dt><dd>${f.hr}</dd></div>` : ''}${f.tip ? `<div class="w"><dt>注意</dt><dd>${f.tip}</dd></div>` : ''}</dl>
-        <div class="rd-l"><a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(f.n.replace(/（.*?）/g, '') + ' 越後湯沢')}" target="_blank" rel="noopener">📍 開地圖</a>${f.tel ? `<a href="tel:${f.tel.replace(/-/g, '')}">📞 ${f.tel}</a>` : ''}</div></div></details>`).join('');
+    const fs = [...(fdInTrip() ? [['open', '現在有開']] : []), ['cheap', '¥3,000 以內'], ['bk', '可以訂位'], ['big', '坐得下 7 人']];
+document.getElementById('fdFilter').innerHTML = `<button class="mp" onclick="fdSwitch()">${fdView === 'map' ? '☰ 清單' : '🗺 地圖'}</button>` + (g ? '' : fs.map(([k, n]) => `<button class="${fdF[k] ? 'on' : ''}" onclick="fdToggle('${k}')">${fdF[k] ? '✓ ' : ''}${n}</button>`).join(''));
+    document.getElementById('fdNote').innerHTML = g ? '<b>1/5 吃完午餐 13:00 出發</b>：Victoria 逛 1 小時 → 有賀園比價 → 回程看 HONMA → 15:10 回 GINZA SIX 拿行李。開店狀態是用 1/5 下午 1 點算的平常時間。' : '';
+    document.getElementById('fdNote').style.display = g ? '' : 'none';
+    const list = fdList();
+    box.style.display = fdView === 'map' ? 'none' : ''; document.getElementById('fdMap').style.display = fdView === 'map' ? '' : 'none';
+    box.innerHTML = list.length ? list.map(({ f, st }) => fdCard(f, st)).join('') : '<div class="rd-empty">沒有符合的店，少選一個條件試試。</div>';
+    if (fdView === 'map') fdDraw(list);
+  }
+  function fdToggle(k) { fdF[k] = fdF[k] ? 0 : 1; renderFood(); }
+  function fdSwitch() { fdView = fdView === 'map' ? 'list' : 'map'; renderFood(); }
+  function fdDraw(list) {
+    const el = document.getElementById('fdMap');
+    loadLeaflet().then(() => {
+      if (!fdMap) { fdMap = L.map('fdMap'); L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 18, attribution: '&copy; OpenStreetMap' }).addTo(fdMap); fdLayer = L.layerGroup().addTo(fdMap); }
+      fdMap.invalidateSize(); fdLayer.clearLayers();
+      const g = fdKind === 'ginza', pin = (t, c) => L.divIcon({ className: '', html: `<span class="fd-pin ${c}">${t}</span>`, iconSize: [36, 36], iconAnchor: [18, 18] }), pts = list.map(x => x.f.g);
+      if (!g) { L.marker(FD_HOTEL, { icon: pin('🏯', 'me') }).bindPopup('<b>HATAGO 井仙</b>').addTo(fdLayer); pts.push(FD_HOTEL); }
+      list.forEach(({ f, st }) => L.marker(f.g, { icon: pin(f.em || (f.booked && g ? '🍖' : FD_EM[f.k]), st ? st.s : '') }).bindPopup(`<b>${f.n}</b><br>${f.t}${st ? '・' + st.t : ''}<br><a onclick="goFood(${FOOD.indexOf(f)})">看詳細 ›</a>`).addTo(fdLayer));
+      if (pts.length) fdMap.fitBounds(pts, { padding: [36, 36], maxZoom: 17 });
+    }).catch(() => { el.innerHTML = '<div class="rd-empty">地圖要有網路才看得到，先按「清單」。</div>'; fdMap = null; });
   }
   function foodPick(k) { fdKind = k; renderFood(); if (!document.getElementById('restaurant').classList.contains('active')) showSection('restaurant'); }
+  function goFood(i) {
+    const f = FOOD[i]; fdKind = f.k; fdView = 'list'; for (const k in fdF) fdF[k] = 0;
+    if (!document.getElementById('restaurant').classList.contains('active')) showSection('restaurant'); else renderFood();
+    setTimeout(() => { const e = document.getElementById(fdId(f)); if (e) { e.open = true; window.scrollTo({ top: e.getBoundingClientRect().top + scrollY - 84, behavior: 'smooth' }); } }, 420);
+  }
+  // 還沒訂的那一餐：列出那個時間平常有開的 3 家
+  function fdSuggest(d, s) {
+    if (!s.t || !s.rows || !s.rows.some(r => /showSection\('restaurant'\)/.test(r[1]))) return '';
+    const wd = new Date(TRIP_START + (d - 1) * 86400000).getUTCDay(), min = rdMin(d, s) - (d - 1) * 1440, big = s.who.length >= 5;
+    const l = FOOD.filter(f => f.k === 'eat' && !f.booked && !s.one.includes(fdQ(f)) && (!big || f.big) && !(f.y && f.y[1] > 9000)).map(f => ({ f, st: fdState(f, wd, min) }))
+      .filter(x => x.st.s === 'on' && x.st.end - min >= 75).sort((a, b) => (b.f.fr || 0) - (a.f.fr || 0) || fdWalk(a.f) - fdWalk(b.f)).slice(0, 3);
+    return l.length ? `<div class="fd-s"><h5>${s.st === 'todo' && /聚餐/.test(s.h) ? '沒訂到的備案' : '這個時間平常有開'}${big ? '、坐得下 5 人以上' : ''}</h5>${l.map(({ f, st }) => `<a onclick="goFood(${FOOD.indexOf(f)})">${fdThumb(f)}<span><b>${f.n}</b>${f.t}・走約 ${fdWalk(f)} 分・${st.t}<br>${fdPrice(f)}</span></a>`).join('')}${d === 3 ? '<p>元旦很多店臨時休息，先打電話。</p>' : ''}</div>` : '';
+  }
   // ===== 首頁標題、待辦數量、雪場順序 =====
   function renderHead() {
     const idx = tripDayIdx(), t = document.getElementById('tdTitle'), s = document.getElementById('tdSub');
@@ -3419,6 +3570,15 @@
     const b = document.getElementById('tdDoneBtn'); if (b) { const all = document.querySelectorAll('#todo .td-item input').length; b.textContent = document.getElementById('todo').classList.contains('show-done') ? '收起已完成的' : `看已完成的 ${all - n} 項`; }
   }
   function toggleDone() { document.getElementById('todo').classList.toggle('show-done'); todoLeft(); }
+  let foldReady = false;
+  function setFold(id, open) { const c = document.getElementById(id); if (!c) return; c.classList.toggle('shut', !open); if (open && id === 'gps') { gpsAuto(); setTimeout(() => { if (gpsMap) gpsMap.invalidateSize(); }, 60); } }
+  function foldResorts() {      // 第一次進來：只打開今天那座雪場，其他點標題再開
+    if (foldReady) return; foldReady = true;
+    const d = tripDayIdx(), h = jstNow().getUTCHours(), on = d === 3 ? 'ishiuchi' : d === 2 && h >= 16 ? 'kandatsu' : d === 1 || d === 2 ? 'kagura' : '';
+    ['kagura', 'kandatsu', 'ishiuchi'].forEach(k => { setFold('g-' + k, k === on); const e = document.getElementById('sk-' + k); if (e) e.open = k === on; });
+    setFold('gps', false);
+    document.querySelectorAll('#gps, [id^="g-"].mcard').forEach(c => { c.classList.add('fold'); c.querySelector('.mcard-hd').onclick = () => setFold(c.id, c.classList.contains('shut')); });
+  }
   function orderResorts() {      // 今天要去的雪場排最前面
     const w = document.getElementById('resortCards'), d = tripDayIdx(), h = jstNow().getUTCHours(); if (!w) return;
     const first = d === 3 ? 'g-ishiuchi' : d === 2 && h >= 16 ? 'g-kandatsu' : null;
