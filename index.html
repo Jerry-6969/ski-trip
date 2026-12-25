@@ -1737,7 +1737,7 @@
       <div class="cal-b cb-move" style="grid-column:8;grid-row:6/9;" title="09:14–10:29　🚄 Toki 310 越後湯澤 → 東京"><b>🚄 Toki 310 湯澤 → 東京</b><em>09:14–10:29</em><span>11 號車 1A・1B・已買</span></div>
       <div class="cal-b cb-play" style="grid-column:8;grid-row:11/14;" title="11:30　🍖 焼肉牛印 銀座 午餐"><b>🍖 焼肉牛印 銀座</b><em>11:30・已訂位 5 人</em><span>Jing・Lisa・文凱・銀座 6-9-9 7F</span></div>
       <div class="cal-b cb-play" style="grid-column:8;grid-row:14/19;" title="13:00–15:30　🛍 逛街"><b>🛍 逛街</b><em>13:00–15:30</em><span>GINZA SIX 一帶</span></div>
-      <div class="cal-b cb-tbd" style="grid-column:8;grid-row:19/22;" title="15:30 發車　🚐 包車 GINZA SIX → 成田機場（還沒訂）"><b>🚐 包車 GINZA SIX → 成田</b><em>15:30 發車・還沒訂</em><span>先 T2（Jing・Lisa）再 T1（我們）・18:10 前報到</span></div>
+      <div class="cal-b cb-move" style="grid-column:8;grid-row:19/22;" title="15:30 發車　🚐 包車 GINZA SIX → 成田機場（已訂）"><b>🚐 包車 GINZA SIX → 成田</b><em>15:30 發車・已訂</em><span>先 T2（Jing・Lisa）再 T1（我們）・18:10 前報到</span></div>
       <div class="cal-b cb-flight" style="grid-column:8;grid-row:28/35;" title="20:20–23:25　✈ BR195 成田→桃園"><b>✈ BR195 成田→桃園</b><em>20:20–23:25</em><span>成田 T1 → 桃園 T2・Jerry＋Phoebe</span></div>
     </div>
   </div>
@@ -1803,7 +1803,7 @@
       <div class="mrow"><div class="mtime">09:14<i>10:29</i></div><div class="cal-b cb-move"><b>🚄 Toki 310 湯澤 → 東京</b><span>11 號車 1A・1B・已買・刷登記的 IC 卡</span></div></div>
       <div class="mrow"><div class="mtime">11:30<i>13:00</i></div><div class="cal-b cb-play"><b>🍖 焼肉牛印 銀座（已訂位 5 人）</b><span>Jing・Lisa・文凱・銀座 6-9-9 かねまつビル 7F</span></div></div>
       <div class="mrow"><div class="mtime">13:00<i>15:30</i></div><div class="cal-b cb-play"><b>🛍 逛街</b><span>GINZA SIX 一帶</span></div></div>
-      <div class="mrow"><div class="mtime">15:30<i>18:10</i></div><div class="cal-b cb-tbd"><b>🚐 包車 GINZA SIX → 成田（還沒訂）</b><span>先 T2（Jing・Lisa）再 T1（我們）・18:10 前報到</span></div></div><div class="mrow"><div class="mtime">20:20<i>23:25</i></div><div class="cal-b cb-flight"><b>✈ BR195 成田→桃園</b><span>成田 T1 → 桃園 T2・Jerry＋Phoebe</span></div></div>
+      <div class="mrow"><div class="mtime">15:30<i>18:10</i></div><div class="cal-b cb-move"><b>🚐 包車 GINZA SIX → 成田（已訂）</b><span>先 T2（Jing・Lisa）再 T1（我們）・18:10 前報到</span></div></div><div class="mrow"><div class="mtime">20:20<i>23:25</i></div><div class="cal-b cb-flight"><b>✈ BR195 成田→桃園</b><span>成田 T1 → 桃園 T2・Jerry＋Phoebe</span></div></div>
     </div>
   </div>
   <div class="cal-legend">
@@ -2405,9 +2405,9 @@
           <span class="td-text"><b>✅ 1/5 越後湯澤 → 東京 新幹線：已買</b><small>Jerry・Phoebe：Toki 310 越後湯澤 09:14 → 東京 10:29（11 號車 1A・1B，綁 IC 卡）；其他人自己買好了；東京 → 成田改搭包車（見下一項）</small></span>
           <span class="td-who">Jerry</span>
         </label>
-        <label class="td-item">
-          <input type="checkbox" data-id="t18" onchange="saveTodo(this)">
-          <span class="td-text"><b>訂 1/5 包車：15:30 GINZA SIX → 成田機場</b><small>訂的時候問能不能兩個航廈下車：先 T2（Jing・Lisa）再 T1（我們）；不行就都在 T2 下，搭免費航廈接駁巴士到 T1（約 10 分）。行李寄放 GINZA SIX，上車前拿</small></span>
+        <label class="td-item td-done">
+          <input type="checkbox" data-id="t18" checked onchange="saveTodo(this)">
+          <span class="td-text"><b>✅ 1/5 包車 15:30 GINZA SIX → 成田機場：已訂（4 人）</b><small>能不能停兩個航廈還沒確認：可以就先 T2（Jing・Lisa）再 T1（我們）；不行就都在 T2 下，搭免費航廈接駁巴士到 T1（約 10 分）</small></span>
           <span class="td-who">Jerry</span>
         </label>
         <label class="td-item td-done">
@@ -3242,7 +3242,7 @@
     { t: '11:30', who: 'JPGLW', i: '🍖', h: '午餐：焼肉牛印 銀座', st: 'ok', one: '5 人已訂位（只訂座位，菜現場點）。', how: ['報訂位人的名字、5 個人'], rows: [['地址', '中央区銀座6-9-9 かねまつビル 7F'], ['遲到', '先打電話']], map: '焼肉牛印 銀座', tel: '03-5537-7229' },
     { t: '13:00', est: 1, who: 'JPGLW', i: '🛍', h: '逛街', one: '在 GINZA SIX 附近，想看高爾夫就往新橋走 10 分鐘。', how: ['15:10 回到 GINZA SIX 1 樓', '退稅品<b>不要先託運</b>：到機場先過海關確認，再託運行李'], rows: [['高爾夫球店', '<a onclick="foodPick(\'ginza\')">5 家店和走法 ›</a>'], ['買球桿的話', '請店家裝箱，先確認長榮託運件數、包車放不放得下']] },
     { t: '15:10', est: 1, who: 'JPGL', i: '🧳', h: '拿行李', one: '1 樓 TERMINAL GINZA，用收據領。', how: ['先去上廁所', '確認司機已經到了、在哪個門口'] },
-    { t: '15:30', who: 'JPGL', i: '🚐', h: '包車：GINZA SIX → 成田機場', st: 'todo', one: '<b>還沒訂</b>。先到第 2 航廈放 Jing・Lisa，再到第 1 航廈。', how: ['跟司機說：T2 先下 2 個人，T1 再下 2 個人', '上車前數行李'], rows: [['不能停兩個航廈', '都在 T2 下車，Jerry・Phoebe 搭免費的航廈接駁巴士到 T1，約 10 分鐘'], ['沒訂到車', '16:00 前去東京站搭 N\'EX 到成田']] },
+    { t: '15:30', who: 'JPGL', i: '🚐', h: '包車：GINZA SIX → 成田機場', st: 'ok', one: '4 人已訂。先到第 2 航廈放 Jing・Lisa，再到第 1 航廈（能不能停兩站，前一天再確認）。', how: ['跟司機說：T2 先下 2 個人，T1 再下 2 個人', '上車前數行李'], rows: [['不能停兩個航廈', '都在 T2 下車，Jerry・Phoebe 搭免費的航廈接駁巴士到 T1，約 10 分鐘'], ['車沒來', '先打給包車公司；16:00 還沒車就去東京站搭 N\'EX 到成田']] },
     { t: '17:30', est: 1, who: 'JP', i: '🛫', h: '成田第 1 航廈南翼：報到', st: 'ok', one: '長榮 BR195，20:20 起飛。最晚 <b>19:20</b> 前辦完。', how: ['到第 1 航廈<b>南翼</b>（South Wing）4 樓出境大廳', '用自助機器印行李條，再去櫃檯託運', '過安檢、出境審查', '19:40 前到登機門'], rows: [['最晚', '18:20 前要到機場'], ['Jing・Lisa', 'JX805 20:10，在第 2 航廈']] },
     { t: '20:20', who: 'JP', i: '✈', h: 'BR195：成田 → 桃園 23:25（台灣時間）', st: 'ok', one: '桃園第 2 航廈入境。先想好半夜怎麼回家。', how: ['領行李、過海關', '太晚沒有捷運：搭計程車、機場接送或客運'] }
   ]
@@ -3283,7 +3283,7 @@
     { d: '1/4', who: 'SV', i: '✈', h: 'JX801　成田 13:45 → 桃園 16:50', seat: '成田第 2 航廈・星宇', get: '護照報到。', st: 'ok' },
     { d: '1/5', who: 'JP', i: '🚄', h: 'Toki 310　越後湯澤 09:14 → 東京 10:29', seat: '11 號車（綠色車廂）1A・1B', get: '刷<b>綁定的 IC 卡</b>。', st: 'ok' },
     { d: '1/5', who: 'JPGLW', i: '🍖', h: '11:30 午餐　焼肉牛印 銀座（5 人）', seat: '銀座 6-9-9 かねまつビル 7F', get: '只訂座位，菜現場點。', map: '焼肉牛印 銀座', tel: '03-5537-7229', st: 'ok' },
-    { d: '1/5', who: 'JPGL', i: '🚐', h: '15:30 包車　GINZA SIX → 成田機場', seat: '先第 2 航廈（Jing・Lisa）、再第 1 航廈（Jerry・Phoebe）', get: '<b>還沒訂。</b>', st: 'todo' },
+    { d: '1/5', who: 'JPGL', i: '🚐', h: '15:30 包車　GINZA SIX → 成田機場', seat: '先第 2 航廈（Jing・Lisa）、再第 1 航廈（Jerry・Phoebe）', get: '已訂。上車地點和司機聯絡方式看訂車的人的手機。', st: 'ok' },
     { d: '1/5', who: 'GL', i: '✈', h: 'JX805　成田 20:10 → 桃園 23:20', seat: '成田第 2 航廈・星宇', get: '護照報到。', st: 'ok' },
     { d: '1/5', who: 'JP', i: '✈', h: 'BR195　成田 20:20 → 桃園 23:25', seat: '成田第 1 航廈南翼・長榮', get: '護照報到。行李條最晚 19:20 印。', st: 'ok' },
     { d: '1/5', who: 'W', i: '✈', h: 'MM627　成田 22:05 → 桃園 01:25（1/6）', seat: '樂桃航空', get: '護照報到。航廈看訂單。', st: 'ok' }
